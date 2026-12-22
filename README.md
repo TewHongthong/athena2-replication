@@ -67,6 +67,10 @@ Study 2 adds: the harness (athena-sim/athena2_s2.py, athena-sim/athena_s2/); the
 
 The runs of qwen35_9b_s2 under s2test_ and s2canary_before_ are the local runs of Qwen3.5-9B that stopped when the serving machine failed; they are kept and are not read by the analysis, which uses the hosted runs of qwen35_9b_or_s2 (ADDENDUM_study2.md, S2-A11). To reproduce the analysis, run the commands of athena-sim/README_study2.md from athena-sim/ with ATHENA_S2_BENCH set to the folder benchmark/ of this package.
 
+## Study 3 (registered amendment)
+
+HYPOTHESES_v2_study3.md registers a third study of Vol. 2, written after the results of Studies 1 and 2 were known. It was added to this package after the task lists of Study 3 were confirmed and its development rounds were run, and before the freeze and the test runs; its status line lists the changes made after the development round of the meta family. athena-corpus/pins/study3_pins.json records the repositories, commits and documents of Study 3. athena-corpus/pins/study3_bench_sha256.txt records the SHA-256 and the number of lines of each confirmed task list. The task lists are not included, because they hold code of the pinned repositories. The harness, checkers, packs and analysis scripts of Study 3 are not in this version; at the time of registration they were in commit 354a537d91c8b2ef44da5d886e97c7558a3c0fc2 of the authors' working repository, which is not public. No data, code or result of the earlier studies changes.
+
 ## License
 
 Code: MIT (LICENSE). Ontologies and standard documents: the license of the source document, and code excerpts: the

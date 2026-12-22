@@ -1,0 +1,105 @@
+{
+  "rule": "The Godot, .NET runtime and Odoo pins are those of the earlier corpus (Studies 1 and 2). The Firefox and Django pins are the last commit of their branch on or before the last day of the earlier pins (UTC), so that all five code bases are frozen at about the same time.",
+  "distribute": "commit hash + path + fetch script only (do not redistribute code)",
+  "repos": [
+    {
+      "id": "godot",
+      "language": "C++",
+      "repo": "https://github.com/godotengine/godot.git",
+      "branch": "master",
+      "pinned_commit": "5ec712e220b7deac64d61dc9f968e72edb910039",
+      "code_license": "MIT",
+      "benchmarks": [
+        "B4",
+        "B6"
+      ]
+    },
+    {
+      "id": "dotnet-runtime",
+      "language": "C#",
+      "repo": "https://github.com/dotnet/runtime.git",
+      "branch": "main",
+      "pinned_commit": "f7129355893d368ae3eccb0e957f779c62d4525d",
+      "code_license": "MIT",
+      "benchmarks": [
+        "B5"
+      ]
+    },
+    {
+      "id": "odoo",
+      "language": "Python",
+      "repo": "https://github.com/odoo/odoo.git",
+      "branch": "20.0",
+      "pinned_commit": "65afaad766f31102688257ec09e44414204ffb08",
+      "code_license": "LGPL-3.0",
+      "benchmarks": [
+        "B5",
+        "B6"
+      ],
+      "scan_scope": "addons source only (test directories excluded)"
+    },
+    {
+      "id": "firefox",
+      "language": "C++",
+      "repo": "https://github.com/mozilla-firefox/firefox.git",
+      "branch": "main",
+      "pinned_commit": "90b211c2bff14cb6692d6be432008dcbd3cb6499",
+      "code_license": "MPL-2.0",
+      "benchmarks": [
+        "B5",
+        "B6"
+      ],
+      "scan_scope": "accessible, caps, docshell, dom, editor, image, layout, netwerk, parser/html, storage, toolkit/components, uriloader, view, widget, xpcom (vendored directories and files whose name marks them as generated are skipped)"
+    },
+    {
+      "id": "django",
+      "language": "Python",
+      "repo": "https://github.com/django/django.git",
+      "branch": "main",
+      "pinned_commit": "80c997fc23b08897d8611b5439c1877485a4676f",
+      "code_license": "BSD-3-Clause",
+      "benchmarks": [
+        "B5",
+        "B6"
+      ],
+      "scan_scope": "django/ and tests/"
+    }
+  ],
+  "documents": [
+    {
+      "id": "firefox",
+      "title": "C++ Coding style",
+      "repo": "https://github.com/mozilla-firefox/firefox.git",
+      "commit": "90b211c2bff14cb6692d6be432008dcbd3cb6499",
+      "doc_path": "docs/code-quality/coding-style/coding_style_cpp.md",
+      "bytes": 37828,
+      "sha256": {
+        "coding_style_cpp.md": "07bc9dc8cd478b7f3b4b2b7cb6316b3f73e53e98359a2f189979e541a8c45bdd"
+      }
+    },
+    {
+      "id": "django",
+      "title": "Coding style",
+      "repo": "https://github.com/django/django.git",
+      "commit": "80c997fc23b08897d8611b5439c1877485a4676f",
+      "doc_path": "docs/internals/contributing/writing-code/coding-style.txt",
+      "bytes": 14575,
+      "sha256": {
+        "coding-style.txt": "b65903b157848a1584287a87765911e66b8b5e2a8fe178f7c99e5d5d15a30d7e"
+      }
+    },
+    {
+      "id": "godot-docs",
+      "title": "Common engine methods and macros",
+      "repo": "https://github.com/godotengine/godot-docs.git",
+      "branch": "master",
+      "commit": "ba0572f9b22f12b22049963bd01580a32157a82e",
+      "doc_path": "engine_details/architecture/common_engine_methods_and_macros.rst",
+      "bytes": 9418,
+      "sha256": {
+        "common_engine_methods_and_macros.rst": "d165b1b29a86c0d80f8b8a1eba9fd89c68bd0b9cbdfc9b46413f2bfd7aface18"
+      }
+    }
+  ],
+  "documents_note": "The documents of Godot (the C++ usage guidelines), the .NET runtime and Odoo are pinned in the files of Studies 1 and 2. The Godot page on common engine methods and macros, which states rule G6, is not among them and is pinned here, at the last commit of the master branch of godot-docs on or before the last day of the earlier pins (UTC). The Mozilla and Django documents are read at the pinned code commit of their repository."
+}
