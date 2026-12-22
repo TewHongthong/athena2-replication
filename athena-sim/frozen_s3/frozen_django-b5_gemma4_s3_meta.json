@@ -1,0 +1,108 @@
+{
+  "harness_version": "0.1.0",
+  "code_sha256": {
+    "athena/__init__.py": "4b17cf5c0b303903fc4cfe9a3f4b66a7e852812c84b1b87967ba25973a1cd388",
+    "athena/agreement.py": "0a60ca93535ecade7f4c92f66a78c4b75f24b4bff3cefc15c96f6ef667455b1a",
+    "athena/confirmatory.py": "052aded938eda1fd039fbe962b40e584c1692c91741ece3e2605abc5a4df1fc8",
+    "athena/embed.py": "a71fbfa3de2b238c623a00fb7591da5f478139998798e51a530d2b2278640b17",
+    "athena/evaluate.py": "266c34e882404bdfba342c70cc0bc39607ced957ae349ca31addc43efc8e50f6",
+    "athena/freeze.py": "39eb18d9394e44a821c8b37af9d6b5444b88f7dc271d2a0a411102e200bc4aac",
+    "athena/llm.py": "afdaeff06b4111990663b9839cf92479f8ff1fcc471eca8792f8dfca6e9d1b80",
+    "athena/ontology.py": "a23253f7cb25a2f7272f9fcf61df13aa5c53b57de35b212a2c40799fdc56eda4",
+    "athena/packs.py": "f66c5ab96925716231d5c35a8683f23fabb8dad55a645976c477a5e379c8f977",
+    "athena/passages.py": "0c38f297e100f083bc037ee00088aeecccadc1d1f3f4f0bd3fb8c9d594079ceb",
+    "athena/pins.py": "44ea252f901cfb1e324a5458e8d7792dab862be0e5dbf3a446f74a0ec1558f77",
+    "athena/pipeline.py": "93231f9a0c3ddfe49af657af62e3368357ad3c1cde05a2bb0bbe5a49dc96487e",
+    "athena/prompts.py": "3f31801e2f9c1055ab978d2d2ee9eb11b91dbc8eb7370521f028888091ffadb9",
+    "athena/report.py": "21dccf4c9284b609b82c0150c2e02f1ea01193cb2be5556eab62a59762d118e9",
+    "athena/retrieval.py": "e0091a580374e183a07790cb7ba600c30515212d3c74142d282d7bf2635384c5",
+    "athena/runner.py": "4e76b62727c6e66b70f8e6bdd06f1623b270eb0269125bf66b8df709035273a9",
+    "athena/secondary.py": "4d0820d43f6f096efa6b1030306fba93bac07bb6f2c0b2bb864a76cccc925e6c",
+    "athena_sim.py": "28cd5dd3bbd4eceb0767eb88ceaf883385aa046f6930b546df4dff1e575c8973",
+    "vendor/output_validator.py": "d154237dfca677eacfbed82cf0db332eee19519a70557ff5065d67e0a6aa14da",
+    "athena_s3/__init__.py": "2d8693ee390d72573cafcba3a12f48cc2d6e06bf4a815e1dc6baa4e5f7afa544",
+    "athena_s3/freeze.py": "f1da81b093cc255a9039cfe55d93005458a0fe815dab8f723352be0618db4ddf",
+    "athena_s3/install.py": "aa098f90d4ac748a5cf1b710ef5a25cb3b204ce843435fca8725b78860379321",
+    "athena_s3/packs.py": "067b710b16b8c4b449b118e7dfcf6570468b105884de6d2ba3cf9b7b7e712379",
+    "athena_s3/report.py": "cb8cda14453722dfd85cbcb885b66f62f86bf0fc277832a9f31a2ff9b695e970",
+    "athena_s3/retrieval.py": "fbce5146269b539eb254ba06dba39a53d7d958e5f390c69a0e03a17d80e40fab",
+    "athena_s3/task.py": "1dcf277369b38006b6b11832131f98b20992225b8339e5693cbd810428d29363",
+    "athena3.py": "2c9516d13067ce0d1e142396f002ce95f6aeae5b6f1579aff458dbbe840edb98",
+    "athena_s2/__init__.py": "2a3d83fc56ada51ba9738c040f8faa5fe947b7f22c5f57ea3d4015ac50d01349",
+    "athena_s2/packs.py": "1c384092907ae3258bfe5e2da9a077f1dce3dada87c8d90825232eb6a177a9a9",
+    "athena_s2/pipeline.py": "346ddc6dce50327856eb5c9aef29349acea3bdbd5205648fa5f98b5229f74c5f",
+    "ALL": "97f7c11ad77e91d789b094d41424b4b5c874a7ebaa48ef70a8db9ea0ecd18d1b"
+  },
+  "pack": {
+    "pack": "django-b5",
+    "ontology": "django_ontology.json",
+    "ontology_sha256": "db7df893e013b20f56b9be3886cb23c06ef61eab335b82af398d44a4f3165601",
+    "standard_document_id": "django",
+    "benchmark": "B5",
+    "core_rules_sha256": "919649523225f67e9a9bb37edcd11dab576e07590410b57ab4692c710d831e1a",
+    "documents": {
+      "django_coding_style": "b65903b157848a1584287a87765911e66b8b5e2a8fe178f7c99e5d5d15a30d7e"
+    },
+    "section_map_sha256": "255eccf1a1f5cbf8e55d704e7bcce0a7fb249a45ba8dd885512240a17cef4cd7",
+    "core_exemptions_sha256": "8eb3a7ba74e8386c7ae2f6722641a75463691abe032ac849ec25749f7bf942fc",
+    "tasks_sha256": "eced5f3ad51ccfd807a841e994f29015e299606ad1f89f5bb7b5061f1b78691b"
+  },
+  "settings": {
+    "pack": "django-b5",
+    "task": "rename",
+    "conditions": [
+      "none",
+      "fulldoc",
+      "section",
+      "chunk",
+      "bm25",
+      "dense",
+      "graph"
+    ],
+    "languages": null,
+    "per_language": 0,
+    "limit": 0,
+    "seed": 42,
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "backend": "openai:google/gemma-4-26b-a4b-it",
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "repeats": 3,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "coreweave"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    },
+    "model_pin": "gemma4_s3",
+    "model_pin_sha256": "fac1f975280daa8c16b2432905ee0b7d64bcafc7813ca147ebb3db5d3803f214",
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2",
+    "split": "test"
+  },
+  "hypotheses_sha256": null,
+  "hypotheses_v2_sha256": "3ea18e6dc0f9a22e0e118b42e7f4ba6e42c62a39dc42d82e95b9d1930182b86e",
+  "harness_s3_version": "0.1.0",
+  "hypotheses_s3_sha256": "6937d4d4075d5f78176571730ef3071767c1f45a70731978c04105081c97ce44",
+  "checkers_sha256": "cac3c5229d6e75bfdbbda13b05945a050e97e2b5ce87b30354f70de5cc41038f",
+  "checker_curation_sha256": {
+    "tsbind.py": "6184f9216667f6ac752da9d9189cce14c4c620db2dc2fef4a202516678c8fb63",
+    "facts.py": "1f5881e360f6ff23038812efb0509cb5f52741d95e7e5c75fe9d0d0cbd123e78",
+    "lang_python.py": "b4880ce0187ad9af373e27b5cb0613a760ea5d386e6f514d5a916603e1b20a94",
+    "libtsall.so": "3b2a0ad1cebda1b601810fa2889942b66935099781a1bc3ab150f4252239f466"
+  },
+  "frozen_at": "2026-12-22T08:57:45+00:00",
+  "note": ""
+}
