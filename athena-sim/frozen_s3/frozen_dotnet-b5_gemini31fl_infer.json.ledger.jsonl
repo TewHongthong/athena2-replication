@@ -1,0 +1,2 @@
+{"run_id": "s3test_gemini31fl_dotnet-b5_infer", "event": "start", "backend": "openai:google/gemini-3.1-flash-lite", "rerun": false, "trials": 159, "ts": "2026-12-22T12:42:46+00:00"}
+{"run_id": "s3test_gemini31fl_dotnet-b5_infer", "event": "end", "status": "complete", "trials_ok": 159, "trials_error": 0, "ts": "2026-12-22T12:43:35+00:00"}

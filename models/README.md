@@ -13,7 +13,9 @@ python athena_sim.py freeze --model-pin luna ... --out-file frozen.json
 in a freeze, so a test run refuses to start if the entry has changed since the freeze.
 
 The Vol. 2 panel is GPT-6 Luna, Gemini 3.1 Flash-Lite, Gemma 4 26B (`gemma4_local`) and Qwen3.5-9B. The entries
-`deepseek41f`, `mistral_large4` and the hosted `gemma4` stay in the file but are not used in the planned runs.
+`deepseek41f`, `mistral_large4` and the hosted `gemma4` stay in the file but are not used in the planned runs of
+Studies 1 and 2. Study 3 adds DeepSeek V4.1-Flash through a file of its own, `model_pins_s3.json` (see "Study 3 panel"
+below); `model_pins.json` and `model_pins_s2.json` are not changed.
 
 The entry `luna_draft` is a second pin of GPT-6 Luna with the same route and settings as `luna` except
 `max_tokens` (32768 instead of 8192). It is used only to draft the LLM-drafted ontologies (`draft_ontology.py`, one
@@ -41,6 +43,30 @@ A pin therefore fixes the request, not the model. The following is fixed:
 The following is recorded per trial instead (in `trials.jsonl`): the model name returned by the endpoint
 (`model`), the provider that answered (`provider`), the response id (`response_id`, which for OpenRouter is the
 generation id) and `system_fingerprint` when the provider sends one.
+
+## Study 3 panel
+
+`model_pins_s3.json` holds the five models of Study 3, all called through OpenRouter. `luna` and `gemini31fl` are
+copies of the entries of `model_pins_s2.json` with the same SHA-256 per entry, so a run records the same pin hash as
+in Studies 1 and 2; `qwen35_9b_or_s2` is a copy of the entry of `model_pins_s2_or.json` (DeepInfra, bf16, thinking
+off) and the `embeddings` section is copied from `model_pins_s2.json`. `gemma4_s3` is the entry `gemma4` of
+`model_pins.json` (CoreWeave, bf16, reasoning effort none) with `request.max_tokens` raised from 2,048 to 8,192, its
+only difference. `deepseek41f_s3` is new. It differs from `deepseek41f` in two places:
+
+- the model slug names a dated checkpoint, `deepseek/deepseek-v4.1-flash-1214`, because the vendor alias
+  `deepseek-flash` has pointed to three checkpoints since the model was released. The `model` field of every response
+  must equal this slug; a different value means that another checkpoint answered;
+- reasoning effort is set to `none`, which turns thinking off (thinking is on by default at the vendor). A control
+  request without it returned reasoning tokens.
+
+The route is locked to the provider `deepseek` with no fallback, and `data_collection` is `allow` for the reason given
+above. No temperature is sent. Select the entry with the pin file named explicitly:
+
+```
+python athena_sim.py run --model-pin deepseek41f_s3 --pins ../models/model_pins_s3.json ...      (from the athena-sim folder)
+```
+
+The OpenRouter key is read from the environment and is not part of any file.
 
 ## Drift check
 

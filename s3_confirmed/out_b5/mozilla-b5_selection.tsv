@@ -1,0 +1,74 @@
+pair	side	rank	stratum	path	unit_index	end	unit_kind	target_line	target_name	slot	label	note	n_violations	unit_lines	unit_sha256
+mozilla-b5	dev	2	field_nonpublic	dom/media/webrtc/transport/stun_socket_filter.cpp	294	304	class	303	id_	field	lowercase_	field|class;field|class|private	1	11	c71812e20c3e50f0a782406d7a6b08618a07cea03f12e8740c7d3d4c28fd567f
+mozilla-b5	dev	3	method	dom/xslt/xpath/txNameTest.cpp	80	90	function	80	toString	method	lowerCamel		1	11	96c1d335242bc8687308064a08d2381787225e255f57f3d0ef8ccdb9601ea865
+mozilla-b5	dev	4	method	dom/base/nsWindowSizes.h	22	36	function	22	add	method	lowercase		1	15	92951ef512d092a691205e079107aaa11e759dbbc404dcba492982b9c054a568
+mozilla-b5	dev	6	method	toolkit/components/places/nsNavHistoryResult.cpp	1048	1067	function	1048	SortComparison_TagsLess	method	other		1	20	081c552d40176bb9f11b106d8a9122823815fedb61abfd50577272a6488b0141
+mozilla-b5	dev	7	method	xpcom/string/nsUTF8Utils.h	34	49	function	34	bytes	method	lowercase		1	16	32120137d81971a3850dae5bb72064b9e676d1cb998bf8f342ea24c6688d0d68
+mozilla-b5	dev	8	method	xpcom/string/nsCharTraits.h	97	109	function	97	compareASCII	method	lowerCamel		1	13	7e44f3807a829326efc264a0069f75a86224291e0f7915fafda9deb00bb30415
+mozilla-b5	dev	9	method	toolkit/components/places/nsNavHistoryResult.cpp	1000	1023	function	1000	SortComparison_URILess	method	other		1	24	d4e74646dbeff161fee2b54e731e2b89781e58e67edec052ff5d70c2afdb692a
+mozilla-b5	dev	10	method	dom/xslt/xpath/txNodeSet.cpp	440	447	function	440	stringValue	method	lowerCamel		1	8	88c72f0dfd03e8a116228fd5673acabc0fb0e5cb0faafbed2564dd2b0835e7da
+mozilla-b5	dev	12	method	dom/xslt/xslt/txMozillaXSLTProcessor.cpp	208	217	function	208	getValue	method	lowerCamel		1	10	bd287ece0d0268dc06b9a0f12543ff3abbd11bc6b73fd674d3d8abae97b841f9
+mozilla-b5	dev	14	method	storage/mozStorageBindingParams.cpp	111	120	function	111	lock	method	lowercase		1	10	c71796354ff7ba6e420d8e16395e7fc6341efc58343ce202226f97030b19f011
+mozilla-b5	dev	15	method	toolkit/components/places/nsNavHistoryResult.cpp	917	937	function	917	SortComparison_TitleLess	method	other		1	21	5c784e742f266ff784ad146ee00d5fe3c32855e985ea25d6c2d9b536d7726a3e
+mozilla-b5	dev	16	method	dom/xslt/xpath/txExpr.cpp	7	15	function	7	evaluateToBool	method	lowerCamel		1	9	0dd92ee9db7ecd497e25de4b697d3dbf8886ebfb0ce55efd7f5e37f4b1037c78
+mozilla-b5	dev	17	method	storage/mozStorageBindingParams.cpp	141	161	function	141	bind	method	lowercase		1	21	a352f6c75004700fb3c32625b7b9f88bbe0f8136986abbc2f13e062526baf6d9
+mozilla-b5	dev	19	method	xpcom/string/nsCharTraits.h	125	144	function	125	compareASCIINullTerminated	method	lowerCamel		1	20	459c53a3ca42dba5c66978e6a5f4656cb1160367ed00b8fc0b7c765c8e94ad6b
+mozilla-b5	dev	20	method	dom/xslt/xml/txXMLUtils.cpp	102	112	function	102	isWhitespace	method	lowerCamel		1	11	0193490907264d5712333c1cfe28c9a5ac93cd49e2af52c519046769c5fc2e42
+mozilla-b5	dev	21	method	dom/xslt/xml/txXMLUtils.cpp	149	164	function	149	getXMLSpacePreserve	method	lowerCamel		1	16	651f704c17ef707b1c3391600b4df890ab5d19805ee11d45ef19c34cd00d1dfb
+mozilla-b5	dev	22	method	dom/xslt/xslt/txXSLTNumber.cpp	397	416	function	397	getSiblingCount	method	lowerCamel		1	20	938e6c4c24d9cccc5b1d93f423ff446f891030a3557fcd8586b61d1e21062bc6
+mozilla-b5	dev	23	method	xpcom/string/nsCharTraits.h	300	319	function	300	compareASCIINullTerminated	method	lowerCamel		1	20	cfba9cbc6cf3a510b1977502b4fe9e95187eb9b08e794d83ec83e41a97a293fc
+mozilla-b5	dev	24	method	dom/xslt/xslt/txEXSLTFunctions.cpp	744	749	function	744	isSensitiveTo	method	lowerCamel		1	6	5ed6ac1bb703bee2243cb6651b11776bf787a9cf3035b229ada4fc7f5caa61cb
+mozilla-b5	dev	26	method	dom/xslt/xslt/txStylesheetCompiler.cpp	45	54	function	45	setBaseURI	method	lowerCamel		1	10	7af383d4c0f6d376b5638f66c2ea7b3db5f7a2d6105133f52ab9f51aef453b7a
+mozilla-b5	dev	28	method	dom/xslt/xslt/txEXSLTFunctions.cpp	641	647	function	641	isSensitiveTo	method	lowerCamel		1	7	f7d6442b7aff8bca2363e731ca14c328704c4e7c68515e7a641aecefdae2b41f
+mozilla-b5	dev	29	method	dom/media/webrtc/transportbridge/MediaPipeline.cpp	1039	1044	function	1039	TransportReady_s	method	other		1	6	b2bd7a63dda22b7b13194784cb59f4a81dcdbf2cf082a1eb700853bf4df3f170
+mozilla-b5	dev	30	method	xpcom/string/nsTextFormatter.h	50	55	function	50	snprintf	method	lowercase		1	6	112d3bac67d0565c3dc4c5991dcc5371d660ed19569fc2e5c5cc82bb4f7fa86e
+mozilla-b5	test	1	field_nonpublic	dom/media/webrtc/jsapi/PeerConnectionImpl.cpp	178	193	class	192	isCopy	field	lowerCamel	field|class;field|class|private	1	16	60db9b7bd4e84f9c151baab2d8c9a5c131fbb19e76cab67c97ea76cc27ae9770
+mozilla-b5	test	2	field_nonpublic	dom/media/webrtc/common/Wrapper.h	76	83	class	82	lock_	field	lowercase_	field|class;field|class|private	1	8	dcf0a5028bbf18dbf55a17502ff9f521efbfadf326aa438d76e46746c88ff3c9
+mozilla-b5	test	4	field_nonpublic	widget/android/nsAppShell.h	149	157	class	152	appShell	field	lowerCamel	field|class;field|class|private	1	9	e67d14120a360d406123d1d885ca559994b1134cc6f0da7934e9d7e68e724370
+mozilla-b5	test	5	field_nonpublic	widget/android/nsAppShell.h	63	70	class	65	lambda	field	lowercase	field|class;field|class|protected	1	8	959c37158718b212d296567aa175e8af32c528b5ab0fa26e614514d889a04b3a
+mozilla-b5	test	6	field_nonpublic	dom/media/webrtc/transport/runnable_utils.h	203	212	class	211	ref_	field	lowercase_	field|class;field|class|private	1	10	b41ceff9b911987cbe64ee06285ed393806202462c859ba86abf6c0f156aa154
+mozilla-b5	test	8	field_nonpublic	dom/media/gmp-plugin-openh264/gmp-fake-openh264.cpp	110	121	class	120	t_	field	lowercase_	field|class;field|class|private	1	12	1c379e4bb3f61d6da110b287d7f89a48c7df0f5838f1dd5e2c3a3742019e7e76
+mozilla-b5	test	9	field_nonpublic	dom/media/webrtc/transport/test_nr_socket.h	258	282	class	281	send_queue_	field	snake_case_	field|class;field|class|private	1	25	a02aa4e59629f35692d96d05db80f0b1896bc6541e8b86138d908f4de905a815
+mozilla-b5	test	10	field_nonpublic	widget/android/nsAppShell.h	72	85	class	74	baseEvent	field	lowerCamel	field|class;field|class|protected	1	14	f4b062029a5bb90c3356fed0e8d6b43f256136b2eb0a8fdd49919b013526ed87
+mozilla-b5	test	11	field_nonpublic	dom/media/webrtc/common/Wrapper.h	60	74	class	73	lock_	field	lowercase_	field|class;field|class|private	1	15	ff6c7fa72fa69b9b85c2dded23400fd0cc8645731066cc9e8beea9f41d4c0371
+mozilla-b5	test	12	field_nonpublic	dom/canvas/WebGLContext.h	1398	1404	class	1399	webgl	field	lowercase	field|class;field|class|private	1	7	eb8eb112b6fbae78e7cfa1b78e7ca390baee583d2d5e3906637d8358786a8001
+mozilla-b5	test	13	field_nonpublic	dom/media/webrtc/transport/ipc/StunAddrsRequestParent.h	47	78	class	74	sOutstandingQueries	field	s-Upper	field|class;field|class|private	1	32	88f6e0698fa85955ea391e7a512d5d1ea2d923ce96baf9dd82ba140909fd562c
+mozilla-b5	test	14	field_nonpublic	dom/media/platforms/agnostic/DAV1DDecoder.cpp	220	228	class	227	p	field	lowercase	field|class;field|class|private	1	9	1c77fd2af8a1a9ab99d4069440072b83759a74e7f3d9fbc7818d58ca64a83eb1
+mozilla-b5	test	15	method	dom/security/nsCSPUtils.cpp	1132	1137	function	1132	visit	method	lowercase		1	6	0081c8d7952677a0caecdb00c1fe13a32e6412bbed7ad9917cb149099bbba813
+mozilla-b5	test	17	method	storage/mozStorageAsyncStatementExecution.cpp	385	396	function	385	notifyError	method	lowerCamel		1	12	4f8c9e7d92f440f8418c210df61e24cb2c2eb4464a6fab29be9e1a7707bd9708
+mozilla-b5	test	19	method	storage/mozStorageConnection.cpp	1939	1977	function	1939	synchronousClose	method	lowerCamel		1	39	745d0b8891571090c86f0828311854f1005a8cf7948038162422c850939f004e
+mozilla-b5	test	21	method	parser/html/nsHtml5StreamParserPtr.h	128	133	function	128	get_address	method	snake_case		1	6	a5eb37e254fa68c476caf9ce0e768cb6201b6fb94bfbc2fb0689bc203087710f
+mozilla-b5	test	22	method	dom/media/webrtc/transport/nricectx.cpp	568	604	function	568	trickle_cb	method	snake_case		1	37	7cee53fa133af85e765d58a9850b3df6e2dbac6684d0a1333f145139caa2c2e8
+mozilla-b5	test	23	method	dom/xslt/xslt/txInstructions.cpp	606	611	function	606	execute	method	lowercase		1	6	0776aa3107b5fbd253a53d5395b5b2ecf4b3dd985fd800620154af006acdc1db
+mozilla-b5	test	24	method	dom/media/webrtc/transport/nricectx.cpp	807	813	function	807	internal_DeinitializeGlobal	method	other		1	7	3cbf4324b7ba9185edbdf90d935738aeae0618e844c3d9e8f109a755ccccc277
+mozilla-b5	test	25	method	dom/gamepad/cocoa/CocoaGamepad.cpp	111	116	function	111	lookupButton	method	lowerCamel		1	6	b0f328416589f418f7696fe5307dfb1d7905669d60d6eff5ccfaceed781e8939
+mozilla-b5	test	26	method	dom/xslt/xslt/txInstructions.cpp	426	441	function	426	execute	method	lowercase		1	16	a20d21a93627a94b217756933dcbd854e5361f9410165008c46c601e9f0e5aad
+mozilla-b5	test	27	method	toolkit/components/url-classifier/LookupCacheV4.cpp	64	72	function	64	getPrefix	method	lowerCamel		1	9	f909919a159b14af875e591e6ecaccfe781bfc699bdc2f1454f2abbc6a9b6c50
+mozilla-b5	test	28	method	dom/media/webrtc/transport/nr_socket_prsock.cpp	1523	1528	function	1523	destroy_i	method	snake_case		1	6	8d0e6c59096e415269f9e586fe45bfbbce018c48a293d7bccb466fc2be8b3e25
+mozilla-b5	test	29	method	uriloader/base/nsDocLoader.cpp	968	983	function	968	doStartURLLoad	method	lowerCamel		1	16	c4a059298211d03205413968a758c44bf7293ead6a19a2717457fa8c1c847c57
+mozilla-b5	test	31	method	dom/xslt/xslt/txXSLTPatterns.cpp	36	53	function	36	matches	method	lowercase		1	18	cdfa54bed662ada61044a62e730ed5b11e302f9245315340210f677cee27526c
+mozilla-b5	test	34	method	storage/mozStorageAsyncStatementExecution.cpp	413	425	function	413	notifyErrorOnCallingThread	method	lowerCamel		1	13	070e575d626c7a0351777f7546d5a43a9cc7a3d38e46945fa56ed1ae2f017180
+mozilla-b5	test	35	method	dom/xslt/xslt/txXSLTNumberCounters.cpp	169	198	function	169	appendNumber	method	lowerCamel		1	30	7b857b975565b3fd31484394ce79a13a0cb0f625fd446b9464d5cc4d946a2020
+mozilla-b5	test	36	method	dom/xslt/xslt/txMozillaXMLOutput.cpp	383	402	function	383	startElement	method	lowerCamel		1	20	257d5cb7313ce3536e721a114598e9fea916d0dd68840c7edf234159233af9b1
+mozilla-b5	test	37	method	dom/xslt/xslt/txRtfHandler.cpp	15	21	function	15	stringValue	method	lowerCamel		1	7	915c372e58fcd68d6bce7b804c14a9b54057f6a0504849b4ed3d44b278ac5823
+mozilla-b5	test	41	method	dom/xslt/xpath/txMozillaXPathTreeWalker.cpp	53	81	function	53	moveToElementById	method	lowerCamel		1	29	474d71dc57b0b08b0ae9d9f868af951b91268fa90db73e60c24b59d151159bb7
+mozilla-b5	test	42	method	dom/canvas/WebGLContextBuffers.cpp	247	257	function	247	UninitializedBufferData_SizeOnly	method	other		1	11	51c772d5d3f50c4fed1b44cc0ea2f34afca7fbe7467e20a2b58bdc6f844b4611
+mozilla-b5	test	43	method	dom/xslt/xpath/txRelationalExpr.cpp	157	182	function	157	toString	method	lowerCamel		1	26	2c4b3b225cb46bc71e9b292c1a1460586472d5e41b85e988933e47b4ad09b6da
+mozilla-b5	test	44	method	dom/xslt/xslt/txMozillaStylesheetCompiler.cpp	357	379	function	357	loadURI	method	lowerCamel		1	23	1d6d49f1d6f734530fe768864719ebe13f66a4e3d5ea29986127372d496aadd1
+mozilla-b5	test	46	method	dom/xslt/xslt/txPatternParser.cpp	180	209	function	180	createKeyPattern	method	lowerCamel		1	30	896be98ee162231176249a68bbdec1da4240afb47ac01f88af87dfd9ec8c0515
+mozilla-b5	test	48	method	layout/style/nsStyleTransformMatrix.cpp	336	343	function	336	operateByServo	method	lowerCamel		1	8	9fb54b98c104d7070c0860ec61350c0207f971ecbaf13cbde4f1f80a1d8f5527
+mozilla-b5	test	49	method	dom/xslt/xpath/txBooleanExpr.cpp	58	76	function	58	toString	method	lowerCamel		1	19	1ce7df7ed172f72ce2dd4a8621a2fe529136f6ba8502b65d28c14f8a1ccd05e2
+mozilla-b5	test	51	method	netwerk/wifi/nsWifiAccessPoint.h	58	67	function	58	setSSID	method	lowerCamel		1	10	fc3d4dbda2a5bf52b32e4116daa356128703956e241f6912b5a8f82c9c0a305d
+mozilla-b5	test	54	method	dom/xslt/base/txList.cpp	194	207	function	194	previous	method	lowercase		1	14	28513fc3fc2a4084d82c6b1d2b6b7e4974933f6b1804ec7d299de56b6ad4baba
+mozilla-b5	test	55	method	dom/canvas/ClientWebGLContext.h	2421	2427	function	2421	Run_WithDestArgTypes_ConstnessHelper	method	other		1	7	2a812a976091df12b2d2ff3a4a51071e22a5084cbfa639edd3cb1e5ab852425d
+mozilla-b5	test	56	method	storage/mozStorageStatement.cpp	184	215	function	184	getParams	method	lowerCamel		1	32	31eda32299cf72377227cb8f6f38af3da6a5f184c6f24307679d8502a887fb5d
+mozilla-b5	test	57	method	dom/media/webrtc/jsep/JsepCodecDescription.h	678	689	function	678	CreateDefaultH264_1	method	other		1	12	2b1ed5ee55514042465ef761b23c1c6942042cc85d600afb5d11b96a720c76ab
+mozilla-b5	test	59	method	dom/media/eme/mediadrm/MediaDrmCDMProxy.cpp	458	467	function	458	md_CloseSession	method	other		1	10	84466567f66b1258893f9eafd3d6caf2b65817e546d751253416502e5acf1228
+mozilla-b5	test	60	method	dom/media/webrtc/transport/nricectx.cpp	454	467	function	454	stream_disconnected	method	snake_case		1	14	32c6221c0b569f0a2a81289ca4209b617b5db5cb26dc09bff680b8464ae5cfa5
+mozilla-b5	test	61	method	dom/xslt/xslt/txInstructions.cpp	746	765	function	746	execute	method	lowercase		1	20	c32bc192ae129473257e9062442712a91ca4a38500056609734e6d7acd256f3a
+mozilla-b5	test	62	method	dom/xslt/xpath/txFunctionCall.cpp	42	61	function	42	evaluateToNodeSet	method	lowerCamel		1	20	145ee40e3122d9cb0e59186c16db7edb64dc19a4a35c855183089771d282e7eb
+mozilla-b5	test	64	method	dom/media/eme/mediadrm/MediaDrmCDMProxy.cpp	469	478	function	469	md_Shutdown	method	other		1	10	6339bb0255f7e4dcfb9c3c582416bf7653ac3510447eb66eb4ab068840fe82f9
+mozilla-b5	test	66	method	dom/security/nsCSPUtils.cpp	1916	1925	function	1916	allowsAllInlineBehavior	method	lowerCamel		1	10	41cccf490bb114af9ea4eea3ac778ac29ae4a4f03125d9717e9ce7077d995cd6
+mozilla-b5	test	67	method	dom/security/nsCSPParser.cpp	1017	1022	function	1017	directiveValue	method	lowerCamel		1	6	8d23e2268288b07839eb22e12b805693ff8bc02b0fa6b29ab40e7c05c9ef7e00
+mozilla-b5	test	68	method	dom/xslt/xslt/txBufferingHandler.cpp	222	228	function	222	endDocument	method	lowerCamel		1	7	c0d45d02d7a9c2889f3660cb47518a05b21103551bf63b68e69ce495f19f9b57
+mozilla-b5	test	69	method	dom/xslt/xslt/txStylesheetCompileHandlers.cpp	2266	2280	function	2266	init	method	lowercase		1	15	b769a854a94d80215bfe28263e309e76a4e10f560c50bccad4dbbee8c63331b7

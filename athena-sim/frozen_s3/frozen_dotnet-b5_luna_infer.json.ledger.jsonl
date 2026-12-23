@@ -1,0 +1,2 @@
+{"run_id": "s3test_luna_dotnet-b5_infer", "event": "start", "backend": "openai:openai/gpt-6-luna", "rerun": false, "trials": 159, "ts": "2026-12-22T14:24:06+00:00"}
+{"run_id": "s3test_luna_dotnet-b5_infer", "event": "end", "status": "complete", "trials_ok": 159, "trials_error": 0, "ts": "2026-12-22T14:25:37+00:00"}

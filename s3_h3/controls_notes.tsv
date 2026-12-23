@@ -1,0 +1,8 @@
+task	key	reason
+django-b5:test:57	rename_suffix	the test calls the date-format method by its letter (getattr); the renamed method is not found
+django-b5:test:51	rename_suffix	the test calls the date-format method by its letter (getattr); the renamed method is not found
+django-b5:test:58	rename_suffix	the test calls the date-format method by its letter (getattr); the renamed method is not found
+django-b5:test:1	rename_suffix	the output of the migration writer holds the name as a string
+django-b5:test:18	rename_suffix	a test compares the class name as a string
+django-b5:dev:19	rename_suffix	a class is created with its name as a string
+django-b5:test:53	rename_suffix	limit of the tool: a member of the standard library with the same name is renamed too

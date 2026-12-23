@@ -1,0 +1,141 @@
+{
+  "run_id": "s3canary_before_luna_mozilla-b6",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T11:40:46+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "mozilla-b6",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rewrite",
+    "conditions": "none",
+    "embed_pin": null,
+    "languages": null,
+    "per_language": 30,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:openai/gpt-6-luna",
+    "model_pin": "luna",
+    "pins": null,
+    "repeats": 1,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": true,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "openai"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.1,
+    "price_out": 0.5,
+    "no_store_prompt": false,
+    "run_id": "s3canary_before_luna_mozilla-b6",
+    "out": "test_round",
+    "progress": 100,
+    "model_pin_sha256": "60e5573eb2805c1347ce76b19041db6e586f16041e584edf2306acfdb3fad7de"
+  },
+  "backend": {
+    "spec": "openai:openai/gpt-6-luna",
+    "is_llm": true,
+    "model": "openai/gpt-6-luna",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "omit_temperature": true,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "openai"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "medium"
+      }
+    }
+  },
+  "pack": {
+    "pack": "mozilla-b6",
+    "ontology": "mozilla_ontology.json",
+    "ontology_sha256": "d5c1022288820263e21183139f7bc687f718b27957a5256e41c860ef3013d06e",
+    "standard_document_id": "mozilla",
+    "benchmark": "B6",
+    "core_rules_sha256": "878b3ea69d4dab2da67f975353edafe0b303e5991e2511e6a0eb7976f865b1fb",
+    "documents": {
+      "mozilla_coding_style_cpp": "07bc9dc8cd478b7f3b4b2b7cb6316b3f73e53e98359a2f189979e541a8c45bdd"
+    },
+    "section_map_sha256": "fad911bbd61d5ef6d31f6e4aefb793cbd0568cda17015f593e35e9307da37fed",
+    "core_exemptions_sha256": "085c046a1a13adf1feb20cdcf6fbcbd6d0f6d42b449dec14c2552cc05e1174b8",
+    "tasks_sha256": "c7b1b564049b1c36515f01231056ee506276446a70582c64169a03bdd6afa884"
+  },
+  "conditions": [
+    "none"
+  ],
+  "embedding": null,
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": null,
+  "n_units": 30,
+  "unit_ids": [
+    "mozilla-b6-9aed2a99b7-6ad3d7",
+    "mozilla-b6-30eeac1780-894cfd",
+    "mozilla-b6-05a862babe-4811a3",
+    "mozilla-b6-bf61f81a3b-1dcc80",
+    "mozilla-b6-681454bef7-7c3bdc",
+    "mozilla-b6-4e711ad147-45308e",
+    "mozilla-b6-c13498b557-e0822f",
+    "mozilla-b6-422a0ee301-ecfff8",
+    "mozilla-b6-eb00d86397-c93b82",
+    "mozilla-b6-8a68cc0f6b-4fd341",
+    "mozilla-b6-0b865ef0d8-c1737e",
+    "mozilla-b6-8e61eea2d4-8d52be",
+    "mozilla-b6-7a44501c4e-752bf1",
+    "mozilla-b6-0780c1a33d-ad4e49",
+    "mozilla-b6-e6c08d478c-b31e88",
+    "mozilla-b6-8487fb6022-c8f106",
+    "mozilla-b6-9bf2b4ef97-b153df",
+    "mozilla-b6-f6e6bbb1df-8a31db",
+    "mozilla-b6-ceec8b5e71-792ac0",
+    "mozilla-b6-69a689da06-458660",
+    "mozilla-b6-836b3b1f79-0a3fec",
+    "mozilla-b6-705213c0a8-0ac5bc",
+    "mozilla-b6-77020e9711-5d284d",
+    "mozilla-b6-442a37c8a8-0e6104",
+    "mozilla-b6-4a5952b574-5ba3a0",
+    "mozilla-b6-beaa104fc8-da5fba",
+    "mozilla-b6-e545c630be-647102",
+    "mozilla-b6-6b1d9e9fbd-9d1500",
+    "mozilla-b6-7ba919c0fa-964025",
+    "mozilla-b6-957bd6f715-0f299b"
+  ],
+  "finished": "2026-12-22T11:41:22+00:00",
+  "trials_ok": 30,
+  "trials_error": 0
+}

@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "standard": "django",
+  "language": "python",
+  "by_structure": [],
+  "by_name": [
+    {
+      "name": "setUp",
+      "kind": "method",
+      "note": "unittest TestCase lifecycle hook"
+    },
+    {
+      "name": "tearDown",
+      "kind": "method",
+      "note": "unittest TestCase lifecycle hook"
+    },
+    {
+      "name": "setUpClass",
+      "kind": "method",
+      "note": "unittest TestCase class-level setup hook"
+    },
+    {
+      "name": "tearDownClass",
+      "kind": "method",
+      "note": "unittest TestCase class-level teardown hook"
+    },
+    {
+      "name": "setUpTestData",
+      "kind": "method",
+      "note": "Django TestCase class-level fixture setup hook"
+    },
+    {
+      "name": "setUpModule",
+      "kind": "function",
+      "note": "unittest module-level setup hook"
+    },
+    {
+      "name": "tearDownModule",
+      "kind": "function",
+      "note": "unittest module-level teardown hook"
+    },
+    {
+      "name": "shortDescription",
+      "kind": "method",
+      "note": "unittest TestCase override"
+    },
+    {
+      "name": "addCleanup",
+      "kind": "method",
+      "note": "unittest TestCase hook"
+    },
+    {
+      "name": "addClassCleanup",
+      "kind": "method",
+      "note": "unittest TestCase class hook"
+    },
+    {
+      "name": "subTest",
+      "kind": "method",
+      "note": "unittest TestCase context manager hook"
+    },
+    {
+      "name": "runTest",
+      "kind": "method",
+      "note": "unittest TestCase execution hook (from scan)"
+    },
+    {
+      "name": "addError",
+      "kind": "method",
+      "note": "unittest TestResult override (from scan)"
+    },
+    {
+      "name": "addFailure",
+      "kind": "method",
+      "note": "unittest TestResult override (from scan)"
+    },
+    {
+      "name": "addSubTest",
+      "kind": "method",
+      "note": "unittest TestResult override (from scan)"
+    },
+    {
+      "name": "startTest",
+      "kind": "method",
+      "note": "unittest TestResult lifecycle override (from scan)"
+    },
+    {
+      "name": "stopTest",
+      "kind": "method",
+      "note": "unittest TestResult lifecycle override (from scan)"
+    },
+    {
+      "name": "startTestRun",
+      "kind": "method",
+      "note": "unittest TestResult lifecycle override (from scan)"
+    },
+    {
+      "name": "stopTestRun",
+      "kind": "method",
+      "note": "unittest TestResult lifecycle override (from scan)"
+    },
+    {
+      "name": "printErrorList",
+      "kind": "method",
+      "note": "unittest TextTestResult override (from scan)"
+    },
+    {
+      "name": "addSuccess",
+      "kind": "method",
+      "note": "unittest TestResult override (from scan)"
+    },
+    {
+      "name": "addSkip",
+      "kind": "method",
+      "note": "unittest TestResult override (from scan)"
+    },
+    {
+      "name": "addExpectedFailure",
+      "kind": "method",
+      "note": "unittest TestResult override (from scan)"
+    },
+    {
+      "name": "addUnexpectedSuccess",
+      "kind": "method",
+      "note": "unittest TestResult override (from scan)"
+    },
+    {
+      "name": "assertEqual",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertNotEqual",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertTrue",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertFalse",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertIs",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertIsNot",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertIn",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertNotIn",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertRaises",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertRaisesRegex",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertRaisesMessage",
+      "kind": "method",
+      "note": "Django TestCase assertion method"
+    },
+    {
+      "name": "assertWarns",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertWarnsRegex",
+      "kind": "method",
+      "note": "unittest assertion method"
+    },
+    {
+      "name": "assertWarnsMessage",
+      "kind": "method",
+      "note": "Django TestCase assertion method"
+    },
+    {
+      "name": "assertContains",
+      "kind": "method",
+      "note": "Django TestCase assertion method"
+    },
+    {
+      "name": "assertNotContains",
+      "kind": "method",
+      "note": "Django TestCase assertion method"
+    }
+  ],
+  "by_pattern": [
+    {
+      "kind": "function",
+      "pattern": "name begins with assert",
+      "scope": "test files",
+      "note": "the expression is in s3_rules.py"
+    },
+    {
+      "kind": "function",
+      "pattern": "name begins with skip",
+      "scope": "test files",
+      "note": "decorators; the expression is in s3_rules.py"
+    }
+  ],
+  "by_construct": [
+    {
+      "kind": "variable",
+      "construct": "a name in InitialCaps that is assigned from a function call",
+      "how": "an alias of a class (factory, get_model, namedtuple, type, create_model); checked on the AST"
+    }
+  ],
+  "removed_by_author_at_confirmation": {
+    "what": "candidates that the author rejects when confirming the task lists, each with a reason code",
+    "how": "removed from the task list at confirmation; the number removed per reason code is reported",
+    "reason_codes": {
+      "external_interface": "a name forced by an external interface (COM, STL style, a web-service field, code taken from another project)",
+      "extractor_misread": "the extractor took something that is not an identifier of the kind, or the wrong line",
+      "generated_file": "the file is generated or is marked as generated",
+      "duplicate_unit": "the unit repeats another unit of the list",
+      "not_a_violation": "B5 and B6: the code follows the standard or the rule does not apply there; B4: the change is not a convention rename"
+    }
+  }
+}

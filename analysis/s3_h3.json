@@ -1,0 +1,1951 @@
+{
+  "by_pair": [
+    {
+      "cell": "supported",
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "clusters": 25,
+      "down": 0,
+      "mean_diff_pp": 0.0,
+      "model": "luna",
+      "none": 0.9767441860465116,
+      "p": 1.0,
+      "pack": "django-b5",
+      "selection": 0.9767441860465116,
+      "tie": 43,
+      "units": 43,
+      "up": 0,
+      "verdict": "non-inferior"
+    },
+    {
+      "cell": "supported",
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "clusters": 25,
+      "down": 0,
+      "mean_diff_pp": 0.0,
+      "model": "gemini31fl",
+      "none": 0.9767441860465116,
+      "p": 1.0,
+      "pack": "django-b5",
+      "selection": 0.9767441860465116,
+      "tie": 43,
+      "units": 43,
+      "up": 0,
+      "verdict": "non-inferior"
+    },
+    {
+      "cell": "supported",
+      "ci_high_pp": 7.843137254908824,
+      "ci_low_pp": -3.7878787878795457,
+      "clusters": 25,
+      "down": 2,
+      "mean_diff_pp": 1.5503875969,
+      "model": "qwen35_9b_or_s2",
+      "none": 0.937984496124031,
+      "p": 1.0,
+      "pack": "django-b5",
+      "selection": 0.9534883720930233,
+      "tie": 38,
+      "units": 43,
+      "up": 3,
+      "verdict": "non-inferior"
+    },
+    {
+      "cell": "supported",
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "clusters": 25,
+      "down": 0,
+      "mean_diff_pp": 0.0,
+      "model": "gemma4_s3",
+      "none": 0.9767441860465116,
+      "p": 1.0,
+      "pack": "django-b5",
+      "selection": 0.9767441860465116,
+      "tie": 43,
+      "units": 43,
+      "up": 0,
+      "verdict": "non-inferior"
+    },
+    {
+      "cell": "supported",
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "clusters": 25,
+      "down": 0,
+      "mean_diff_pp": 0.0,
+      "model": "deepseek41f_s3",
+      "none": 0.9767441860465116,
+      "p": 1.0,
+      "pack": "django-b5",
+      "selection": 0.9767441860465116,
+      "tie": 43,
+      "units": 43,
+      "up": 0,
+      "verdict": "non-inferior"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": -3.3333333333316664,
+      "ci_low_pp": -19.444444444446667,
+      "clusters": 39,
+      "down": 13,
+      "mean_diff_pp": -10.714285714285714,
+      "model": "luna",
+      "none": 0.9642857142857142,
+      "p": 0.021270751953125,
+      "pack": "django-b6",
+      "selection": 0.8571428571428571,
+      "tie": 40,
+      "units": 56,
+      "up": 3,
+      "verdict": "inconclusive"
+    },
+    {
+      "cell": "clearly against",
+      "ci_high_pp": -8.333333333334615,
+      "ci_low_pp": -26.190476190485718,
+      "clusters": 39,
+      "down": 19,
+      "mean_diff_pp": -16.666666666667858,
+      "model": "gemini31fl",
+      "none": 0.9464285714285713,
+      "p": 0.002599477767944336,
+      "pack": "django-b6",
+      "selection": 0.7797619047619049,
+      "tie": 33,
+      "units": 56,
+      "up": 4,
+      "verdict": "inferior"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": 2.3809523809535715,
+      "ci_low_pp": -18.238993710686792,
+      "clusters": 39,
+      "down": 21,
+      "mean_diff_pp": -7.738095238092857,
+      "model": "qwen35_9b_or_s2",
+      "none": 0.7083333333333334,
+      "p": 0.22948101302608848,
+      "pack": "django-b6",
+      "selection": 0.6309523809523812,
+      "tie": 22,
+      "units": 56,
+      "up": 13,
+      "verdict": "inconclusive"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": 4.597701149427587,
+      "ci_low_pp": -27.513227513226983,
+      "clusters": 39,
+      "down": 17,
+      "mean_diff_pp": -11.309523809521428,
+      "model": "gemma4_s3",
+      "none": 0.7738095238095237,
+      "p": 0.584664711728692,
+      "pack": "django-b6",
+      "selection": 0.6607142857142856,
+      "tie": 26,
+      "units": 56,
+      "up": 13,
+      "verdict": "inconclusive"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": 0.5291005290968254,
+      "ci_low_pp": -19.642857142864287,
+      "clusters": 39,
+      "down": 13,
+      "mean_diff_pp": -8.928571428575001,
+      "model": "deepseek41f_s3",
+      "none": 0.9226190476190477,
+      "p": 0.26317596435546875,
+      "pack": "django-b6",
+      "selection": 0.8333333333333334,
+      "tie": 36,
+      "units": 56,
+      "up": 7,
+      "verdict": "inconclusive"
+    }
+  ],
+  "complete": true,
+  "completeness": [
+    {
+      "left_out": 96,
+      "model": "luna",
+      "no_baseline": 0,
+      "no_job": 0,
+      "no_result": 0,
+      "ok": 594,
+      "trials": 690
+    },
+    {
+      "left_out": 96,
+      "model": "gemini31fl",
+      "no_baseline": 0,
+      "no_job": 0,
+      "no_result": 0,
+      "ok": 594,
+      "trials": 690
+    },
+    {
+      "left_out": 96,
+      "model": "qwen35_9b_or_s2",
+      "no_baseline": 0,
+      "no_job": 0,
+      "no_result": 0,
+      "ok": 594,
+      "trials": 690
+    },
+    {
+      "left_out": 96,
+      "model": "gemma4_s3",
+      "no_baseline": 0,
+      "no_job": 0,
+      "no_result": 0,
+      "ok": 594,
+      "trials": 690
+    },
+    {
+      "left_out": 96,
+      "model": "deepseek41f_s3",
+      "no_baseline": 0,
+      "no_job": 0,
+      "no_result": 0,
+      "ok": 594,
+      "trials": 690
+    }
+  ],
+  "controls": {
+    "keys": [
+      {
+        "apply_error": 0,
+        "expected": "fail",
+        "fail": 73,
+        "key": "break_body",
+        "no_baseline": 0,
+        "no_parse": 0,
+        "pass": 0,
+        "tasks": 73,
+        "timeout": 0,
+        "unchanged": 0,
+        "unexpected": 0
+      },
+      {
+        "apply_error": 25,
+        "expected": "-",
+        "fail": 17,
+        "key": "def_only",
+        "no_baseline": 0,
+        "no_parse": 0,
+        "pass": 25,
+        "tasks": 67,
+        "timeout": 0,
+        "unchanged": 0,
+        "unexpected": 0
+      },
+      {
+        "apply_error": 0,
+        "expected": "pass",
+        "fail": 0,
+        "key": "identity",
+        "no_baseline": 0,
+        "no_parse": 0,
+        "pass": 73,
+        "tasks": 73,
+        "timeout": 0,
+        "unchanged": 0,
+        "unexpected": 0
+      },
+      {
+        "apply_error": 0,
+        "expected": "pass",
+        "fail": 1,
+        "key": "rename_suffix",
+        "no_baseline": 0,
+        "no_parse": 0,
+        "pass": 66,
+        "tasks": 67,
+        "timeout": 0,
+        "unchanged": 0,
+        "unexpected": 1
+      }
+    ],
+    "unexpected": [
+      {
+        "detail": null,
+        "failing": [
+          "migrations.test_writer.WriterTests.test_serialize_functions"
+        ],
+        "key": "rename_suffix",
+        "note": "the output of the migration writer holds the name as a string",
+        "result": "fail",
+        "task": "django-b5:test:1"
+      }
+    ]
+  },
+  "core": [
+    {
+      "condition": "none",
+      "core": "core_ok_s3",
+      "passed": 687,
+      "trials": 744
+    },
+    {
+      "condition": "none",
+      "core": "not core_ok_s3",
+      "passed": 663,
+      "trials": 741
+    },
+    {
+      "condition": "graph",
+      "core": "core_ok_s3",
+      "passed": 968,
+      "trials": 1170
+    },
+    {
+      "condition": "graph",
+      "core": "not core_ok_s3",
+      "passed": 291,
+      "trials": 315
+    }
+  ],
+  "failures": [
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "migrations.test_writer.WriterTests.test_serialize_functions"
+      ],
+      "models": 5,
+      "results": {
+        "fail": 15
+      },
+      "task": "django-b5:test:1",
+      "trials": 15
+    },
+    {
+      "condition": "none",
+      "detail": null,
+      "failing": [
+        "migrations.test_writer.WriterTests.test_serialize_functions"
+      ],
+      "models": 5,
+      "results": {
+        "fail": 15
+      },
+      "task": "django-b5:test:1",
+      "trials": 15
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "test_runner.tests.RunTestsExceptionHandlingTests.test_run_checks_raises"
+      ],
+      "models": 5,
+      "results": {
+        "fail": 15
+      },
+      "task": "django-b6:test:26",
+      "trials": 15
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "template_tests.syntax_tests.test_include.IncludeTagTests.test_include_error09"
+      ],
+      "models": 5,
+      "results": {
+        "fail": 11
+      },
+      "task": "django-b6:test:60",
+      "trials": 11
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "urlpatterns_reverse.tests.URLPatternReverse.test_reverse_with_invalid_query"
+      ],
+      "models": 4,
+      "results": {
+        "fail": 10
+      },
+      "task": "django-b6:test:34",
+      "trials": 10
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "pagination.tests.PaginationTests.test_aget_page_empty_obj_list_and_allow_empty_first_page_false_async"
+      ],
+      "models": 5,
+      "results": {
+        "fail": 10
+      },
+      "task": "django-b6:test:67",
+      "trials": 10
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "template_tests.syntax_tests.test_include.IncludeTagTests.test_include_error10"
+      ],
+      "models": 4,
+      "results": {
+        "fail": 8
+      },
+      "task": "django-b6:test:17",
+      "trials": 8
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "forms_tests.tests.test_input_formats.SimpleDateFormatTests.test_dateField_with_inputformat"
+      ],
+      "models": 4,
+      "results": {
+        "fail": 8
+      },
+      "task": "django-b6:test:38",
+      "trials": 8
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "template_tests.syntax_tests.test_named_endblock.NamedEndblockTests.test_namedendblocks04"
+      ],
+      "models": 4,
+      "results": {
+        "fail": 8
+      },
+      "task": "django-b6:test:62",
+      "trials": 8
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "template_tests.syntax_tests.test_exceptions.ExceptionsTests.test_exception03"
+      ],
+      "models": 4,
+      "results": {
+        "fail": 8
+      },
+      "task": "django-b6:test:65",
+      "trials": 8
+    },
+    {
+      "condition": "none",
+      "detail": null,
+      "failing": [
+        "pagination.tests.PaginationTests.test_aget_page_empty_obj_list_and_allow_empty_first_page_false_async"
+      ],
+      "models": 4,
+      "results": {
+        "fail": 8
+      },
+      "task": "django-b6:test:67",
+      "trials": 8
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "backends.tests.BackendTestCase.test_cursor_contextmanager"
+      ],
+      "models": 3,
+      "results": {
+        "fail": 7
+      },
+      "task": "django-b6:test:68",
+      "trials": 7
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "file_uploads.tests.FileUploadTests.test_upload_name_is_validated"
+      ],
+      "models": 3,
+      "results": {
+        "fail": 6
+      },
+      "task": "django-b6:test:21",
+      "trials": 6
+    },
+    {
+      "condition": "graph",
+      "detail": null,
+      "failing": [
+        "validators.tests.EmailValidatorDeprecationTests.test_allowlisted_domain_skips_legacy_override"
+      ],
+      "models": 2,
+      "results": {
+        "fail": 6
+      },
+      "task": "django-b6:test:24",
+      "trials": 6
+    },
+    {
+      "condition": "none",
+      "detail": null,
+      "failing": [
+        "cache.tests.DBCacheTests.test_invalid_key_characters",
+        "cache.tests.DBCacheTests.test_invalid_key_length",
+        "cache.tests.DBCacheTests.test_invalid_with_version_key_length",
+        "cache.tests.DBCacheWithTimeZoneTests.test_invalid_key_characters",
+        "cache.tests.DBCacheWithTimeZoneTests.test_invalid_key_length"
+      ],
+      "models": 4,
+      "results": {
+        "fail": 5,
+        "no_parse": 1
+      },
+      "task": "django-b6:test:32",
+      "trials": 6
+    }
+  ],
+  "h3": [
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": -1.7006802721081633,
+      "ci_low_pp": -11.34751773049468,
+      "clusters": 64,
+      "down": 13,
+      "mean_diff_pp": -6.0606060606060606,
+      "model": "luna",
+      "none": 0.9696969696969698,
+      "p": 0.021270751953125,
+      "pack": "django",
+      "selection": 0.909090909090909,
+      "tie": 83,
+      "units": 99,
+      "up": 3,
+      "verdict": "inconclusive"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": -4.575163398693137,
+      "ci_low_pp": -15.120274914091752,
+      "clusters": 64,
+      "down": 19,
+      "mean_diff_pp": -9.4276094276101,
+      "model": "gemini31fl",
+      "none": 0.9595959595959598,
+      "p": 0.002599477767944336,
+      "pack": "django",
+      "selection": 0.8653198653198653,
+      "tie": 76,
+      "units": 99,
+      "up": 4,
+      "verdict": "inconclusive"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": 2.5641025641032966,
+      "ci_low_pp": -10.119047619045537,
+      "clusters": 64,
+      "down": 23,
+      "mean_diff_pp": -3.7037037037020206,
+      "model": "qwen35_9b_or_s2",
+      "none": 0.8080808080808084,
+      "p": 0.3367836351899314,
+      "pack": "django",
+      "selection": 0.7710437710437714,
+      "tie": 60,
+      "units": 99,
+      "up": 16,
+      "verdict": "inconclusive"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": 2.5362318840608697,
+      "ci_low_pp": -15.602836879430852,
+      "clusters": 64,
+      "down": 17,
+      "mean_diff_pp": -6.39730639730505,
+      "model": "gemma4_s3",
+      "none": 0.861952861952862,
+      "p": 0.584664711728692,
+      "pack": "django",
+      "selection": 0.797979797979798,
+      "tie": 69,
+      "units": 99,
+      "up": 13,
+      "verdict": "inconclusive"
+    },
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": -9.007809513310054e-13,
+      "ci_low_pp": -11.11111111111313,
+      "clusters": 64,
+      "down": 13,
+      "mean_diff_pp": -5.050505050507071,
+      "model": "deepseek41f_s3",
+      "none": 0.9461279461279464,
+      "p": 0.26317596435546875,
+      "pack": "django",
+      "selection": 0.8956228956228957,
+      "tie": 79,
+      "units": 99,
+      "up": 7,
+      "verdict": "inconclusive"
+    }
+  ],
+  "n_models": 5,
+  "n_ok": 2970,
+  "n_trials": 3450,
+  "per_task": [
+    {
+      "outputs_run": 4,
+      "results": {
+        "fail": 4
+      },
+      "task": "django-b5:test:1",
+      "tests_that_must_pass": 3,
+      "trials": 30
+    },
+    {
+      "outputs_run": 2,
+      "results": {
+        "pass": 2
+      },
+      "task": "django-b5:test:10",
+      "tests_that_must_pass": 13,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "pass": 4
+      },
+      "task": "django-b5:test:19",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:2",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "no_parse": 1,
+        "pass": 3
+      },
+      "task": "django-b5:test:20",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "pass": 4
+      },
+      "task": "django-b5:test:3",
+      "tests_that_must_pass": 71,
+      "trials": 30
+    },
+    {
+      "outputs_run": 2,
+      "results": {
+        "pass": 2
+      },
+      "task": "django-b5:test:31",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "pass": 4
+      },
+      "task": "django-b5:test:32",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:34",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:35",
+      "tests_that_must_pass": 24,
+      "trials": 30
+    },
+    {
+      "outputs_run": 1,
+      "results": {
+        "pass": 1
+      },
+      "task": "django-b5:test:36",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 1,
+      "results": {
+        "pass": 1
+      },
+      "task": "django-b5:test:38",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:39",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:4",
+      "tests_that_must_pass": 4,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:40",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:41",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 8,
+      "results": {
+        "pass": 8
+      },
+      "task": "django-b5:test:42",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 5,
+      "results": {
+        "pass": 5
+      },
+      "task": "django-b5:test:44",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 6,
+      "results": {
+        "pass": 6
+      },
+      "task": "django-b5:test:45",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "pass": 4
+      },
+      "task": "django-b5:test:46",
+      "tests_that_must_pass": 281,
+      "trials": 30
+    },
+    {
+      "outputs_run": 2,
+      "results": {
+        "pass": 2
+      },
+      "task": "django-b5:test:47",
+      "tests_that_must_pass": 10,
+      "trials": 30
+    },
+    {
+      "outputs_run": 5,
+      "results": {
+        "pass": 5
+      },
+      "task": "django-b5:test:48",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 1,
+      "results": {
+        "pass": 1
+      },
+      "task": "django-b5:test:5",
+      "tests_that_must_pass": 43,
+      "trials": 30
+    },
+    {
+      "outputs_run": 1,
+      "results": {
+        "pass": 1
+      },
+      "task": "django-b5:test:50",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 6,
+      "results": {
+        "pass": 6
+      },
+      "task": "django-b5:test:52",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 2,
+      "results": {
+        "pass": 2
+      },
+      "task": "django-b5:test:54",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 2,
+      "results": {
+        "pass": 2
+      },
+      "task": "django-b5:test:55",
+      "tests_that_must_pass": 57,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "no_parse": 1,
+        "pass": 2
+      },
+      "task": "django-b5:test:56",
+      "tests_that_must_pass": 7,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "pass": 4
+      },
+      "task": "django-b5:test:59",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:6",
+      "tests_that_must_pass": 48,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:60",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 1,
+      "results": {
+        "pass": 1
+      },
+      "task": "django-b5:test:61",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 2,
+      "results": {
+        "no_parse": 1,
+        "pass": 1
+      },
+      "task": "django-b5:test:62",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 5,
+      "results": {
+        "no_parse": 1,
+        "pass": 4
+      },
+      "task": "django-b5:test:63",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "no_parse": 1,
+        "pass": 2
+      },
+      "task": "django-b5:test:64",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "pass": 4
+      },
+      "task": "django-b5:test:66",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:67",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "pass": 4
+      },
+      "task": "django-b5:test:68",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 2,
+      "results": {
+        "pass": 2
+      },
+      "task": "django-b5:test:69",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 6,
+      "results": {
+        "pass": 6
+      },
+      "task": "django-b5:test:7",
+      "tests_that_must_pass": 4,
+      "trials": 30
+    },
+    {
+      "outputs_run": 7,
+      "results": {
+        "pass": 7
+      },
+      "task": "django-b5:test:70",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 3,
+      "results": {
+        "pass": 3
+      },
+      "task": "django-b5:test:8",
+      "tests_that_must_pass": 4,
+      "trials": 30
+    },
+    {
+      "outputs_run": 1,
+      "results": {
+        "pass": 1
+      },
+      "task": "django-b5:test:9",
+      "tests_that_must_pass": 924,
+      "trials": 30
+    },
+    {
+      "outputs_run": 5,
+      "results": {
+        "fail": 1,
+        "pass": 4
+      },
+      "task": "django-b6:test:1",
+      "tests_that_must_pass": 2,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "pass": 14
+      },
+      "task": "django-b6:test:10",
+      "tests_that_must_pass": 2,
+      "trials": 30
+    },
+    {
+      "outputs_run": 17,
+      "results": {
+        "fail": 1,
+        "pass": 15,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:11",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 1,
+        "pass": 12,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:13",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 9,
+      "results": {
+        "fail": 3,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:16",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 7,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:17",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 15,
+      "results": {
+        "apply_error": 1,
+        "fail": 6,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:18",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "fail": 3,
+        "pass": 9,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:19",
+      "tests_that_must_pass": 2,
+      "trials": 30
+    },
+    {
+      "outputs_run": 22,
+      "results": {
+        "pass": 21,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:2",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "fail": 1,
+        "pass": 11,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:20",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 11,
+      "results": {
+        "fail": 4,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:21",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 17,
+      "results": {
+        "fail": 6,
+        "no_parse": 1,
+        "pass": 9,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:24",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 15,
+      "results": {
+        "fail": 4,
+        "pass": 10,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:25",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 8,
+      "results": {
+        "fail": 3,
+        "pass": 4,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:26",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 8,
+      "results": {
+        "fail": 2,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:27",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 7,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:28",
+      "tests_that_must_pass": 9,
+      "trials": 30
+    },
+    {
+      "outputs_run": 11,
+      "results": {
+        "fail": 2,
+        "pass": 8,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:29",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 17,
+      "results": {
+        "pass": 16,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:3",
+      "tests_that_must_pass": 5,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "fail": 5,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:30",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 12,
+      "results": {
+        "fail": 5,
+        "no_parse": 1,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:32",
+      "tests_that_must_pass": 15,
+      "trials": 30
+    },
+    {
+      "outputs_run": 11,
+      "results": {
+        "fail": 4,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:33",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 8,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:34",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "fail": 4,
+        "pass": 8,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:36",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 9,
+      "results": {
+        "fail": 3,
+        "pass": 6
+      },
+      "task": "django-b6:test:37",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 18,
+      "results": {
+        "fail": 8,
+        "pass": 9,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:38",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 6,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:39",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 24,
+      "results": {
+        "fail": 2,
+        "pass": 21,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:4",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "fail": 6,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:40",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "apply_error": 1,
+        "fail": 6,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:42",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 5,
+        "no_parse": 1,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:43",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 7,
+      "results": {
+        "fail": 1,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:44",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 11,
+      "results": {
+        "fail": 4,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:45",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 19,
+      "results": {
+        "fail": 8,
+        "pass": 10,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:46",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 16,
+      "results": {
+        "fail": 4,
+        "no_parse": 1,
+        "pass": 10,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:47",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 8,
+      "results": {
+        "fail": 2,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:48",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 16,
+      "results": {
+        "pass": 15,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:5",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "fail": 6,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:50",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 13,
+      "results": {
+        "fail": 5,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:51",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 10,
+      "results": {
+        "fail": 2,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:52",
+      "tests_that_must_pass": 5,
+      "trials": 30
+    },
+    {
+      "outputs_run": 17,
+      "results": {
+        "fail": 3,
+        "pass": 13,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:53",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 4,
+      "results": {
+        "fail": 1,
+        "pass": 3
+      },
+      "task": "django-b6:test:56",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 9,
+      "results": {
+        "fail": 2,
+        "no_parse": 1,
+        "pass": 5,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:57",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 9,
+      "results": {
+        "fail": 4,
+        "pass": 4,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:58",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 11,
+      "results": {
+        "fail": 4,
+        "pass": 6,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:59",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 10,
+        "pass": 3,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:60",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 6,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:62",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "apply_error": 1,
+        "fail": 4,
+        "pass": 8,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:63",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "fail": 3,
+        "pass": 10,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:64",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 15,
+      "results": {
+        "fail": 7,
+        "pass": 7,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:65",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 16,
+      "results": {
+        "fail": 6,
+        "pass": 9,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:66",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 11,
+      "results": {
+        "fail": 7,
+        "pass": 3,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:67",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 14,
+      "results": {
+        "apply_error": 1,
+        "fail": 4,
+        "pass": 8,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:68",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 16,
+      "results": {
+        "fail": 6,
+        "pass": 9,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:69",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 19,
+      "results": {
+        "pass": 19
+      },
+      "task": "django-b6:test:7",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    },
+    {
+      "outputs_run": 15,
+      "results": {
+        "pass": 14,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:8",
+      "tests_that_must_pass": 32,
+      "trials": 30
+    },
+    {
+      "outputs_run": 10,
+      "results": {
+        "pass": 9,
+        "unchanged": 1
+      },
+      "task": "django-b6:test:9",
+      "tests_that_must_pass": 1,
+      "trials": 30
+    }
+  ],
+  "pooled": [
+    {
+      "cell": "inconclusive",
+      "ci_high_pp": -2.244897959184082,
+      "ci_low_pp": -10.420711974111263,
+      "clusters": 64,
+      "down": 85,
+      "mean_diff_pp": -6.127946127946063,
+      "model": "all models",
+      "none": 0.9090909090909094,
+      "p": 0.0002585265972682677,
+      "pack": "django [all models]",
+      "selection": 0.847811447811448,
+      "tie": 367,
+      "units": 495,
+      "up": 43,
+      "verdict": "inconclusive"
+    }
+  ],
+  "results": [
+    {
+      "apply_error": 0,
+      "condition": "none",
+      "fail": 9,
+      "model": "luna",
+      "no_parse": 0,
+      "outputs_run": 165,
+      "pass": 271,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 17
+    },
+    {
+      "apply_error": 0,
+      "condition": "graph",
+      "fail": 27,
+      "model": "luna",
+      "no_parse": 0,
+      "outputs_run": 142,
+      "pass": 270,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 0
+    },
+    {
+      "apply_error": 0,
+      "condition": "none",
+      "fail": 12,
+      "model": "gemini31fl",
+      "no_parse": 0,
+      "outputs_run": 168,
+      "pass": 235,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 50
+    },
+    {
+      "apply_error": 0,
+      "condition": "graph",
+      "fail": 40,
+      "model": "gemini31fl",
+      "no_parse": 0,
+      "outputs_run": 151,
+      "pass": 257,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 0
+    },
+    {
+      "apply_error": 5,
+      "condition": "none",
+      "fail": 42,
+      "model": "qwen35_9b_or_s2",
+      "no_parse": 10,
+      "outputs_run": 217,
+      "pass": 176,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 64
+    },
+    {
+      "apply_error": 0,
+      "condition": "graph",
+      "fail": 65,
+      "model": "qwen35_9b_or_s2",
+      "no_parse": 3,
+      "outputs_run": 163,
+      "pass": 222,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 7
+    },
+    {
+      "apply_error": 0,
+      "condition": "none",
+      "fail": 38,
+      "model": "gemma4_s3",
+      "no_parse": 3,
+      "outputs_run": 146,
+      "pass": 205,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 51
+    },
+    {
+      "apply_error": 0,
+      "condition": "graph",
+      "fail": 60,
+      "model": "gemma4_s3",
+      "no_parse": 0,
+      "outputs_run": 128,
+      "pass": 237,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 0
+    },
+    {
+      "apply_error": 0,
+      "condition": "none",
+      "fail": 16,
+      "model": "deepseek41f_s3",
+      "no_parse": 0,
+      "outputs_run": 190,
+      "pass": 253,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 28
+    },
+    {
+      "apply_error": 0,
+      "condition": "graph",
+      "fail": 31,
+      "model": "deepseek41f_s3",
+      "no_parse": 0,
+      "outputs_run": 156,
+      "pass": 266,
+      "timeout": 0,
+      "trials": 297,
+      "unchanged": 0
+    }
+  ],
+  "runs": [
+    {
+      "backend": "openai:deepseek/deepseek-v4.1-flash-1214",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1071,
+      "pack": "django-b5",
+      "pin": "deepseek41f_s3",
+      "records": 1071,
+      "run": "s3test_deepseek41f_s3_django-b5_meta"
+    },
+    {
+      "backend": "openai:google/gemini-3.1-flash-lite",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1071,
+      "pack": "django-b5",
+      "pin": "gemini31fl",
+      "records": 1071,
+      "run": "s3test_gemini31fl_django-b5_meta"
+    },
+    {
+      "backend": "openai:google/gemma-4-26b-a4b-it",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1071,
+      "pack": "django-b5",
+      "pin": "gemma4_s3",
+      "records": 1071,
+      "run": "s3test_gemma4_s3_django-b5_meta"
+    },
+    {
+      "backend": "openai:openai/gpt-6-luna",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1071,
+      "pack": "django-b5",
+      "pin": "luna",
+      "records": 1071,
+      "run": "s3test_luna_django-b5_meta"
+    },
+    {
+      "backend": "openai:qwen/qwen3.5-9b",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1071,
+      "pack": "django-b5",
+      "pin": "qwen35_9b_or_s2",
+      "records": 1071,
+      "run": "s3test_qwen35_9b_or_s2_django-b5_meta"
+    },
+    {
+      "backend": "openai:deepseek/deepseek-v4.1-flash-1214",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1344,
+      "pack": "django-b6",
+      "pin": "deepseek41f_s3",
+      "records": 1344,
+      "run": "s3test_deepseek41f_s3_django-b6_meta"
+    },
+    {
+      "backend": "openai:google/gemini-3.1-flash-lite",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1344,
+      "pack": "django-b6",
+      "pin": "gemini31fl",
+      "records": 1344,
+      "run": "s3test_gemini31fl_django-b6_meta"
+    },
+    {
+      "backend": "openai:google/gemma-4-26b-a4b-it",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1344,
+      "pack": "django-b6",
+      "pin": "gemma4_s3",
+      "records": 1344,
+      "run": "s3test_gemma4_s3_django-b6_meta"
+    },
+    {
+      "backend": "openai:openai/gpt-6-luna",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 0,
+      "family": "meta",
+      "lines": 1344,
+      "pack": "django-b6",
+      "pin": "luna",
+      "records": 1344,
+      "run": "s3test_luna_django-b6_meta"
+    },
+    {
+      "backend": "openai:qwen/qwen3.5-9b",
+      "corrupt": 0,
+      "duplicates_not_used": 0,
+      "error_records": 49,
+      "family": "meta",
+      "lines": 1393,
+      "pack": "django-b6",
+      "pin": "qwen35_9b_or_s2",
+      "records": 1393,
+      "run": "s3test_qwen35_9b_or_s2_django-b6_meta"
+    }
+  ],
+  "settings": {
+    "bootstrap_b": 10000,
+    "bootstrap_seed": 20261018,
+    "margin_pp": 5.0,
+    "models": [
+      "luna",
+      "gemini31fl",
+      "qwen35_9b_or_s2",
+      "gemma4_s3",
+      "deepseek41f_s3"
+    ],
+    "split": "test"
+  },
+  "summary": "inconclusive",
+  "supported": 0,
+  "tasks": {
+    "baseline": {
+      "max": 924,
+      "median": 1,
+      "tasks": 99,
+      "tests": 1642,
+      "without": 0
+    },
+    "by_reason": {
+      "no_covering_test": 26
+    },
+    "eligible": 99,
+    "left_out": 26,
+    "no_covering_test_by_kind": {
+      "-": 26
+    },
+    "per_pair": [
+      {
+        "eligible": 24,
+        "left_out": {
+          "no_covering_test": 4
+        },
+        "pair": "django-b5",
+        "side": "dev",
+        "tasks": 28
+      },
+      {
+        "eligible": 43,
+        "left_out": {
+          "no_covering_test": 8
+        },
+        "pair": "django-b5",
+        "side": "test",
+        "tasks": 51
+      },
+      {
+        "eligible": 17,
+        "left_out": {
+          "no_covering_test": 6
+        },
+        "pair": "django-b6",
+        "side": "dev",
+        "tasks": 23
+      },
+      {
+        "eligible": 56,
+        "left_out": {
+          "no_covering_test": 8
+        },
+        "pair": "django-b6",
+        "side": "test",
+        "tasks": 64
+      }
+    ],
+    "time_cap": 60.0
+  },
+  "tasks_left_out_in_trials": 16,
+  "tasks_no_baseline": 0
+}

@@ -1,0 +1,82 @@
+{
+  "mode": "target",
+  "pair": "django-b5",
+  "pool_at_cap3": 154,
+  "pool_units": 260,
+  "reduced": false,
+  "s_target": 100,
+  "s_used": 100,
+  "seed": "athena2-b1-v1",
+  "sides": {
+    "dev": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "class": 3,
+        "function": 0,
+        "method": 32,
+        "variable": 13
+      },
+      "pool_files": 27,
+      "pool_units": 48,
+      "quota": {
+        "class": 3,
+        "function": 0,
+        "method": 15,
+        "variable": 12
+      },
+      "selected": 30,
+      "selected_by_stratum": {
+        "class": 3,
+        "function": 0,
+        "method": 15,
+        "variable": 12
+      },
+      "selected_files": 22,
+      "supply": {
+        "class": 3,
+        "function": 0,
+        "method": 26,
+        "variable": 12
+      }
+    },
+    "test": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "class": 23,
+        "function": 10,
+        "method": 142,
+        "variable": 37
+      },
+      "pool_files": 68,
+      "pool_units": 212,
+      "quota": {
+        "class": 19,
+        "function": 10,
+        "method": 21,
+        "variable": 20
+      },
+      "selected": 70,
+      "selected_by_stratum": {
+        "class": 19,
+        "function": 10,
+        "method": 21,
+        "variable": 20
+      },
+      "selected_files": 45,
+      "supply": {
+        "class": 19,
+        "function": 10,
+        "method": 62,
+        "variable": 33
+      }
+    }
+  },
+  "strata": [
+    "class",
+    "function",
+    "method",
+    "variable"
+  ]
+}

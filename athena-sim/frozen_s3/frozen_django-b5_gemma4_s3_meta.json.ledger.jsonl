@@ -1,0 +1,2 @@
+{"run_id": "s3test_gemma4_s3_django-b5_meta", "event": "start", "backend": "openai:google/gemma-4-26b-a4b-it", "rerun": false, "trials": 1071, "ts": "2026-12-22T12:23:09+00:00"}
+{"run_id": "s3test_gemma4_s3_django-b5_meta", "event": "end", "status": "complete", "trials_ok": 1071, "trials_error": 0, "ts": "2026-12-22T12:28:33+00:00"}

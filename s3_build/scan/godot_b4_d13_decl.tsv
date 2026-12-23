@@ -1,0 +1,421 @@
+sha	day	bin	bulk	kind	subkind	file	old	new	parent_ok	old_decl	new_decl	unit_label	unit40	unit60	confirmed40	confirmed60
+64c89529752b	2026-03-03	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	editor/export/export_template_manager.cpp	headers	p_headers	1	param	param				0	0
+64c89529752b	2026-03-03	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	editor/export/export_template_manager.h	headers	p_headers	1						0	0
+e16a299a867a	2026-03-05	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	drivers/vulkan/rendering_device_driver_vulkan.cpp	instance	p_instance	1		param				0	0
+1a5d818ea97c	2026-03-09	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	scene/animation/animation_blend_space_1d.cpp	process_state	p_process_state	1		param				0	0
+1a5d818ea97c	2026-03-09	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	scene/animation/animation_blend_space_2d.cpp	process_state	p_process_state	1		param				0	0
+1a5d818ea97c	2026-03-09	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	scene/animation/animation_blend_tree.cpp	process_state	p_process_state	1		param				0	0
+1a5d818ea97c	2026-03-09	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	scene/animation/animation_node_state_machine.cpp	process_state	p_process_state	1		param				0	0
+d72e8691f2ca	2026-04-08	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	modules/openxr/extensions/spatial_entities/openxr_spatial_anchor.cpp	component_data	p_component_data	1		param				0	0
+d72e8691f2ca	2026-04-08	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	modules/openxr/extensions/spatial_entities/openxr_spatial_marker_tracking.cpp	component_data	p_component_data	1		param				0	0
+d72e8691f2ca	2026-04-08	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	modules/openxr/extensions/spatial_entities/openxr_spatial_plane_tracking.cpp	component_data	p_component_data	1		param				0	0
+e777acec151e	2026-04-27	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	modules/jolt_physics/misc/jolt_type_conversions.h	quat	p_quat	1		param				0	0
+1e33be1bd79b	2026-05-20	before_2026-06-01	0	param_prefix_added	param_prefix_added:p_	scene/resources/3d/mesh_library.cpp	idx	p_idx	1		param				0	0
+c640059ece20	2026-06-07	from_cutoff	0	param_prefix_added	param_prefix_added:p_	scene/animation/animation_tree.cpp	process_state	p_process_state	1		param				0	0
+89974da37470	2026-06-22	from_cutoff	0	param_prefix_added	param_prefix_added:p_	drivers/metal/rendering_device_driver_metal.cpp	entry	p_entry	1		param				0	0
+1aa93a7ab040	2026-06-23	from_cutoff	0	param_prefix_added	param_prefix_added:p_	modules/mbedtls/crypto_mbedtls.cpp	type	p_type	1		param				0	0
+1aa93a7ab040	2026-06-23	from_cutoff	0	param_prefix_added	param_prefix_added:p_	modules/mbedtls/crypto_mbedtls.h	hash_type	p_hash_type	1						0	0
+70daaadae409	2026-07-03	from_cutoff	0	param_prefix_added	param_prefix_added:p_	servers/rendering/renderer_rd/forward_clustered/scene_shader_forward_clustered.cpp	is_multiview	p_is_multiview	1	param	param	method SceneShaderForwardClustered::get_default_shader_rd			1	1
+70daaadae409	2026-07-03	from_cutoff	0	param_prefix_added	param_prefix_added:p_	servers/rendering/renderer_rd/forward_clustered/scene_shader_forward_clustered.h	is_multiview	p_is_multiview	1						0	0
+70daaadae409	2026-07-03	from_cutoff	0	param_prefix_added	param_prefix_added:p_	servers/rendering/renderer_rd/forward_mobile/scene_shader_forward_mobile.cpp	is_multiview	p_is_multiview	1	param	param	method SceneShaderForwardMobile::get_default_shader_rd			1	1
+70daaadae409	2026-07-03	from_cutoff	0	param_prefix_added	param_prefix_added:p_	servers/rendering/renderer_rd/forward_mobile/scene_shader_forward_mobile.h	is_multiview	p_is_multiview	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/config/engine.cpp	info_count	p_info_count	1	param	param	function array_from_info_count			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/config/engine.cpp	info_list	p_info_list	1	param	param	function array_from_info_count			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/config/project_settings.h	props	p_props	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/crypto/crypto.h	string	p_string	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/debugger_marshalls.cpp	max_size	p_max_size	1	param	param	method DebuggerMarshalls::ScriptStackVariable::serialize			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/debugger_marshalls.h	max_size	p_max_size	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/local_debugger.cpp	names	p_names	1	param	param	method LocalDebugger::print_variables			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/local_debugger.cpp	values	p_values	1	param	param	method LocalDebugger::print_variables			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/local_debugger.cpp	variable_prefix	p_variable_prefix	1	param	param	method LocalDebugger::print_variables			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/local_debugger.h	names	p_names	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/local_debugger.h	values	p_values	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/local_debugger.h	variable_prefix	p_variable_prefix	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/debugger/remote_debugger_peer.cpp	tcp_client	p_tcp_client	1	param	param	method RemoteDebuggerPeerTCP::_try_connect			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/error/error_macros.h	fatal	p_fatal	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/extension/extension_api_dump.cpp	index	p_index	1	param	param	method ?.operator[]			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/extension/extension_api_dump.cpp	metadata	p_metadata	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input.cpp	mapping	p_mapping	1	param	param	method Input::_get_mapped_hat_events			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input.cpp	output	p_output	1	param	param	method Input::_get_output_axis			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input.h	mapping	p_mapping	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input.h	output	p_output	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input_enums.h	button	p_button	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input_event.cpp	event	p_event	1	param	param	method InputEventWithModifiers::set_modifiers_from_event			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input_event.h	event	p_event	1		param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/input/input_event_codec.cpp	bools	p_bools	1	param	param	function decode_key_modifier_state			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/config_file.cpp	file	p_file	1	param	param	method ConfigFile::_internal_save			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/config_file.h	file	p_file	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/file_access_zip.cpp	address	r_address	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/file_access_zip.cpp	buf	r_buf	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	buf	p_buf	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	items	p_items	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	mode	p_mode	1	param	param	function godot_open			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	offset	p_offset	1	param	param	function godot_seek			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	opaque	p_opaque	1	param	param	function godot_seek			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	origin	p_origin	1	param	param	function godot_seek			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	size	p_size	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/file_access_zip.cpp	stream	p_stream	1	param	param	function godot_seek			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/image.cpp	bump_scale	p_bump_scale	1	param	param	method Image::bump_map_to_normal_map			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/image.cpp	scale	p_scale	1	param	param	method Image::load_svg_from_buffer			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/image.h	bump_scale	p_bump_scale	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/image.h	ofs	p_ofs	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/image.h	ptr	r_ptr	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/image.h	ptr	p_ptr	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/image.h	scale	p_scale	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/ip.cpp	self	p_self	1	param	param	method _IP_ResolverPrivate._thread_function			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/ip_address.cpp	is_v6	p_is_v6	1	param	param	method IPAddress::IPAddress			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/ip_address.h	is_v6	p_is_v6	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.cpp	array	r_array	1	param	param	method JSON::_parse_array			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.cpp	index	r_index	1	param	param	method JSON::_parse_array			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.cpp	line	r_line	1	param	param	method JSON::_parse_array			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.cpp	object	r_object	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.h	array	r_array	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.h	index	r_index	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.h	line	r_line	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.h	object	r_object	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/json.h	value	r_value	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/logger.cpp	value	p_value	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/logger.h	value	p_value	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/marshalls.cpp	count	p_count	1	param	param	function vector3_to_float32_array			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/marshalls.cpp	header	r_header	1	param	param	function _encode_container_type_header			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/marshalls.cpp	vecs	p_vecs	1	param	param	function vector3_to_float32_array			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/marshalls.h	count	p_count	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/marshalls.h	vecs	p_vecs	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/net_socket.h	timeout	p_timeout	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/packed_data_container.cpp	err	r_err	1	param	param	method PackedDataContainer::_get_at_ofs			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/packed_data_container.cpp	string_cache	r_string_cache	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/packed_data_container.cpp	tmpdata	r_tmpdata	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/packed_data_container.h	err	r_err	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/packed_data_container.h	string_cache	r_string_cache	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/packed_data_container.h	tmpdata	r_tmpdata	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/remote_filesystem_client.cpp	modified_time	r_modified_time	1	param	param	method RemoteFilesystemClient::_store_file			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/remote_filesystem_client.h	modified_time	r_modified_time	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_format_binary.cpp	count	p_count	1	param	param	function read_reals			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/resource_format_binary.cpp	dst	r_dst	1	param	param	function read_reals			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/resource_format_binary.cpp	external_resources	r_external_resources	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/resource_format_binary.cpp	resource_map	r_resource_map	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/resource_format_binary.cpp	string_map	r_string_map	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/resource_format_binary.h	external_resources	r_external_resources	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/resource_format_binary.h	resource_map	r_resource_map	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/resource_format_binary.h	string_map	r_string_map	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_loader.cpp	path	p_path	1	param	param	method ResourceLoader::_find_custom_resource_format_loader			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_loader.cpp	script_path	p_script_path	1	param	param	method ResourceLoader::add_custom_resource_format_loader			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_loader.h	path	p_path	1		param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_loader.h	script_path	p_script_path	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_saver.cpp	path	p_path	1	param	param	method ResourceSaver::_find_custom_resource_format_saver			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_saver.cpp	script_path	p_script_path	1	param	param	method ResourceSaver::add_custom_resource_format_saver			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_saver.h	path	p_path	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/resource_saver.h	script_path	p_script_path	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/stream_peer_gzip.cpp	buffer_size	p_buffer_size	1	param	param	method StreamPeerGZIP::_start			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/stream_peer_gzip.h	buffer_size	p_buffer_size	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/xml_parser.cpp	end	p_end	1	param	param	method XMLParser::_set_text			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/xml_parser.cpp	start	p_start	1	param	param	method XMLParser::_set_text			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/xml_parser.h	end	p_end	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/xml_parser.h	start	p_start	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/io/zip_io.cpp	address	r_address	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	buf	p_buf	1	param	param	function zipio_write			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	items	p_items	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	mode	p_mode	1	param	param	function zipio_open			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	offset	p_offset	1	param	param	function zipio_seek			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	opaque	p_opaque	1	param	param	function zipio_testerror			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	origin	p_origin	1	param	param	function zipio_seek			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	size	p_size	1	param	param	function zipio_write			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.cpp	stream	p_stream	1	param	param	function zipio_testerror			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	address	p_address	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	buf	p_buf	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	items	p_items	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	mode	p_mode	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	offset	p_offset	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	opaque	p_opaque	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	origin	p_origin	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	size	p_size	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/io/zip_io.h	stream	p_stream	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/a_star.cpp	bidirectional	p_bidirectional	1	param	param	method AStar3D::are_points_connected			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/a_star.h	bidirectional	p_bidirectional	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/basis.cpp	rotref	r_rotref	1	param	param	method Basis::rotref_posscale_decomposition			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/basis.h	rotref	r_rotref	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/bvh.h	aabb	p_aabb	1	param	param	function _add_changed_item			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/bvh.h	expanded_abb_from	p_expanded_abb_from	1	param	param	function _find_leavers			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/color.cpp	string	r_string	1	param	param	function _append_hex			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/convex_hull.cpp	amount	p_amount	1		param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/disjoint_set.h	out_members	r_out_members	1	param	param	method DisjointSet<T, H, C, AL>::get_members			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/disjoint_set.h	out_representatives	r_out_representatives	1	param	param	method DisjointSet<T, H, C, AL>::get_representatives			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/disjoint_set.h	out_roots	r_out_roots	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/disjoint_set.h	representative	p_representative	1	param	param	method DisjointSet<T, H, C, AL>::get_members			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/dynamic_bvh.cpp	leaf	r_leaf	1	param	param	method DynamicBVH::_update			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.cpp	lookahead	p_lookahead	1	param	param	method DynamicBVH::_update			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.cpp	passes	p_passes	1	param	param	method DynamicBVH::optimize_incremental			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.h	bounds	p_bounds	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.h	depth	p_depth	1	param	param	method Node.get_max_depth			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.h	lambda_max	p_lambda_max	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.h	lambda_min	p_lambda_min	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/dynamic_bvh.h	leaf	r_leaf	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/dynamic_bvh.h	leaves	r_leaves	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.h	lookahead	p_lookahead	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/dynamic_bvh.h	maxdepth	r_maxdepth	1	param	param	method Node.get_max_depth			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/dynamic_bvh.h	passes	p_passes	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/dynamic_bvh.h	tmin	r_tmin	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_2d.cpp	is_a_open	p_is_a_open	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_2d.h	is_a_open	p_is_a_open	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_3d.cpp	len_x	p_len_x	1	param	param	function _plot_face			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_3d.cpp	len_y	p_len_y	1	param	param	function _plot_face			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_3d.cpp	len_z	p_len_z	1	param	param	function _plot_face			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/math/geometry_3d.cpp	p_error	r_error	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/math/geometry_3d.cpp	p_faces	r_faces	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_3d.cpp	stride	p_stride	1	param	param	function edt			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_3d.h	maxbox	p_maxbox	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_3d.h	polygon	p_polygon	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/geometry_3d.h	triverts	p_triverts	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/random_pcg.h	bounds	p_bounds	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/triangle_mesh.h	max_alloc	r_max_alloc	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/triangle_mesh.h	max_depth	r_max_depth	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/triangulate.cpp	include_edges	p_include_edges	1	param	param	method Triangulate::is_inside_triangle			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/triangulate.cpp	result	r_result	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/triangulate.h	include_edges	p_include_edges	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/math/triangulate.h	relaxed	p_relaxed	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/math/triangulate.h	result	r_result	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/object/class_db.cpp	method_name	p_method_name	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/object/class_db.cpp	type	r_type	1	param	param	method ClassDB::_bind_compatibility			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/object/class_db.h	method_name	p_method_name	1		param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/object/class_db.h	type	r_type	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/object/method_info.h	ret	p_ret	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/object/script_instance.cpp	state	r_state	1	param	param	method ScriptInstance::get_property_state			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/object/script_instance.h	state	r_state	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/object/script_language_extension.h	state	r_state	1	param	param	function get_property_state			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/object/worker_thread_pool.h	task	p_task	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/os/os.h	argc	p_argc	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/os/os.h	argv	p_argv	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/os/os.h	read_stderr	p_read_stderr	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/os/os.h	utc	p_utc	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	base	p_base	1	param	param	method String::num_uint64			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	capitalize_hex	p_capitalize_hex	1	param	param	method String::num_uint64			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	case_insensitive	p_case_insensitive	1	param	param	method String::_base_is_subsequence_of			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	character	p_character	1	param	param	method String::lpad			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/string/ustring.cpp	error	r_error	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	left	p_left	1	param	param	method String::strip_edges			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	min_length	p_min_length	1	param	param	method String::lpad			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	parts	p_parts	1	param	param	method String::join			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	placeholder	p_placeholder	1	param	param	method String::format			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	quotechar	p_quotechar	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	right	p_right	1	param	param	method String::strip_edges			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.cpp	values	p_values	1	param	param	method String::format			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	base	p_base	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	capitalize_hex	p_capitalize_hex	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	case_insensitive	p_case_insensitive	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	character	p_character	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/string/ustring.h	error	r_error	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	left	p_left	1		param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	min_length	p_min_length	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	parts	p_parts	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	placeholder	p_placeholder	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	quotechar	p_quotechar	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	right	p_right	1		param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/string/ustring.h	values	p_values	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/command_queue_mt.h	args	p_args	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/hashfuncs.cpp	key	p_key	1	param	param	function hash_murmur3_buffer			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/hashfuncs.cpp	length	p_length	1	param	param	function hash_murmur3_buffer			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/hashfuncs.cpp	seed	p_seed	1	param	param	function hash_murmur3_buffer			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/hashfuncs.h	key	p_key	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/hashfuncs.h	length	p_length	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/hashfuncs.h	seed	p_seed	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/iterable.h	begin	p_begin	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/iterable.h	end	p_end	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/list.h	where	p_where	1	param	param	function move_before			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/rb_map.h	max_d	p_max_d	1	param	param	function _calculate_depth			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/rb_set.h	max_d	p_max_d	1	param	param	function _calculate_depth			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/sort_array.h	a_index	p_a_index	1	param	param	method SortArray.median_of_3_index			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/sort_array.h	b_index	p_b_index	1	param	param	method SortArray.median_of_3_index			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/sort_array.h	c_index	p_c_index	1	param	param	method SortArray.median_of_3_index			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/span.h	compare	p_compare	1	param	param	method Span<T>::bisect			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/tuple.h	rest	p_rest	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/templates/vector.h	args	p_args	1	param	param	function sort_custom			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/array.cpp	recursion_count	p_recursion_count	1	param	param	method Array::recursive_duplicate			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/array.h	recursion_count	p_recursion_count	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/binder_common.h	base	p_base	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/binder_common.h	default_values	p_default_values	1	param	param	function call_with_variant_args_static_dv			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/binder_common.h	info	r_info	1	param	param	function call_get_argument_type_info			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/binder_common.h	type	r_type	1	param	param	function call_get_argument_type_helper			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/container_type_validate.h	inout_variant	r_inout_variant	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/dictionary.cpp	recursion_count	p_recursion_count	1	param	param	method Dictionary::recursive_duplicate			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/dictionary.h	recursion_count	p_recursion_count	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/type_info.h	param	p_param	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/type_info.h	value	r_value	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.cpp	recursion_count	p_recursion_count	1	param	param	function stringify_vector			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.cpp	semantic_comparison	p_semantic_comparison	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.cpp	vec	p_vec	1	param	param	function stringify_vector			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant.h	base	r_base	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant.h	err_code	r_err_code	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.h	key	p_key	1		param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.h	left	p_left	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant.h	oob	r_oob	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.h	recursion_count	p_recursion_count	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.h	right	p_right	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant.h	semantic_comparison	p_semantic_comparison	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_call.cpp	method	p_method	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_construct.cpp	base	p_base	1	param	param	method Variant::construct			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_construct.h	base	p_base	1	param	param	method VariantConstructorFromArray.ptr_construct			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_construct.h	base	r_base	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_op.cpp	left	p_left	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_op.cpp	right	p_right	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_op.h	left	p_left	1	param	param	method OperatorEvaluatorObjectHasPropertyStringName.validated_evaluate			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_op.h	right	p_right	1	param	param	method OperatorEvaluatorObjectHasPropertyStringName.validated_evaluate			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_parser.cpp	line	r_line	1	param	param	method VariantParser::parse_tag			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_parser.cpp	object	r_object	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_parser.cpp	strings	r_strings	1	param	param	method VariantParser::_parse_enginecfg			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_parser.h	array	r_array	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_parser.h	line	r_line	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_parser.h	object	r_object	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_parser.h	strings	r_strings	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_setget.cpp	base	p_base	1	param	param	method VariantKeyedSetGetObject.ptr_has			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_setget.cpp	base	r_base	1	param	param	method VariantIndexedSetGet_String.ptr_set			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_setget.cpp	err_code	r_err_code	1	param	param	method Variant::get			0	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_setget.cpp	key	p_key	1	param	param	method VariantKeyedSetGetObject.ptr_has			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_setget.cpp	oob	r_oob	1	param	param	method VariantIndexedSetGet_String.validated_set			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_setget.cpp	recursion_count	p_recursion_count	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_setget.cpp	value	r_value	1	param	param	method VariantKeyedSetGetObject.ptr_get			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_setget.h	base	r_base	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_setget.h	base	p_base	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_setget.h	member	r_member	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_setget.h	member	p_member	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:r_	core/variant/variant_setget.h	valid	r_valid	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_setget.h	value	p_value	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	angle_deg	p_angle_deg	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	angle_rad	p_angle_rad	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	arg	p_arg	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	curve	p_curve	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	delta	p_delta	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	deviation	p_deviation	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	error	p_error	1	param	param	method VariantUtilityFunctions::error_string			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	from	p_from	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	istart	p_istart	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	istop	p_istop	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	length	p_length	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	linear	p_linear	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	max	p_max	1	param	param	method VariantUtilityFunctions::clamp			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	mean	p_mean	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	min	p_min	1	param	param	method VariantUtilityFunctions::clamp			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	obj	p_obj	1	param	param	method VariantUtilityFunctions::weakref			1	1
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	ostart	p_ostart	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	ostop	p_ostop	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	post	p_post	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	post_t	p_post_t	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	pre	p_pre	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	pre_t	p_pre_t	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	step	p_step	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	to_t	p_to_t	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.cpp	weight	p_weight	1	param	param				0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	angle_deg	p_angle_deg	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	angle_rad	p_angle_rad	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	arg	p_arg	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	curve	p_curve	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	delta	p_delta	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	deviation	p_deviation	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	error	p_error	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	from	p_from	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	istart	p_istart	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	istop	p_istop	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	length	p_length	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	linear	p_linear	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	max	p_max	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	mean	p_mean	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	min	p_min	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	obj	p_obj	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	ostart	p_ostart	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	ostop	p_ostop	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	post	p_post	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	post_t	p_post_t	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	pre	p_pre	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	pre_t	p_pre_t	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	step	p_step	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	to_t	p_to_t	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	val	p_val	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	value	p_value	1						0	0
+a3088fecf183	2026-07-13	from_cutoff	1	param_prefix_added	param_prefix_added:p_	core/variant/variant_utility.h	weight	p_weight	1						0	0
+65e5dfd4855d	2026-07-16	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/shader/shader_text_editor.cpp	column	p_column	1		param				0	0
+45e4034f5ad1	2026-07-18	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/script/find_in_files.cpp	dialog	p_dialog	1		param				0	0
+45e4034f5ad1	2026-07-18	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/script/find_in_files.cpp	replace_mode	p_replace_mode	1		param				0	0
+45e4034f5ad1	2026-07-18	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/script/find_in_files.h	dialog	p_dialog	1						0	0
+45e4034f5ad1	2026-07-18	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/script/find_in_files.h	replace_mode	p_replace_mode	1						0	0
+8f25d413a2b0	2026-07-21	from_cutoff	0	p_to_r_prefix	p_to_r_prefix	core/variant/variant_construct.cpp	p_base	r_base	1	param	param	method Variant::construct			1	1
+01795c253776	2026-07-23	from_cutoff	0	param_prefix_added	param_prefix_added:p_	drivers/metal/rendering_device_driver_metal3.cpp	result	p_result	1		param				0	0
+9b024fd2edd1	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	modules/tilemap/editor/tile_set_atlas_source_editor.cpp	parent	p_parent	1		param				0	0
+9b024fd2edd1	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	modules/tilemap/editor/tile_set_atlas_source_editor.cpp	property	p_property	1		param				0	0
+9b024fd2edd1	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	modules/tilemap/editor/tile_set_atlas_source_editor.cpp	text	p_text	1		param				0	0
+fe27ded36f76	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/scene/canvas_item_editor_plugin.cpp	commit_bones	p_commit_bones	1	param	param				0	0
+fe27ded36f76	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/scene/canvas_item_editor_plugin.cpp	restore_bones	p_restore_bones	1	param	param				0	0
+fe27ded36f76	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/scene/canvas_item_editor_plugin.cpp	save_bones	p_save_bones	1	param	param				0	0
+fe27ded36f76	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/scene/canvas_item_editor_plugin.h	commit_bones	p_commit_bones	1						0	0
+fe27ded36f76	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/scene/canvas_item_editor_plugin.h	restore_bones	p_restore_bones	1						0	0
+fe27ded36f76	2026-07-31	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/scene/canvas_item_editor_plugin.h	save_bones	p_save_bones	1						0	0
+f3fd9519b918	2026-08-10	from_cutoff	0	param_prefix_added	param_prefix_added:p_	core/object/script_language_extension.h	code	p_code	1		param				0	0
+554db51ec895	2026-08-11	from_cutoff	0	param_prefix_added	param_prefix_added:p_	scene/resources/resource_format_text.cpp	parser	p_parser	1	param	param				0	0
+554db51ec895	2026-08-11	from_cutoff	0	param_prefix_added	param_prefix_added:p_	scene/resources/resource_format_text.h	parser	p_parser	1						0	0
+206cc3b68fc7	2026-08-12	from_cutoff	0	param_prefix_added	param_prefix_added:p_	servers/rendering/renderer_rd/forward_mobile/render_forward_mobile.cpp	pass_mode	p_pass_mode	1		param				0	0
+0ceb0a515d9d	2026-08-14	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/run/game_view_plugin.cpp	title	p_title	1	param	param				0	0
+0ceb0a515d9d	2026-08-14	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/run/game_view_plugin.h	title	p_title	1						0	0
+2de017fe681e	2026-08-25	from_cutoff	0	param_prefix_added	param_prefix_added:p_	modules/visual_shader/editor/visual_shader_editor_plugin.cpp	shader_type	p_shader_type	1		param				0	0
+2de017fe681e	2026-08-25	from_cutoff	0	param_prefix_added	param_prefix_added:p_	modules/visual_shader/visual_shader.cpp	from	p_from	1		param				0	0
+b89cd9d9180a	2026-08-25	from_cutoff	0	param_prefix_added	param_prefix_added:p_	editor/docks/scene_tree_dock.cpp	to_node	p_to_node	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_instance.h	p_list	r_list	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_instance.h	p_properties	r_properties	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.cpp	p_list	r_list	1	param	param	method PlaceHolderScriptInstance::get_method_list			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.cpp	p_properties	r_properties	1	param	param	method PlaceHolderScriptInstance::get_property_list			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_annotations	r_annotations	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_constants	r_constants	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_functions	r_functions	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_globals	r_globals	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_info_arr	r_info_arr	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_list	r_list	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_locals	r_locals	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_members	r_members	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_properties	r_properties	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language.h	p_values	r_values	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_annotations	r_annotations	1	param	param	method ScriptLanguageExtension.get_public_annotations			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_constants	r_constants	1	param	param	method ScriptLanguageExtension.get_public_constants			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_functions	r_functions	1	param	param	method ScriptLanguageExtension.get_public_functions			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_globals	r_globals	1	param	param	method ScriptLanguageExtension.debug_get_globals			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_info_arr	r_info_arr	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_list	r_list	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_members	r_members	1	param	param	method ScriptLanguageExtension.debug_get_stack_level_members			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	core/object/script_language_extension.h	p_values	r_values	1	param	param	method ScriptLanguageExtension.debug_get_globals			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.cpp	p_constants	r_constants	1	param	param	method GDScript::get_constants			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.cpp	p_info_arr	r_info_arr	1	param	param	method GDScriptLanguage::profiling_get_frame_data			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.cpp	p_list	r_list	1	param	param	method GDScriptInstance::get_method_list			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.cpp	p_members	r_members	1	param	param	method GDScript::get_members			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.cpp	p_properties	r_properties	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_annotations	r_annotations	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_constants	r_constants	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_functions	r_functions	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_globals	r_globals	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_info_arr	r_info_arr	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_list	r_list	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_locals	r_locals	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_members	r_members	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_properties	r_properties	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript.h	p_values	r_values	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript_editor.cpp	p_annotations	r_annotations	1	param	param	method GDScriptLanguage::get_public_annotations			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript_editor.cpp	p_constants	r_constants	1	param	param	method GDScriptLanguage::get_public_constants			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript_editor.cpp	p_functions	r_functions	1	param	param	method GDScriptLanguage::get_public_functions			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript_editor.cpp	p_globals	r_globals	1	param	param	method GDScriptLanguage::debug_get_globals			0	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript_editor.cpp	p_locals	r_locals	1	param	param	method GDScriptLanguage::debug_get_stack_level_locals			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript_editor.cpp	p_members	r_members	1	param	param	method GDScriptLanguage::debug_get_stack_level_members			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/gdscript/gdscript_editor.cpp	p_values	r_values	1	param	param	method GDScriptLanguage::debug_get_globals			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.cpp	p_list	r_list	1	param	param	method CSharpInstance::get_method_list			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.cpp	p_members	r_members	1	param	param	method CSharpScript::get_members			1	1
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.cpp	p_properties	r_properties	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_annotations	r_annotations	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_constants	r_constants	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_functions	r_functions	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_info_arr	r_info_arr	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_list	r_list	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_locals	r_locals	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_members	r_members	1	param	param				0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_properties	r_properties	1						0	0
+98d077052b37	2026-08-31	from_cutoff	1	p_to_r_prefix	p_to_r_prefix	modules/mono/csharp_script.h	p_values	r_values	1	param	param				0	0
+a26a12a47722	2026-09-22	from_deepseek_release	0	param_prefix_added	param_prefix_added:p_	modules/openxr/extensions/spatial_container/openxr_spatial_container_self_rendering_extension.cpp	space	p_space	1		param				0	0
+587f3b2311d3	2026-09-25	from_deepseek_release	0	param_prefix_added	param_prefix_added:p_	scene/resources/animation.cpp	post	p_post	1		param				0	0
+587f3b2311d3	2026-09-25	from_deepseek_release	0	param_prefix_added	param_prefix_added:p_	scene/resources/animation.cpp	post_t	p_post_t	1		param				0	0
+587f3b2311d3	2026-09-25	from_deepseek_release	0	param_prefix_added	param_prefix_added:p_	scene/resources/animation.cpp	pre	p_pre	1		param				0	0
+587f3b2311d3	2026-09-25	from_deepseek_release	0	param_prefix_added	param_prefix_added:p_	scene/resources/animation.cpp	pre_t	p_pre_t	1		param				0	0
+587f3b2311d3	2026-09-25	from_deepseek_release	0	param_prefix_added	param_prefix_added:p_	scene/resources/animation.cpp	to_t	p_to_t	1		param				0	0
+615a71b1fc17	2026-10-12	from_deepseek_release	0	p_to_r_prefix	p_to_r_prefix	modules/openxr/openxr_api.h	p_should_render	r_should_render	1						0	0

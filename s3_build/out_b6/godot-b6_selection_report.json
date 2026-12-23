@@ -1,0 +1,64 @@
+{
+  "mode": "target",
+  "pair": "godot-b6",
+  "pool_at_cap3": 1601,
+  "pool_units": 4720,
+  "reduced": false,
+  "s_target": 100,
+  "s_used": 100,
+  "seed": "athena2-b1-v1",
+  "sides": {
+    "dev": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "G1": 2,
+        "G6": 1479
+      },
+      "pool_files": 214,
+      "pool_units": 1481,
+      "quota": {
+        "G1": 2,
+        "G6": 28
+      },
+      "selected": 30,
+      "selected_by_stratum": {
+        "G1": 2,
+        "G6": 28
+      },
+      "selected_files": 25,
+      "supply": {
+        "G1": 2,
+        "G6": 444
+      }
+    },
+    "test": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "G1": 9,
+        "G6": 3230
+      },
+      "pool_files": 537,
+      "pool_units": 3239,
+      "quota": {
+        "G1": 9,
+        "G6": 61
+      },
+      "selected": 70,
+      "selected_by_stratum": {
+        "G1": 9,
+        "G6": 61
+      },
+      "selected_files": 59,
+      "supply": {
+        "G1": 9,
+        "G6": 1147
+      }
+    }
+  },
+  "strata": [
+    "G1",
+    "G6"
+  ]
+}

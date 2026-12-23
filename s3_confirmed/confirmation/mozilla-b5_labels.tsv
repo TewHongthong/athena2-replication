@@ -1,0 +1,101 @@
+task_id	pair	side	rank	stratum	path	line	item	flags	decision	reason	note
+mozilla-b5-ee3401783f-f87a78	mozilla-b5	dev	1	field_nonpublic	parser/html/nsHtml5OplessBuilder.h	37	kRecyclableLength		remove	not_a_violation	const named constant using k-Upper convention
+mozilla-b5-c71812e20c-ac5a3f	mozilla-b5	dev	2	field_nonpublic	dom/media/webrtc/transport/stun_socket_filter.cpp	303	id_		keep		
+mozilla-b5-96c1d33524-4ad8ef	mozilla-b5	dev	3	method	dom/xslt/xpath/txNameTest.cpp	80	toString		keep		
+mozilla-b5-92951ef512-62b3fc	mozilla-b5	dev	4	method	dom/base/nsWindowSizes.h	22	add		keep		
+mozilla-b5-3b9f938f27-028e6a	mozilla-b5	dev	5	method	accessible/windows/ia2/ia2AccessibleTextSelectionContainer.cpp	18	get_selections		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-081c552d40-66da4b	mozilla-b5	dev	6	method	toolkit/components/places/nsNavHistoryResult.cpp	1048	SortComparison_TagsLess		keep		
+mozilla-b5-32120137d8-bdb082	mozilla-b5	dev	7	method	xpcom/string/nsUTF8Utils.h	34	bytes		keep		
+mozilla-b5-7e44f3807a-da4ada	mozilla-b5	dev	8	method	xpcom/string/nsCharTraits.h	97	compareASCII		keep		
+mozilla-b5-d4e74646db-7e434b	mozilla-b5	dev	9	method	toolkit/components/places/nsNavHistoryResult.cpp	1000	SortComparison_URILess		keep		
+mozilla-b5-88c72f0dfd-43fc18	mozilla-b5	dev	10	method	dom/xslt/xpath/txNodeSet.cpp	440	stringValue		keep		
+mozilla-b5-765057404b-433e85	mozilla-b5	dev	11	method	accessible/windows/ia2/ia2AccessibleAction.cpp	39	nActions		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-bd287ece0d-bc8a1b	mozilla-b5	dev	12	method	dom/xslt/xslt/txMozillaXSLTProcessor.cpp	208	getValue		keep		
+mozilla-b5-b2ae5af709-1e5ef1	mozilla-b5	dev	13	method	layout/generic/nsLineBox.h	839	begin	stl_style_name	remove	external_interface	STL iterator / range-for begin()
+mozilla-b5-c71796354f-d51cb8	mozilla-b5	dev	14	method	storage/mozStorageBindingParams.cpp	111	lock		keep		
+mozilla-b5-5c784e742f-a54984	mozilla-b5	dev	15	method	toolkit/components/places/nsNavHistoryResult.cpp	917	SortComparison_TitleLess		keep		
+mozilla-b5-0dd92ee9db-b46590	mozilla-b5	dev	16	method	dom/xslt/xpath/txExpr.cpp	7	evaluateToBool		keep		
+mozilla-b5-a352f6c750-095206	mozilla-b5	dev	17	method	storage/mozStorageBindingParams.cpp	141	bind		keep		
+mozilla-b5-f98af9a3ff-530cf7	mozilla-b5	dev	18	method	dom/media/mediacapabilities/MediaCapabilities.cpp	123	format		remove	external_interface	fmt::formatter interface format()
+mozilla-b5-459c53a3ca-dddd5f	mozilla-b5	dev	19	method	xpcom/string/nsCharTraits.h	125	compareASCIINullTerminated		keep		
+mozilla-b5-0193490907-18a3df	mozilla-b5	dev	20	method	dom/xslt/xml/txXMLUtils.cpp	102	isWhitespace		keep		
+mozilla-b5-651f704c17-143906	mozilla-b5	dev	21	method	dom/xslt/xml/txXMLUtils.cpp	149	getXMLSpacePreserve		keep		
+mozilla-b5-938e6c4c24-fa9fad	mozilla-b5	dev	22	method	dom/xslt/xslt/txXSLTNumber.cpp	397	getSiblingCount		keep		
+mozilla-b5-cfba9cbc6c-d0b28a	mozilla-b5	dev	23	method	xpcom/string/nsCharTraits.h	300	compareASCIINullTerminated		keep		
+mozilla-b5-5ed6ac1bb7-89c9e9	mozilla-b5	dev	24	method	dom/xslt/xslt/txEXSLTFunctions.cpp	744	isSensitiveTo		keep		
+mozilla-b5-5eeb7fc52a-c7cdb8	mozilla-b5	dev	25	method	layout/generic/nsLineBox.h	893	rbegin		remove	external_interface	STL reverse iterator rbegin()
+mozilla-b5-7af383d4c0-c0d9d4	mozilla-b5	dev	26	method	dom/xslt/xslt/txStylesheetCompiler.cpp	45	setBaseURI		keep		
+mozilla-b5-88214bb0a5-a013f7	mozilla-b5	dev	27	method	accessible/windows/ia2/ia2AccessibleAction.cpp	59	doAction		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-f7d6442b7a-dc5909	mozilla-b5	dev	28	method	dom/xslt/xslt/txEXSLTFunctions.cpp	641	isSensitiveTo		keep		
+mozilla-b5-b2bd7a63dd-96172c	mozilla-b5	dev	29	method	dom/media/webrtc/transportbridge/MediaPipeline.cpp	1039	TransportReady_s		keep		
+mozilla-b5-112d3bac67-424497	mozilla-b5	dev	30	method	xpcom/string/nsTextFormatter.h	50	snprintf		keep		
+mozilla-b5-60db9b7bd4-06904f	mozilla-b5	test	1	field_nonpublic	dom/media/webrtc/jsapi/PeerConnectionImpl.cpp	192	isCopy		keep		
+mozilla-b5-dcf0a5028b-901118	mozilla-b5	test	2	field_nonpublic	dom/media/webrtc/common/Wrapper.h	82	lock_		keep		
+mozilla-b5-b59a10013f-724538	mozilla-b5	test	3	field_nonpublic	dom/media/MediaData.h	550	m8bpcPlanes		remove	not_a_violation	Follows m-prefix convention; next char is digit 8
+mozilla-b5-e67d14120a-ed6db2	mozilla-b5	test	4	field_nonpublic	widget/android/nsAppShell.h	152	appShell		keep		
+mozilla-b5-959c371587-857207	mozilla-b5	test	5	field_nonpublic	widget/android/nsAppShell.h	65	lambda		keep		
+mozilla-b5-b41ceff9b9-eda2f9	mozilla-b5	test	6	field_nonpublic	dom/media/webrtc/transport/runnable_utils.h	211	ref_		keep		
+mozilla-b5-677d97f8d9-e08d70	mozilla-b5	test	7	field_nonpublic	dom/media/webaudio/blink/DenormalDisabler.h	138	m_savedCSR		remove	external_interface	Imported Blink/WebKit code (dom/media/webaudio/blink)
+mozilla-b5-1c379e4bb3-adc3cf	mozilla-b5	test	8	field_nonpublic	dom/media/gmp-plugin-openh264/gmp-fake-openh264.cpp	120	t_		keep		
+mozilla-b5-a02aa4e596-05e61a	mozilla-b5	test	9	field_nonpublic	dom/media/webrtc/transport/test_nr_socket.h	281	send_queue_		keep		
+mozilla-b5-f4b062029a-9be985	mozilla-b5	test	10	field_nonpublic	widget/android/nsAppShell.h	74	baseEvent		keep		
+mozilla-b5-ff6c7fa72f-609cac	mozilla-b5	test	11	field_nonpublic	dom/media/webrtc/common/Wrapper.h	73	lock_		keep		
+mozilla-b5-eb8eb112b6-18e882	mozilla-b5	test	12	field_nonpublic	dom/canvas/WebGLContext.h	1399	webgl		keep		
+mozilla-b5-88f6e0698f-785780	mozilla-b5	test	13	field_nonpublic	dom/media/webrtc/transport/ipc/StunAddrsRequestParent.h	74	sOutstandingQueries		keep		
+mozilla-b5-1c77fd2af8-310ae9	mozilla-b5	test	14	field_nonpublic	dom/media/platforms/agnostic/DAV1DDecoder.cpp	227	p		keep		
+mozilla-b5-0081c8d795-cd657b	mozilla-b5	test	15	method	dom/security/nsCSPUtils.cpp	1132	visit		keep		
+mozilla-b5-c8e102b409-cab821	mozilla-b5	test	16	method	dom/media/webaudio/blink/HRTFPanner.cpp	94	calculateDesiredAzimuthIndexAndBlend		remove	external_interface	Imported Blink/WebKit code (dom/media/webaudio/blink)
+mozilla-b5-4f8c9e7d92-82d4bb	mozilla-b5	test	17	method	storage/mozStorageAsyncStatementExecution.cpp	385	notifyError		keep		
+mozilla-b5-400385c9d7-9ddeea	mozilla-b5	test	18	method	parser/html/nsHtml5TreeBuilderCppSupplement.h	2158	getDocumentFragmentForTemplate		remove	external_interface	Method name forced by Java-translated nsHtml5TreeBuilder
+mozilla-b5-745d0b8891-3eacbb	mozilla-b5	test	19	method	storage/mozStorageConnection.cpp	1939	synchronousClose		keep		
+mozilla-b5-1602df0d40-103abc	mozilla-b5	test	20	method	dom/bindings/ObservableArrayProxyHandler.cpp	195	has		remove	external_interface	Overrides js::ForwardingProxyHandler::has
+mozilla-b5-a5eb37e254-e06611	mozilla-b5	test	21	method	parser/html/nsHtml5StreamParserPtr.h	128	get_address		keep		
+mozilla-b5-7cee53fa13-6f7a62	mozilla-b5	test	22	method	dom/media/webrtc/transport/nricectx.cpp	568	trickle_cb		keep		
+mozilla-b5-0776aa3107-4ce533	mozilla-b5	test	23	method	dom/xslt/xslt/txInstructions.cpp	606	execute		keep		
+mozilla-b5-3cbf4324b7-0e74da	mozilla-b5	test	24	method	dom/media/webrtc/transport/nricectx.cpp	807	internal_DeinitializeGlobal		keep		
+mozilla-b5-b0f3284165-aecc98	mozilla-b5	test	25	method	dom/gamepad/cocoa/CocoaGamepad.cpp	111	lookupButton		keep		
+mozilla-b5-a20d21a936-2d40ae	mozilla-b5	test	26	method	dom/xslt/xslt/txInstructions.cpp	426	execute		keep		
+mozilla-b5-f909919a15-a06b84	mozilla-b5	test	27	method	toolkit/components/url-classifier/LookupCacheV4.cpp	64	getPrefix		keep		
+mozilla-b5-8d0e6c5909-86a4ce	mozilla-b5	test	28	method	dom/media/webrtc/transport/nr_socket_prsock.cpp	1523	destroy_i		keep		
+mozilla-b5-c4a0592982-bf0cdc	mozilla-b5	test	29	method	uriloader/base/nsDocLoader.cpp	968	doStartURLLoad		keep		
+mozilla-b5-df63337f99-c01fde	mozilla-b5	test	30	method	dom/media/webrtc/transport/ipc/StunAddrsRequestParent.cpp	123	Recv__delete__		remove	external_interface	IPDL generated actor protocol method Recv__delete__
+mozilla-b5-cdfa54bed6-a5d869	mozilla-b5	test	31	method	dom/xslt/xslt/txXSLTPatterns.cpp	36	matches		keep		
+mozilla-b5-e0781d9aa0-2f4c86	mozilla-b5	test	32	method	accessible/windows/ia2/ia2AccessibleTableCell.cpp	175	get_isSelected		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-885b4252b0-8864a6	mozilla-b5	test	33	method	dom/base/MaybeCrossOriginObject.cpp	426	isExtensible		remove	external_interface	Overrides js::BaseProxyHandler::isExtensible
+mozilla-b5-070e575d62-b743c8	mozilla-b5	test	34	method	storage/mozStorageAsyncStatementExecution.cpp	413	notifyErrorOnCallingThread		keep		
+mozilla-b5-7b857b9755-4ecd31	mozilla-b5	test	35	method	dom/xslt/xslt/txXSLTNumberCounters.cpp	169	appendNumber		keep		
+mozilla-b5-257d5cb731-a6cea5	mozilla-b5	test	36	method	dom/xslt/xslt/txMozillaXMLOutput.cpp	383	startElement		keep		
+mozilla-b5-915c372e58-128cf3	mozilla-b5	test	37	method	dom/xslt/xslt/txRtfHandler.cpp	15	stringValue		keep		
+mozilla-b5-0278341eb1-0ad5b1	mozilla-b5	test	38	method	dom/media/webaudio/blink/FFTConvolver.cpp	48	sizeOfExcludingThis		remove	external_interface	Imported Blink/WebKit code (dom/media/webaudio/blink)
+mozilla-b5-c9e3389db8-810ee4	mozilla-b5	test	39	method	dom/media/webaudio/blink/HRTFElevation.cpp	52	sizeOfIncludingThis		remove	external_interface	Imported Blink/WebKit code (dom/media/webaudio/blink)
+mozilla-b5-afb2e724b6-b59ec1	mozilla-b5	test	40	method	accessible/windows/ia2/ia2AccessibleHypertext.cpp	53	get_nHyperlinks		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-474d71dc57-1a19b1	mozilla-b5	test	41	method	dom/xslt/xpath/txMozillaXPathTreeWalker.cpp	53	moveToElementById		keep		
+mozilla-b5-51c772d5d3-82a3ac	mozilla-b5	test	42	method	dom/canvas/WebGLContextBuffers.cpp	247	UninitializedBufferData_SizeOnly		keep		
+mozilla-b5-2c4b3b225c-f7d9a7	mozilla-b5	test	43	method	dom/xslt/xpath/txRelationalExpr.cpp	157	toString		keep		
+mozilla-b5-1d6d49f1d6-d7b9a0	mozilla-b5	test	44	method	dom/xslt/xslt/txMozillaStylesheetCompiler.cpp	357	loadURI		keep		
+mozilla-b5-b02f6d5d0d-806ab0	mozilla-b5	test	45	method	accessible/windows/ia2/ia2AccessibleTable.cpp	199	get_nSelectedColumns		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-896be98ee1-32c827	mozilla-b5	test	46	method	dom/xslt/xslt/txPatternParser.cpp	180	createKeyPattern		keep		
+mozilla-b5-ae98adfb6e-80aebd	mozilla-b5	test	47	method	toolkit/components/antitracking/bouncetrackingprotection/BounceTrackingRecord.h	80	format		remove	external_interface	fmt::formatter interface format()
+mozilla-b5-9fb54b98c1-4a1876	mozilla-b5	test	48	method	layout/style/nsStyleTransformMatrix.cpp	336	operateByServo		keep		
+mozilla-b5-1ce7df7ed1-85ca49	mozilla-b5	test	49	method	dom/xslt/xpath/txBooleanExpr.cpp	58	toString		keep		
+mozilla-b5-60e2ebb251-0a839b	mozilla-b5	test	50	method	accessible/windows/ia2/ia2Accessible.cpp	146	role		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-fc3d4dbda2-a87897	mozilla-b5	test	51	method	netwerk/wifi/nsWifiAccessPoint.h	58	setSSID		keep		
+mozilla-b5-07f0312112-c00cab	mozilla-b5	test	52	method	dom/bindings/ObservableArrayProxyHandler.cpp	216	ownPropertyKeys		remove	external_interface	Overrides js::ForwardingProxyHandler::ownPropertyKeys
+mozilla-b5-6075f02c89-d23a33	mozilla-b5	test	53	method	accessible/windows/ia2/ia2Accessible.cpp	319	get_localizedExtendedStates		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-28513fc3fc-8d7a0a	mozilla-b5	test	54	method	dom/xslt/base/txList.cpp	194	previous		keep		
+mozilla-b5-2a812a9760-9323ab	mozilla-b5	test	55	method	dom/canvas/ClientWebGLContext.h	2421	Run_WithDestArgTypes_ConstnessHelper		keep		
+mozilla-b5-31eda32299-6a1bd8	mozilla-b5	test	56	method	storage/mozStorageStatement.cpp	184	getParams		keep		
+mozilla-b5-2b1ed5ee55-1fc0b3	mozilla-b5	test	57	method	dom/media/webrtc/jsep/JsepCodecDescription.h	678	CreateDefaultH264_1		keep		
+mozilla-b5-93736a1468-0fa1ef	mozilla-b5	test	58	method	parser/html/nsHtml5TreeBuilderCppSupplement.h	2296	errDeepTree		remove	external_interface	Method name forced by Java-translated nsHtml5TreeBuilder
+mozilla-b5-84466567f6-ba127f	mozilla-b5	test	59	method	dom/media/eme/mediadrm/MediaDrmCDMProxy.cpp	458	md_CloseSession		keep		
+mozilla-b5-32c6221c0b-633d5b	mozilla-b5	test	60	method	dom/media/webrtc/transport/nricectx.cpp	454	stream_disconnected		keep		
+mozilla-b5-c32bc192ae-aba9d7	mozilla-b5	test	61	method	dom/xslt/xslt/txInstructions.cpp	746	execute		keep		
+mozilla-b5-145ee40e31-7717ac	mozilla-b5	test	62	method	dom/xslt/xpath/txFunctionCall.cpp	42	evaluateToNodeSet		keep		
+mozilla-b5-c3db221ec3-cf00bd	mozilla-b5	test	63	method	dom/base/NodeUbiReporting.cpp	28	edges		remove	external_interface	Specializes JS::ubi::Concrete<nsINode>::edges
+mozilla-b5-6339bb0255-11a81d	mozilla-b5	test	64	method	dom/media/eme/mediadrm/MediaDrmCDMProxy.cpp	469	md_Shutdown		keep		
+mozilla-b5-ab0962b187-06f49d	mozilla-b5	test	65	method	accessible/windows/ia2/ia2AccessibleTable.cpp	243	get_rowExtentAt		remove	external_interface	COM/IAccessible2 STDMETHODIMP interface
+mozilla-b5-41cccf490b-df5dd9	mozilla-b5	test	66	method	dom/security/nsCSPUtils.cpp	1916	allowsAllInlineBehavior		keep		
+mozilla-b5-8d23e22682-264efc	mozilla-b5	test	67	method	dom/security/nsCSPParser.cpp	1017	directiveValue		keep		
+mozilla-b5-c0d45d02d7-ff332c	mozilla-b5	test	68	method	dom/xslt/xslt/txBufferingHandler.cpp	222	endDocument		keep		
+mozilla-b5-b769a854a9-2ffedb	mozilla-b5	test	69	method	dom/xslt/xslt/txStylesheetCompileHandlers.cpp	2266	init		keep		
+mozilla-b5-185d53433b-33b86b	mozilla-b5	test	70	method	dom/base/MaybeCrossOriginObject.cpp	418	setImmutablePrototype		remove	external_interface	Overrides js::BaseProxyHandler::setImmutablePrototype

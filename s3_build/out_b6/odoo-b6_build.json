@@ -1,0 +1,27 @@
+{
+  "by_rule": {
+    "O1": {
+      "kept": 69,
+      "several_hits": 5,
+      "units_in_scan": 74
+    },
+    "O2": {
+      "kept": 17,
+      "not_a_function_unit": 1,
+      "pylint_disabled": 4,
+      "several_hits": 2,
+      "units_in_scan": 24
+    }
+  },
+  "expect_commit": "65afaad766f31102688257ec09e44414204ffb08",
+  "hits_file": "odoo_b6_hits.tsv",
+  "pair": "odoo",
+  "python": "3.13.18",
+  "root_head": "65afaad766f31102688257ec09e44414204ffb08",
+  "tasks_at_cap3": {
+    "O1": 68,
+    "O2": 17,
+    "pair": 85
+  },
+  "unit_window": 60
+}

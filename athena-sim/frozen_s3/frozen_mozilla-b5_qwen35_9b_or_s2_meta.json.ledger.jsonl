@@ -1,0 +1,2 @@
+{"run_id": "s3test_qwen35_9b_or_s2_mozilla-b5_meta", "event": "start", "backend": "openai:qwen/qwen3.5-9b", "rerun": false, "trials": 1050, "ts": "2026-12-22T12:45:29+00:00"}
+{"run_id": "s3test_qwen35_9b_or_s2_mozilla-b5_meta", "event": "end", "status": "complete", "trials_ok": 1050, "trials_error": 0, "ts": "2026-12-22T13:10:50+00:00"}

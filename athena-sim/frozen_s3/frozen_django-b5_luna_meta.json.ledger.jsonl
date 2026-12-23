@@ -1,0 +1,2 @@
+{"run_id": "s3test_luna_django-b5_meta", "event": "start", "backend": "openai:openai/gpt-6-luna", "rerun": false, "trials": 1071, "ts": "2026-12-22T12:30:17+00:00"}
+{"run_id": "s3test_luna_django-b5_meta", "event": "end", "status": "complete", "trials_ok": 1071, "trials_error": 0, "ts": "2026-12-22T12:43:07+00:00"}

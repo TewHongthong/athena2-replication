@@ -1,0 +1,148 @@
+{
+  "run_id": "s3test_gemma4_s3_odoo-b5_meta",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T12:28:34+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "odoo-b5",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rename",
+    "conditions": "none,fulldoc,section,chunk,bm25,dense,graph",
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "languages": null,
+    "per_language": 0,
+    "limit": 0,
+    "seed": 42,
+    "split": "test",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:google/gemma-4-26b-a4b-it",
+    "model_pin": "gemma4_s3",
+    "pins": null,
+    "repeats": 3,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": false,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "coreweave"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    },
+    "frozen": "athena-sim/frozen_s3/frozen_odoo-b5_gemma4_s3_meta.json",
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.1,
+    "price_out": 0.3,
+    "no_store_prompt": false,
+    "run_id": "s3test_gemma4_s3_odoo-b5_meta",
+    "out": "test_round",
+    "progress": 200,
+    "model_pin_sha256": "fac1f975280daa8c16b2432905ee0b7d64bcafc7813ca147ebb3db5d3803f214",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2"
+  },
+  "backend": {
+    "spec": "openai:google/gemma-4-26b-a4b-it",
+    "is_llm": true,
+    "model": "google/gemma-4-26b-a4b-it",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "coreweave"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    }
+  },
+  "pack": {
+    "pack": "odoo-b5",
+    "ontology": "odoo_ontology.json",
+    "ontology_sha256": "ab892d403ee13fb592953120dd7e9da6bcb8048bb511564153e2d52dd07622ec",
+    "standard_document_id": "odoo",
+    "benchmark": "B5",
+    "core_rules_sha256": "97805498adc1c6f3cd003dd56676f7c324ea732d68fdd7d4664eeb2810e63cb9",
+    "documents": {
+      "odoo_coding_guidelines": "04b8cb436658fa94324a000cdce336df2e23de07b88311e3bccf3bb97e4e6c0a"
+    },
+    "section_map_sha256": "c380a2812d3efb5096cdc495993b56ce4be36b7c7729df5ba80ce3818b0163f5",
+    "core_exemptions_sha256": "0dae26fd46941a5e8e3557258b0b80b2c1e6f17f760abf91c2fb8f5b8158dda1",
+    "tasks_sha256": "127b3e1f18b828e6326ecb1d278e89655dec28eb8ab4d57fff1ebf8e88291729"
+  },
+  "conditions": [
+    "none",
+    "fulldoc",
+    "section",
+    "chunk",
+    "bm25",
+    "dense",
+    "graph"
+  ],
+  "embedding": {
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2",
+    "model": "qwen3-embedding-0.6b-q8_0",
+    "cache": "qwen3_embedding_06b_cpu-ee55f2daf889af0e.jsonl",
+    "cached_vectors": 1292,
+    "requests": 0
+  },
+  "split": "test",
+  "frozen": {
+    "file": "frozen_odoo-b5_gemma4_s3_meta.json",
+    "sha256": "976bbfabaa9870825751952821acc43008e36a2ed886da6fccdb48f09703a50d",
+    "rerun": false
+  },
+  "oracle_free": null,
+  "n_units": 14,
+  "unit_ids": [
+    "odoo-b5-c5a118dda9-336aad",
+    "odoo-b5-63d524e553-a5f5fc",
+    "odoo-b5-4bf1161d8f-3f478f",
+    "odoo-b5-764f8e920a-1f31aa",
+    "odoo-b5-6eaa0d9ec1-9bac8f",
+    "odoo-b5-b192a70fee-8777e7",
+    "odoo-b5-6750286047-138755",
+    "odoo-b5-888925db52-4851ed",
+    "odoo-b5-ce765798bf-d92c92",
+    "odoo-b5-ff85944e40-4dc8b0",
+    "odoo-b5-9e96b7c935-1cfdeb",
+    "odoo-b5-abe144f25c-cc300b",
+    "odoo-b5-f7ba933892-66d494",
+    "odoo-b5-b01d75e0c6-4fe41a"
+  ],
+  "finished": "2026-12-22T12:30:04+00:00",
+  "trials_ok": 294,
+  "trials_error": 0
+}

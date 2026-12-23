@@ -1,0 +1,121 @@
+{
+  "codes": {
+    "duplicate_unit": "the unit repeats another unit of the list",
+    "external_interface": "a name forced by an external interface (COM, STL style, a web-service field, code taken from another project)",
+    "extractor_misread": "the extractor took something that is not an identifier of the kind, or the wrong line",
+    "generated_file": "the file is generated or is marked as generated",
+    "not_a_violation": "B5 and B6: the code follows the standard or the rule does not apply there; B4: the change is not a convention rename"
+  },
+  "pairs": {
+    "django-b5": {
+      "dev_after": 28,
+      "draft_selection_sha256": "7dee28e7e3f320b6284658bfe2f1caa60faca3fbf46672842839887775be1fdf",
+      "keep": 79,
+      "reasons": {
+        "external_interface": 4,
+        "not_a_violation": 17
+      },
+      "remove": 21,
+      "sheet_sha256": "1d3424102e9b310d9da76cf5b56a27108b0b74e4a25bd6af3cdba08737b66f03",
+      "tasks": 100,
+      "test_after": 51
+    },
+    "django-b6": {
+      "dev_after": 23,
+      "draft_selection_sha256": "5527e3418ff919ef4213040fcbc567279eb5db7107d644b77ad9158d9a946fcb",
+      "keep": 87,
+      "reasons": {
+        "not_a_violation": 13
+      },
+      "remove": 13,
+      "sheet_sha256": "565f071c8f0bf0f07c658020533f273cac8467e439ce6a781c0a89e057d11b65",
+      "tasks": 100,
+      "test_after": 64
+    },
+    "dotnet-b5": {
+      "dev_after": 25,
+      "draft_selection_sha256": "79da1f56085324039771a5ccc54493e02ca3a2551d5e0dc36c92a2b1df4445ae",
+      "keep": 78,
+      "reasons": {
+        "external_interface": 16,
+        "extractor_misread": 1,
+        "generated_file": 5
+      },
+      "remove": 22,
+      "sheet_sha256": "b0da0ddf0cbf9d6fe048741af21f95bd0508063275c4854453a08286410f8315",
+      "tasks": 100,
+      "test_after": 53
+    },
+    "godot-b4": {
+      "dev_after": 25,
+      "draft_selection_sha256": "6e47694e43fa51c11425f20712ae33b44aa5e15c79e32fc5a2bb1d805cd6a905",
+      "keep": 98,
+      "reasons": {},
+      "remove": 0,
+      "sheet_sha256": "34836d977f4f77cf574193f9c0946957b12e004b72fad2a4c56ea632217e1dcb",
+      "tasks": 98,
+      "test_after": 73
+    },
+    "godot-b6": {
+      "dev_after": 29,
+      "draft_selection_sha256": "00080ba93f7ae73e74d3a9661df45988f73a131e128d8b6f0843cf9cb938624e",
+      "keep": 93,
+      "reasons": {
+        "duplicate_unit": 1,
+        "external_interface": 4,
+        "extractor_misread": 2
+      },
+      "remove": 7,
+      "sheet_sha256": "1f5e53639cdd0f1c6bd139b7ab56b42fa5196e4e129d5a39db8bcfd728e8eb18",
+      "tasks": 100,
+      "test_after": 64
+    },
+    "mozilla-b5": {
+      "dev_after": 23,
+      "draft_selection_sha256": "c980262c988bca671ceddc8aae90b622407de3f83a8b6234bc0512cadc08c3fe",
+      "keep": 73,
+      "reasons": {
+        "external_interface": 25,
+        "not_a_violation": 2
+      },
+      "remove": 27,
+      "sheet_sha256": "744e35f0dc7aee8a717587345509306eed0ce701db1bf909722b6f5b36c460c0",
+      "tasks": 100,
+      "test_after": 50
+    },
+    "mozilla-b6": {
+      "dev_after": 30,
+      "draft_selection_sha256": "7d41a151365e22a78ba24de130137ba7ecb79724f30b2316c7418e59127f4ca9",
+      "keep": 100,
+      "reasons": {},
+      "remove": 0,
+      "sheet_sha256": "419b05d3e7bbc372d440d6e538162afbe907e6405a7ad756ff881b4ef17b8b85",
+      "tasks": 100,
+      "test_after": 70
+    },
+    "odoo-b5": {
+      "dev_after": 5,
+      "draft_selection_sha256": "8442e64a1a2b290343421cb7fecec5042b809035ec5d4251560267162e00aa59",
+      "keep": 19,
+      "reasons": {},
+      "remove": 0,
+      "sheet_sha256": "d0392965d9913de299c5a070586f3dca046d03526915e220679c9b3dcd43bc3e",
+      "tasks": 19,
+      "test_after": 14
+    },
+    "odoo-b6": {
+      "dev_after": 31,
+      "draft_selection_sha256": "5313118608520943980ce734bf478c61cbc097d8b9b06781d8fa2a70eb5579c6",
+      "keep": 84,
+      "reasons": {
+        "extractor_misread": 1
+      },
+      "remove": 1,
+      "sheet_sha256": "45e0882e51ea57c0cb9c1b47d12a3fc4b489c7b23e2aa5d765428da74e9c749b",
+      "tasks": 85,
+      "test_after": 53
+    }
+  },
+  "tool": "s3_confirm",
+  "tool_version": "1"
+}

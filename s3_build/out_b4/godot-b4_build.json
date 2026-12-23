@@ -1,0 +1,59 @@
+{
+  "by_change": {
+    "added_p": 90,
+    "added_r": 27,
+    "p_to_r": 22
+  },
+  "by_commit": {
+    "70daaadae409": 2,
+    "8f25d413a2b0": 1,
+    "98d077052b37": 21,
+    "a3088fecf183": 115
+  },
+  "by_origin": {
+    "developer": 24,
+    "tool": 115
+  },
+  "by_stratum": {
+    "input_parameter": 90,
+    "output_parameter": 49
+  },
+  "by_stratum_origin": {
+    "input_parameter|developer": 2,
+    "input_parameter|tool": 88,
+    "output_parameter|developer": 22,
+    "output_parameter|tool": 27
+  },
+  "cap": 40,
+  "counts": {
+    "ambiguous_unit": 31,
+    "confirmed_recomputed": 123,
+    "duplicate_unit": 1,
+    "pairs": 420,
+    "pairs_with_several_labels": 32,
+    "renames_in_units": 203,
+    "same_path_and_line": 1,
+    "tasks": 139,
+    "units_with_a_confirmed_rename": 141
+  },
+  "decl_file": "godot_b4_d13_decl.tsv",
+  "files": 57,
+  "multi": "first",
+  "n_renames_in_unit": {
+    "1": 93,
+    "2": 34,
+    "3": 8,
+    "4": 4
+  },
+  "pair": "godot-b4",
+  "pinned_commit": "5ec712e220b7deac64d61dc9f968e72edb910039",
+  "python": "3.13.18",
+  "tasks_at_cap3": 98,
+  "tasks_at_cap3_each_origin_alone": {
+    "developer": 16,
+    "tool": 83
+  },
+  "tool_shas": [
+    "a3088fecf1"
+  ]
+}

@@ -1,0 +1,1050 @@
+{
+"django/contrib/admin/options.py": [
+[
+2655,
+2694,
+"django-b5:test:46"
+]
+],
+"django/contrib/auth/migrations/0011_update_proxy_permissions.py": [
+[
+17,
+56,
+"django-b5:test:47"
+]
+],
+"django/contrib/gis/db/backends/postgis/operations.py": [
+[
+105,
+118,
+"django-b5:test:23"
+]
+],
+"django/contrib/gis/geos/mutable_list.py": [
+[
+287,
+298,
+"django-b5:test:37"
+]
+],
+"django/core/mail/backends/base.py": [
+[
+74,
+84,
+"django-b6:test:8"
+]
+],
+"django/core/mail/backends/smtp.py": [
+[
+222,
+256,
+"django-b6:test:12"
+]
+],
+"django/core/serializers/xml_serializer.py": [
+[
+466,
+482,
+"django-b5:test:6"
+]
+],
+"django/db/backends/oracle/utils.py": [
+[
+44,
+62,
+"django-b5:test:25"
+]
+],
+"django/db/models/deletion.py": [
+[
+52,
+66,
+"django-b5:test:1"
+],
+[
+22,
+31,
+"django-b5:test:3"
+],
+[
+34,
+44,
+"django-b5:test:10"
+]
+],
+"django/shortcuts.py": [
+[
+112,
+128,
+"django-b5:dev:6"
+],
+[
+131,
+153,
+"django-b5:dev:10"
+],
+[
+156,
+173,
+"django-b5:dev:15"
+]
+],
+"django/test/runner.py": [
+[
+422,
+455,
+"django-b6:test:3"
+]
+],
+"django/test/testcases.py": [
+[
+1641,
+1647,
+"django-b5:test:2"
+],
+[
+1623,
+1629,
+"django-b5:test:5"
+],
+[
+1632,
+1638,
+"django-b5:test:9"
+]
+],
+"django/utils/feedgenerator.py": [
+[
+260,
+266,
+"django-b5:test:56"
+]
+],
+"django/utils/xmlutils.py": [
+[
+18,
+25,
+"django-b5:test:55"
+]
+],
+"django/views/i18n.py": [
+[
+77,
+95,
+"django-b5:test:35"
+]
+],
+"tests/admin_filters/tests.py": [
+[
+1354,
+1363,
+"django-b6:dev:15"
+]
+],
+"tests/admin_views/test_autocomplete_view.py": [
+[
+226,
+232,
+"django-b6:test:16"
+]
+],
+"tests/admin_views/test_skip_link_to_content.py": [
+[
+91,
+113,
+"django-b6:test:6"
+]
+],
+"tests/admin_views/tests.py": [
+[
+8531,
+8546,
+"django-b5:test:31"
+],
+[
+8567,
+8606,
+"django-b5:test:32"
+],
+[
+8548,
+8565,
+"django-b5:test:39"
+],
+[
+8847,
+8892,
+"django-b6:test:19"
+],
+[
+1513,
+1521,
+"django-b6:test:64"
+]
+],
+"tests/admin_widgets/tests.py": [
+[
+312,
+319,
+"django-b5:dev:24"
+]
+],
+"tests/aggregation/tests.py": [
+[
+2012,
+2024,
+"django-b5:test:42"
+],
+[
+1977,
+1996,
+"django-b5:test:44"
+],
+[
+2410,
+2422,
+"django-b5:test:49"
+],
+[
+2299,
+2311,
+"django-b6:test:13"
+]
+],
+"tests/annotations/tests.py": [
+[
+1207,
+1224,
+"django-b6:test:4"
+],
+[
+1580,
+1597,
+"django-b6:test:5"
+],
+[
+1188,
+1205,
+"django-b6:test:7"
+]
+],
+"tests/apps/tests.py": [
+[
+159,
+175,
+"django-b6:test:48"
+]
+],
+"tests/auth_tests/test_models.py": [
+[
+459,
+464,
+"django-b6:dev:21"
+]
+],
+"tests/auth_tests/test_validators.py": [
+[
+378,
+395,
+"django-b6:test:18"
+],
+[
+351,
+358,
+"django-b6:test:25"
+],
+[
+197,
+241,
+"django-b6:test:53"
+]
+],
+"tests/backends/postgresql/test_server_side_cursors.py": [
+[
+118,
+156,
+"django-b6:dev:4"
+]
+],
+"tests/backends/postgresql/tests.py": [
+[
+602,
+628,
+"django-b5:dev:9"
+]
+],
+"tests/backends/tests.py": [
+[
+634,
+659,
+"django-b6:test:29"
+],
+[
+460,
+471,
+"django-b6:test:68"
+]
+],
+"tests/cache/tests.py": [
+[
+729,
+764,
+"django-b6:test:32"
+],
+[
+1021,
+1050,
+"django-b6:test:52"
+]
+],
+"tests/check_framework/test_templates.py": [
+[
+74,
+80,
+"django-b5:test:34"
+],
+[
+82,
+87,
+"django-b5:test:40"
+],
+[
+89,
+95,
+"django-b5:test:41"
+]
+],
+"tests/csrf_tests/tests.py": [
+[
+1249,
+1263,
+"django-b5:test:66"
+]
+],
+"tests/datatypes/tests.py": [
+[
+93,
+101,
+"django-b6:dev:26"
+]
+],
+"tests/db_utils/tests.py": [
+[
+13,
+23,
+"django-b5:dev:5"
+],
+[
+37,
+42,
+"django-b5:dev:13"
+]
+],
+"tests/delete/tests.py": [
+[
+568,
+583,
+"django-b5:test:36"
+]
+],
+"tests/dispatch/tests.py": [
+[
+132,
+151,
+"django-b5:dev:3"
+]
+],
+"tests/expressions/test_queryset_values.py": [
+[
+46,
+58,
+"django-b6:test:2"
+]
+],
+"tests/expressions/tests.py": [
+[
+1161,
+1177,
+"django-b5:test:52"
+],
+[
+1253,
+1273,
+"django-b5:test:70"
+]
+],
+"tests/file_storage/tests.py": [
+[
+372,
+386,
+"django-b6:dev:12"
+]
+],
+"tests/file_uploads/tests.py": [
+[
+72,
+88,
+"django-b6:test:21"
+]
+],
+"tests/forms_tests/field_tests/test_nullbooleanfield.py": [
+[
+49,
+63,
+"django-b5:dev:8"
+]
+],
+"tests/forms_tests/tests/test_forms.py": [
+[
+4957,
+4971,
+"django-b6:test:27"
+],
+[
+4677,
+4688,
+"django-b6:test:36"
+]
+],
+"tests/forms_tests/tests/test_formsets.py": [
+[
+1337,
+1367,
+"django-b5:test:48"
+],
+[
+1253,
+1280,
+"django-b6:test:44"
+]
+],
+"tests/forms_tests/tests/test_input_formats.py": [
+[
+564,
+585,
+"django-b5:test:50"
+],
+[
+177,
+203,
+"django-b5:test:59"
+],
+[
+506,
+532,
+"django-b5:test:68"
+],
+[
+483,
+504,
+"django-b6:test:30"
+],
+[
+639,
+663,
+"django-b6:test:33"
+],
+[
+613,
+637,
+"django-b6:test:38"
+]
+],
+"tests/forms_tests/tests/test_validators.py": [
+[
+12,
+54,
+"django-b6:dev:10"
+]
+],
+"tests/forms_tests/widget_tests/base.py": [
+[
+22,
+40,
+"django-b5:dev:12"
+]
+],
+"tests/forms_tests/widget_tests/test_selectdatewidget.py": [
+[
+597,
+621,
+"django-b6:test:11"
+]
+],
+"tests/get_or_create/tests.py": [
+[
+232,
+243,
+"django-b6:test:39"
+],
+[
+349,
+357,
+"django-b6:test:42"
+]
+],
+"tests/gis_tests/gdal_tests/test_geom.py": [
+[
+480,
+489,
+"django-b5:dev:22"
+]
+],
+"tests/gis_tests/geoapp/tests.py": [
+[
+896,
+916,
+"django-b6:test:49"
+]
+],
+"tests/gis_tests/geos_tests/test_geos.py": [
+[
+116,
+139,
+"django-b6:test:14"
+]
+],
+"tests/gis_tests/geos_tests/test_geos_mutation.py": [
+[
+115,
+123,
+"django-b5:test:65"
+]
+],
+"tests/gis_tests/geos_tests/test_mutable_list.py": [
+[
+27,
+35,
+"django-b5:test:30"
+]
+],
+"tests/gis_tests/test_geoforms.py": [
+[
+152,
+182,
+"django-b6:dev:17"
+],
+[
+108,
+137,
+"django-b6:dev:27"
+]
+],
+"tests/i18n/test_extraction.py": [
+[
+573,
+584,
+"django-b5:test:43"
+]
+],
+"tests/i18n/tests.py": [
+[
+537,
+549,
+"django-b5:test:20"
+],
+[
+2189,
+2206,
+"django-b5:test:54"
+],
+[
+1832,
+1870,
+"django-b6:test:9"
+]
+],
+"tests/i18n/utils.py": [
+[
+14,
+25,
+"django-b5:dev:26"
+]
+],
+"tests/invalid_models_tests/test_deprecated_fields.py": [
+[
+11,
+27,
+"django-b5:test:62"
+]
+],
+"tests/mail/test_deprecated.py": [
+[
+210,
+217,
+"django-b6:dev:3"
+]
+],
+"tests/mail/tests.py": [
+[
+230,
+248,
+"django-b6:test:1"
+],
+[
+1392,
+1423,
+"django-b6:test:10"
+]
+],
+"tests/many_to_one_null/tests.py": [
+[
+42,
+71,
+"django-b6:dev:20"
+]
+],
+"tests/middleware/tests.py": [
+[
+113,
+135,
+"django-b5:dev:27"
+]
+],
+"tests/middleware_exceptions/tests.py": [
+[
+152,
+158,
+"django-b6:dev:13"
+]
+],
+"tests/migrations/test_commands.py": [
+[
+1777,
+1792,
+"django-b6:test:20"
+],
+[
+2702,
+2714,
+"django-b6:test:57"
+]
+],
+"tests/migrations/test_operations.py": [
+[
+5281,
+5332,
+"django-b6:dev:7"
+],
+[
+4653,
+4709,
+"django-b6:dev:24"
+],
+[
+4796,
+4822,
+"django-b6:dev:30"
+]
+],
+"tests/model_fields/test_filefield.py": [
+[
+99,
+106,
+"django-b6:test:63"
+]
+],
+"tests/model_fields/tests.py": [
+[
+330,
+343,
+"django-b5:test:64"
+]
+],
+"tests/nested_foreign_keys/tests.py": [
+[
+107,
+133,
+"django-b5:dev:17"
+],
+[
+69,
+96,
+"django-b5:dev:29"
+]
+],
+"tests/pagination/tests.py": [
+[
+510,
+519,
+"django-b6:test:67"
+]
+],
+"tests/postgres_tests/test_array.py": [
+[
+1111,
+1126,
+"django-b6:test:35"
+]
+],
+"tests/postgres_tests/test_bulk_update.py": [
+[
+21,
+45,
+"django-b5:dev:4"
+]
+],
+"tests/postgres_tests/test_constraints.py": [
+[
+1091,
+1109,
+"django-b6:dev:6"
+],
+[
+124,
+146,
+"django-b6:dev:18"
+],
+[
+1175,
+1206,
+"django-b6:dev:25"
+]
+],
+"tests/postgres_tests/test_hstore.py": [
+[
+370,
+375,
+"django-b6:test:61"
+]
+],
+"tests/postgres_tests/test_ranges.py": [
+[
+878,
+883,
+"django-b6:test:22"
+],
+[
+905,
+913,
+"django-b6:test:54"
+]
+],
+"tests/postgres_tests/test_search.py": [
+[
+133,
+143,
+"django-b5:dev:25"
+]
+],
+"tests/prefetch_related/tests.py": [
+[
+1242,
+1247,
+"django-b5:dev:16"
+],
+[
+1220,
+1226,
+"django-b5:dev:18"
+],
+[
+1209,
+1218,
+"django-b5:dev:20"
+]
+],
+"tests/queries/tests.py": [
+[
+1980,
+1992,
+"django-b6:dev:1"
+]
+],
+"tests/raw_query/tests.py": [
+[
+154,
+160,
+"django-b5:dev:28"
+],
+[
+371,
+381,
+"django-b6:dev:19"
+]
+],
+"tests/requests_tests/tests.py": [
+[
+714,
+751,
+"django-b5:test:60"
+],
+[
+820,
+838,
+"django-b5:test:63"
+],
+[
+1025,
+1048,
+"django-b5:test:67"
+]
+],
+"tests/responses/test_fileresponse.py": [
+[
+39,
+49,
+"django-b5:dev:7"
+],
+[
+209,
+219,
+"django-b5:dev:14"
+]
+],
+"tests/schema/tests.py": [
+[
+449,
+465,
+"django-b5:test:33"
+]
+],
+"tests/select_related_onetoone/tests.py": [
+[
+198,
+219,
+"django-b6:test:43"
+],
+[
+177,
+196,
+"django-b6:test:69"
+]
+],
+"tests/serializers/test_data.py": [
+[
+484,
+497,
+"django-b5:test:4"
+],
+[
+459,
+468,
+"django-b5:test:7"
+],
+[
+471,
+481,
+"django-b5:test:8"
+]
+],
+"tests/sessions_tests/tests.py": [
+[
+371,
+376,
+"django-b6:test:28"
+]
+],
+"tests/staticfiles_tests/test_liveserver.py": [
+[
+33,
+42,
+"django-b5:dev:11"
+]
+],
+"tests/template_backends/test_dummy.py": [
+[
+47,
+53,
+"django-b6:dev:22"
+]
+],
+"tests/template_tests/syntax_tests/test_basic.py": [
+[
+204,
+211,
+"django-b6:test:51"
+]
+],
+"tests/template_tests/syntax_tests/test_cache.py": [
+[
+207,
+218,
+"django-b6:dev:5"
+]
+],
+"tests/template_tests/syntax_tests/test_exceptions.py": [
+[
+60,
+66,
+"django-b6:test:46"
+],
+[
+29,
+41,
+"django-b6:test:65"
+]
+],
+"tests/template_tests/syntax_tests/test_filter_syntax.py": [
+[
+228,
+236,
+"django-b6:test:58"
+]
+],
+"tests/template_tests/syntax_tests/test_include.py": [
+[
+215,
+220,
+"django-b6:test:17"
+],
+[
+208,
+213,
+"django-b6:test:60"
+]
+],
+"tests/template_tests/syntax_tests/test_named_endblock.py": [
+[
+39,
+47,
+"django-b6:test:62"
+]
+],
+"tests/template_tests/syntax_tests/test_verbatim.py": [
+[
+25,
+34,
+"django-b6:test:47"
+]
+],
+"tests/test_client_regress/tests.py": [
+[
+824,
+832,
+"django-b5:test:19"
+]
+],
+"tests/test_runner/test_discover_runner.py": [
+[
+284,
+289,
+"django-b6:test:50"
+]
+],
+"tests/test_runner/tests.py": [
+[
+995,
+1020,
+"django-b6:test:26"
+]
+],
+"tests/transactions/tests.py": [
+[
+452,
+470,
+"django-b6:test:40"
+]
+],
+"tests/urlpatterns/tests.py": [
+[
+428,
+434,
+"django-b6:test:45"
+]
+],
+"tests/urlpatterns_reverse/tests.py": [
+[
+590,
+595,
+"django-b6:test:34"
+]
+],
+"tests/user_commands/tests.py": [
+[
+118,
+129,
+"django-b5:dev:21"
+]
+],
+"tests/utils_tests/test_choices.py": [
+[
+52,
+58,
+"django-b6:test:37"
+]
+],
+"tests/utils_tests/test_csp.py": [
+[
+171,
+176,
+"django-b6:dev:2"
+]
+],
+"tests/utils_tests/test_encoding.py": [
+[
+46,
+53,
+"django-b5:test:69"
+]
+],
+"tests/utils_tests/test_lazyobject.py": [
+[
+406,
+417,
+"django-b6:dev:11"
+]
+],
+"tests/utils_tests/test_timesince.py": [
+[
+166,
+174,
+"django-b5:dev:1"
+]
+],
+"tests/validation/tests.py": [
+[
+61,
+66,
+"django-b5:dev:23"
+],
+[
+29,
+47,
+"django-b5:dev:30"
+]
+],
+"tests/validators/tests.py": [
+[
+1011,
+1025,
+"django-b6:test:24"
+],
+[
+884,
+893,
+"django-b6:test:66"
+]
+],
+"tests/version/tests.py": [
+[
+167,
+182,
+"django-b6:test:56"
+]
+],
+"tests/view_tests/tests/test_debug.py": [
+[
+638,
+656,
+"django-b5:test:38"
+],
+[
+1866,
+1881,
+"django-b5:test:45"
+],
+[
+399,
+406,
+"django-b6:test:59"
+]
+],
+"tests/view_tests/tests/test_i18n.py": [
+[
+284,
+292,
+"django-b5:test:61"
+]
+]
+}

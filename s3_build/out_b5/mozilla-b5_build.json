@@ -1,0 +1,48 @@
+{
+  "by_stratum": {
+    "field_nonpublic": {
+      "generated_header": 15,
+      "kept": 16,
+      "rows": 134,
+      "several_violations": 118
+    },
+    "method": {
+      "duplicate_unit": 1,
+      "generated_header": 135,
+      "kept": 1153,
+      "keyword_name": 1,
+      "rows": 1155
+    }
+  },
+  "expect_commit": "90b211c2bff14cb6692d6be432008dcbd3cb6499",
+  "generated_header_files": [
+    "accessible/base/IDSet.h",
+    "dom/bindings/DOMJSClass.h",
+    "parser/html/nsHtml5AttributeName.h",
+    "parser/html/nsHtml5ElementName.h",
+    "parser/html/nsHtml5StackNode.cpp",
+    "parser/html/nsHtml5StackNode.h",
+    "parser/html/nsHtml5StateSnapshot.h",
+    "parser/html/nsHtml5Tokenizer.cpp",
+    "parser/html/nsHtml5Tokenizer.h",
+    "parser/html/nsHtml5TreeBuilder.cpp",
+    "parser/html/nsHtml5TreeBuilder.h",
+    "parser/html/nsHtml5UTF16Buffer.h",
+    "xpcom/string/nsStringIterator.h"
+  ],
+  "keep_generated": false,
+  "multi": "one",
+  "pair": "mozilla",
+  "python": "3.13.18",
+  "root_head": "90b211c2bff14cb6692d6be432008dcbd3cb6499",
+  "scan_file": "mozilla_nonconforming.tsv.gz",
+  "tasks_at_cap3": {
+    "field_nonpublic": 16,
+    "method": 629,
+    "pair": 643
+  },
+  "unit_kinds": {
+    "class": 16,
+    "function": 1153
+  }
+}

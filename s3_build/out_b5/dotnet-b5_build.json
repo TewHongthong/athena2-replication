@@ -1,0 +1,60 @@
+{
+  "by_stratum": {
+    "instance_field": {
+      "interop_path": 1583,
+      "kept": 158,
+      "rows": 1239,
+      "several_violations": 1081
+    },
+    "local_function": {
+      "kept": 4,
+      "rows": 6,
+      "several_violations": 2
+    },
+    "method": {
+      "duplicate_unit": 8,
+      "interop_path": 342,
+      "kept": 871,
+      "rows": 926,
+      "several_violations": 47
+    },
+    "public_field": {
+      "interop_path": 376,
+      "kept": 31,
+      "rows": 1378,
+      "several_violations": 1347
+    },
+    "static_field": {
+      "duplicate_unit": 3,
+      "interop_path": 12,
+      "kept": 79,
+      "rows": 168,
+      "several_violations": 86
+    },
+    "threadstatic_field": {
+      "kept": 1,
+      "rows": 1
+    }
+  },
+  "expect_commit": "f7129355893d368ae3eccb0e957f779c62d4525d",
+  "generated_header_files": [],
+  "keep_generated": false,
+  "multi": "one",
+  "pair": "dotnet",
+  "python": "3.13.18",
+  "root_head": "f7129355893d368ae3eccb0e957f779c62d4525d",
+  "scan_file": "dotnet_nonconforming.tsv",
+  "tasks_at_cap3": {
+    "instance_field": 124,
+    "local_function": 4,
+    "method": 280,
+    "pair": 511,
+    "public_field": 31,
+    "static_field": 76,
+    "threadstatic_field": 1
+  },
+  "unit_kinds": {
+    "function": 875,
+    "type": 269
+  }
+}

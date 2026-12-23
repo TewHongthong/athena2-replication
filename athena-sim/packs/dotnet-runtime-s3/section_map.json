@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "naming": {
+    "documents": [
+      "dotnet_coding_style"
+    ]
+  },
+  "rules": {},
+  "note": "Naming only: the document states no rule that is not about naming."
+}

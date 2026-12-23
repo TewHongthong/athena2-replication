@@ -1,0 +1,101 @@
+task_id	pair	side	rank	stratum	path	line	item	flags	decision	reason	note
+dotnet-b5-dc4dc0677d-881fe0	dotnet-b5	dev	1	local_function	src/coreclr/tools/dotnet-pgo/SPGO/FlowGraphHelper.cs	69	getBasicBlockLabel		keep		
+dotnet-b5-48d5afb2a0-a04e9a	dotnet-b5	dev	2	public_field	src/libraries/System.Private.Uri/src/System/Uri.cs	221	_moreInfo		keep		
+dotnet-b5-5b1b7fbcb7-61e3a9	dotnet-b5	dev	3	public_field	src/libraries/System.Diagnostics.StackTrace/src/System/Diagnostics/SymbolStore/SymLanguageType.cs	25	SMC		remove	external_interface	Public .NET API field in SymLanguageType
+dotnet-b5-2bf33cb67c-cecfda	dotnet-b5	dev	4	public_field	src/coreclr/tools/dotnet-pgo/TraceRuntimeDescToTypeSystemDesc.cs	51	ID		keep		
+dotnet-b5-b8bc28ddd0-a27010	dotnet-b5	dev	5	public_field	src/coreclr/tools/dotnet-pgo/TraceRuntimeDescToTypeSystemDesc.cs	84	ID		keep		
+dotnet-b5-dbac66e104-06fcae	dotnet-b5	dev	6	public_field	src/coreclr/tools/Common/JitInterface/CorInfoTypes.cs	214	runtimeLookupKind		remove	external_interface	Mirrors native CoreCLR JIT struct CORINFO_LOOKUP_KIND
+dotnet-b5-31283265e8-a6f2d5	dotnet-b5	dev	7	public_field	src/coreclr/tools/dotnet-pgo/TraceRuntimeDescToTypeSystemDesc.cs	103	ID		keep		
+dotnet-b5-aa9e0c345d-9160dd	dotnet-b5	dev	8	public_field	src/libraries/System.Net.Mail/src/System/Net/Mail/MailHeaderInfo.cs	16	ID		keep		
+dotnet-b5-c43121e2ed-c64ed7	dotnet-b5	dev	9	static_field	src/libraries/System.ComponentModel.Composition/src/System/ComponentModel/Composition/Primitives/CompositionElement.cs	16	UnknownOrigin		keep		
+dotnet-b5-538b3f7559-20f410	dotnet-b5	dev	10	static_field	src/mono/browser/debugger/BrowserDebugProxy/Common/HelperExtensions.cs	14	TruncateLogMessages		keep		
+dotnet-b5-61fe44ddd3-b534d3	dotnet-b5	dev	11	static_field	src/libraries/Common/src/System/Data/ProviderBase/DbConnectionClosed.cs	73	SingletonInstance	comment_on_line	keep		
+dotnet-b5-aa511d5e4d-44d8a4	dotnet-b5	dev	12	static_field	src/libraries/Common/src/System/Data/ProviderBase/DbConnectionClosed.cs	128	SingletonInstance	comment_on_line	keep		
+dotnet-b5-d6072d9450-ccbeb4	dotnet-b5	dev	13	static_field	src/libraries/System.Linq.Expressions/src/System/Linq/Expressions/SymbolDocumentInfo.cs	35	DocumentType_Text		keep		
+dotnet-b5-3ba1a84630-4229a5	dotnet-b5	dev	14	static_field	src/libraries/System.Formats.Nrbf/src/System/Formats/Nrbf/SerializationRecordId.cs	26	NoId		keep		
+dotnet-b5-77e93584fb-f7784e	dotnet-b5	dev	15	static_field	src/libraries/Common/src/System/Data/ProviderBase/DbConnectionClosed.cs	52	SingletonInstance	comment_on_line	keep		
+dotnet-b5-9c526ef160-564522	dotnet-b5	dev	16	instance_field	src/mono/System.Private.CoreLib/src/Mono/RuntimeHandles.cs	69	value		keep		
+dotnet-b5-cf50d0a517-0fc51f	dotnet-b5	dev	17	instance_field	src/mono/sample/wasm/browser-bench/WebSocket.cs	89	buffer		keep		
+dotnet-b5-37743ff9ba-b7ea34	dotnet-b5	dev	18	instance_field	src/libraries/System.DirectoryServices/src/System/DirectoryServices/ActiveDirectory/ForestTrustDomainInformation.cs	21	time		keep		
+dotnet-b5-17d6f44970-679ff7	dotnet-b5	dev	19	instance_field	src/coreclr/tools/Common/Compiler/ObjectWriter/WasmInstructions.cs	757	absheaptype		keep		
+dotnet-b5-81e62c583e-88352e	dotnet-b5	dev	20	instance_field	src/mono/System.Private.CoreLib/src/Mono/RuntimeHandles.cs	12	value		keep		
+dotnet-b5-b536360972-63ba9d	dotnet-b5	dev	21	instance_field	src/libraries/System.Net.Mail/src/System/Net/Mail/SmtpFailedRecipientException.cs	18	fatal		keep		
+dotnet-b5-461602b3a9-73ea49	dotnet-b5	dev	22	instance_field	src/mono/sample/wasm/browser-bench/WebSocket.cs	207	buffer		keep		
+dotnet-b5-6eb4a9a6d8-d7e3e8	dotnet-b5	dev	23	instance_field	src/mono/sample/wasm/browser-bench/WebSocket.cs	132	buffer		keep		
+dotnet-b5-c1e236b478-1a7721	dotnet-b5	dev	24	method	src/mono/mono/mini/basic-vectors.cs	46	test_0_vector2_equals		remove	external_interface	Mono TestDriver requires test_<rc>_* naming
+dotnet-b5-85b775493e-851a6c	dotnet-b5	dev	25	method	src/libraries/System.Private.Xml/src/System/Xml/Serialization/PrimitiveXmlSerializers.cs	325	Read_boolean		remove	generated_file	XmlSerializer generated code
+dotnet-b5-5945a4e7e2-b0231c	dotnet-b5	dev	26	method	src/mono/System.Private.CoreLib/src/System/Reflection/Emit/RuntimeModuleBuilder.Mono.cs	324	search_nested_in_array		keep		
+dotnet-b5-e495806b9b-d27fa0	dotnet-b5	dev	27	method	src/libraries/System.Data.OleDb/src/ColumnBinding.cs	958	Value_I1		keep		
+dotnet-b5-3350d16324-496557	dotnet-b5	dev	28	method	src/libraries/System.Management/src/System/Management/ManagementOptions.cs	783	_Clone		keep		
+dotnet-b5-d82ad20a3c-479b4f	dotnet-b5	dev	29	method	src/libraries/Microsoft.Extensions.DependencyInjection/src/ServiceLookup/ThrowHelper.cs	28	ThrowInvalidOperationException_NoServiceRegistered		keep		
+dotnet-b5-bf4a28bb79-f4f72f	dotnet-b5	dev	30	method	src/coreclr/tools/aot/ILCompiler.ReadyToRun/JitInterface/CorInfoImpl.ReadyToRun.cs	3697	setEHinfo		remove	external_interface	Mirrors native C++ ICorJitInfo interface method
+dotnet-b5-f25a82ca0d-6c3a21	dotnet-b5	test	1	threadstatic_field	src/coreclr/tools/Common/Compiler/DependencyAnalysis/ISymbolNode.cs	121	s_cachedUtf8StringBuilder		keep		
+dotnet-b5-d924bcd40f-46cc89	dotnet-b5	test	2	local_function	src/libraries/Common/src/Roslyn/SyntaxValueProvider_ForAttributeWithSimpleName.cs	178	computeTreeInfo		keep		
+dotnet-b5-3bbbb4d19a-2cc6e1	dotnet-b5	test	3	local_function	src/tools/illink/src/linker/Linker/TypeReferenceExtensions.cs	107	parseArrayDimensions		keep		
+dotnet-b5-6af0b22e93-e6ce2b	dotnet-b5	test	4	local_function	src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices/SafeHandle.cs	68	if		remove	extractor_misread	else if inside #if misread as local function
+dotnet-b5-b000139f1d-5fc882	dotnet-b5	test	5	public_field	src/coreclr/nativeaot/System.Private.CoreLib/src/System/Runtime/CompilerServices/StaticClassConstructionContext.cs	21	cctorMethodAddress		remove	external_interface	NativeAOT compiler/runtime interop struct
+dotnet-b5-08d217b314-b851fb	dotnet-b5	test	6	public_field	src/coreclr/nativeaot/Test.CoreLib/src/System/Runtime/CompilerServices/StaticClassConstructionContext.cs	18	cctorMethodAddress		remove	external_interface	NativeAOT compiler/runtime interop struct
+dotnet-b5-ba192bd75e-9416cc	dotnet-b5	test	7	public_field	src/native/managed/cdac/Microsoft.Diagnostics.DataContractReader.Legacy/Dbi/IDacDbiInterface.cs	88	vlType		remove	external_interface	Mirrors native C++ DAC/DBI VarLoc struct
+dotnet-b5-d6401678b0-d15a43	dotnet-b5	test	8	public_field	src/libraries/System.Text.Json/src/System/Text/Json/Nodes/JsonValueOfT.cs	139	_node		keep		
+dotnet-b5-8951db4f16-7e0d2f	dotnet-b5	test	9	public_field	src/coreclr/System.Private.CoreLib/src/System/Threading/Thread.CoreCLR.cs	576	m_State		remove	external_interface	Mirrors native C++ Thread::m_State interop struct
+dotnet-b5-9191674a91-d2c655	dotnet-b5	test	10	public_field	src/libraries/System.Security.Cryptography/src/System/Security/Cryptography/X509Certificates/WindowsStructs.cs	107	dwValueType		remove	external_interface	Win32 CERT_NAME_VALUE struct field
+dotnet-b5-8de0c0f8f1-3aa0a3	dotnet-b5	test	11	public_field	src/libraries/System.Private.CoreLib/src/System/Runtime/InteropServices/ComWrappers.cs	36	IID		remove	external_interface	Public .NET API field ComInterfaceEntry.IID
+dotnet-b5-77883fcc53-e31f8a	dotnet-b5	test	12	public_field	src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices/ConditionalWeakTable.cs	546	depHnd	comment_on_line	keep		
+dotnet-b5-29a797e549-59c134	dotnet-b5	test	13	public_field	src/libraries/System.Diagnostics.EventLog/src/System/Diagnostics/Reader/NativeWrapper.cs	26	filled		keep		
+dotnet-b5-5d17459cc7-8a62db	dotnet-b5	test	14	public_field	src/coreclr/tools/aot/ILCompiler.ReadyToRun/Compiler/ReadyToRunStandaloneMethodMetadata.cs	227	_alternateTypeRefStream		keep		
+dotnet-b5-9beafb3777-0e83b6	dotnet-b5	test	15	public_field	src/coreclr/tools/runincontext/runincontext.cs	152	_assemblyReferences		keep		
+dotnet-b5-949630601b-b9c313	dotnet-b5	test	16	public_field	src/mono/browser/debugger/BrowserDebugProxy/DevToolsHelper.cs	20	sessionId		keep		
+dotnet-b5-aed1919f89-227868	dotnet-b5	test	17	public_field	src/native/managed/cdac/Microsoft.Diagnostics.DataContractReader.Legacy/IXCLRData.cs	67	_unusedAlignment		remove	external_interface	Win32 EXCEPTION_RECORD64 struct field
+dotnet-b5-783f37eb52-9d9663	dotnet-b5	test	18	public_field	src/mono/browser/debugger/BrowserDebugProxy/Firefox/FirefoxMessageId.cs	10	toId		keep		
+dotnet-b5-fd220e1eca-6d12b3	dotnet-b5	test	19	public_field	src/libraries/System.Security.Cryptography/src/System/Security/Cryptography/X509Certificates/WindowsStructs.cs	17	dwVersion		remove	external_interface	Win32 CMSG_SIGNER_INFO struct field
+dotnet-b5-c65378e7a0-23f90a	dotnet-b5	test	20	public_field	src/coreclr/System.Private.CoreLib/src/System/Reflection/MdImport.cs	184	e		keep		
+dotnet-b5-55f89d7c32-0b12f6	dotnet-b5	test	21	static_field	src/libraries/System.Private.CoreLib/src/System/Array.cs	1486	Value		keep		
+dotnet-b5-334aee8797-8e9dd0	dotnet-b5	test	22	static_field	src/libraries/System.DirectoryServices.Protocols/src/System/DirectoryServices/Protocols/common/DirectoryControl.cs	906	AttributeNameTag		keep		
+dotnet-b5-2ee4ad2a82-ebe2d6	dotnet-b5	test	23	static_field	src/libraries/System.IO.Packaging/src/System/IO/Packaging/PackUriHelper.cs	891	Instance		keep		
+dotnet-b5-28bc9fa813-a0dc37	dotnet-b5	test	24	static_field	src/mono/mono/mini/TestHelpers.cs	13	aptr		keep		
+dotnet-b5-74bcfe7bed-655786	dotnet-b5	test	25	static_field	src/libraries/System.Linq.Expressions/src/System/Linq/Expressions/Interpreter/ArrayOperations.cs	119	Instance		keep		
+dotnet-b5-6d5eb7cbad-35a268	dotnet-b5	test	26	static_field	src/libraries/System.Linq.AsyncEnumerable/src/System/Linq/OrderBy.cs	278	IdentityFunc		keep		
+dotnet-b5-8ca7787080-7669a8	dotnet-b5	test	27	static_field	src/libraries/Common/src/System/Net/CompletionPortHelper.Windows.cs	19	PlatformHasUdpIssue		keep		
+dotnet-b5-84d73d26cb-7f2f2c	dotnet-b5	test	28	static_field	src/libraries/System.Resources.Writer/src/System/Resources/__FastResourceComparer.cs	15	Default		keep		
+dotnet-b5-64c65b5d12-3f1c09	dotnet-b5	test	29	static_field	src/libraries/System.Net.Http/src/System/Net/Http/Headers/DateHeaderParser.cs	13	Parser		keep		
+dotnet-b5-7fccd9f7ad-1ec291	dotnet-b5	test	30	static_field	src/libraries/System.Net.Http/src/System/Net/Http/Headers/TimeSpanHeaderParser.cs	11	Parser		keep		
+dotnet-b5-fc844ecf47-76109e	dotnet-b5	test	31	static_field	src/libraries/System.Linq.Expressions/src/System/Linq/Expressions/Interpreter/ArrayOperations.cs	100	Instance		keep		
+dotnet-b5-b887de19ca-889e06	dotnet-b5	test	32	static_field	src/libraries/System.Diagnostics.PerformanceCounter/src/System/Diagnostics/TraceInternal.cs	11	critSec		keep		
+dotnet-b5-d76b294fd6-cdcbf2	dotnet-b5	test	33	static_field	src/coreclr/tools/aot/ILCompiler.Compiler/Compiler/BodySubstitution.cs	15	Throw		keep		
+dotnet-b5-f624dc2c28-357ff4	dotnet-b5	test	34	static_field	src/libraries/System.Private.CoreLib/src/System/Text/EncoderLatin1BestFitFallback.cs	16	SingletonInstance		keep		
+dotnet-b5-e5a66c85d4-4cea90	dotnet-b5	test	35	static_field	src/mono/wasm/templates/browser/Program.cs	19	stopwatch		keep		
+dotnet-b5-b7576d142b-a102b1	dotnet-b5	test	36	static_field	src/libraries/System.Private.CoreLib/src/System/StringComparer.cs	435	Instance		keep		
+dotnet-b5-b421b77c87-17abfa	dotnet-b5	test	37	instance_field	src/libraries/System.Text.Json/src/System/Text/Json/Serialization/ReferenceHandler.cs	17	HandlingStrategy		keep		
+dotnet-b5-effe5cd245-b31417	dotnet-b5	test	38	instance_field	src/libraries/System.Private.CoreLib/src/System/Reflection/Emit/Label.cs	19	m_label		keep		
+dotnet-b5-5222392cfb-c86204	dotnet-b5	test	39	instance_field	src/coreclr/nativeaot/System.Private.TypeLoader/src/Internal/Runtime/TypeLoader/GenericDictionaryCell.cs	374	Type		keep		
+dotnet-b5-6321db5db4-4078f5	dotnet-b5	test	40	instance_field	src/libraries/System.ComponentModel.TypeConverter/src/System/ComponentModel/TypeDescriptor.cs	2970	FilteredMembers		keep		
+dotnet-b5-87123ac2ab-50d0f0	dotnet-b5	test	41	instance_field	src/libraries/System.Management/src/System/Management/ManagementEventArgs.cs	14	path		keep		
+dotnet-b5-d4e55855de-00ac7f	dotnet-b5	test	42	instance_field	src/tools/StressLogAnalyzer/src/Output/StressMessageWriter.cs	12	formatter		keep		
+dotnet-b5-04bff96623-9854d5	dotnet-b5	test	43	instance_field	src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices/InlineArray.cs	49	t		keep		
+dotnet-b5-e1086cf704-c7ffd9	dotnet-b5	test	44	instance_field	src/coreclr/nativeaot/Test.CoreLib/src/System/Object.cs	19	m_pEEType		keep		
+dotnet-b5-7b51733496-7a4255	dotnet-b5	test	45	instance_field	src/coreclr/System.Private.CoreLib/src/System/RuntimeArgumentHandle.cs	16	m_ptr		keep		
+dotnet-b5-83e55d81e4-e0d92d	dotnet-b5	test	46	instance_field	src/coreclr/nativeaot/System.Private.TypeLoader/src/Internal/Runtime/TypeLoader/GenericDictionaryCell.cs	41	Type		keep		
+dotnet-b5-bd4ef1aa5a-162a90	dotnet-b5	test	47	instance_field	src/coreclr/System.Private.CoreLib/src/System/RuntimeHandles.cs	1438	m_handle		keep		
+dotnet-b5-b4aeeeda56-1162ac	dotnet-b5	test	48	instance_field	src/coreclr/nativeaot/Runtime.Base/src/System/Runtime/ExceptionHandling.cs	467	IP		remove	external_interface	Mirrors native PAL_LIMITED_CONTEXT struct
+dotnet-b5-dec7ec6bea-3073d3	dotnet-b5	test	49	instance_field	src/libraries/Microsoft.Extensions.FileSystemGlobbing/src/Internal/PatternContexts/PatternContextLinear.cs	85	AddedStemItem		keep		
+dotnet-b5-f4b3a9a983-edea16	dotnet-b5	test	50	instance_field	src/libraries/Microsoft.Extensions.FileSystemGlobbing/src/Internal/PatternContexts/PatternContextRagged.cs	132	AddedStemItem		keep		
+dotnet-b5-2592dfd58f-25d410	dotnet-b5	test	51	instance_field	src/mono/sample/mbr/DeltaHelper/DeltaHelper.cs	40	assembly_count		keep		
+dotnet-b5-c10b12bdfb-5d1451	dotnet-b5	test	52	instance_field	src/libraries/System.Private.CoreLib/src/System/Threading/Tasks/TaskContinuation.cs	12	m_antecedent		keep		
+dotnet-b5-42f560f102-64c195	dotnet-b5	test	53	instance_field	src/libraries/System.Private.CoreLib/src/System/Runtime/CompilerServices/InlineArray.cs	93	t		keep		
+dotnet-b5-f520d9cd96-b134ba	dotnet-b5	test	54	method	src/mono/mono/mini/ratests.cs	104	test_0_volatile		remove	external_interface	Mono TestDriver requires test_<rc>_* naming
+dotnet-b5-03de3a877d-a2029a	dotnet-b5	test	55	method	src/coreclr/tools/aot/ILCompiler.RyuJit/JitInterface/CorInfoImpl.RyuJit.cs	2409	getObjectContent		remove	external_interface	Mirrors native C++ ICorJitInfo interface method
+dotnet-b5-8b21350e59-fde62e	dotnet-b5	test	56	method	src/native/managed/cdac/Microsoft.Diagnostics.DataContractReader.Contracts/Contracts/StackWalk/Context/X86/X86Unwinder.cs	640	SKIP_POP_REG		keep		
+dotnet-b5-572670a810-16f553	dotnet-b5	test	57	method	src/libraries/System.Private.Xml/src/System/Xml/Core/XmlWellFormedWriterAsync.cs	623	WriteEndAttributeAsync_NoAdvance		keep		
+dotnet-b5-b841949ca6-d86ec2	dotnet-b5	test	58	method	src/libraries/System.Private.CoreLib/src/System/TimeZoneInfo.Unix.cs	778	TZif_ParseOffsetString		keep		
+dotnet-b5-4a9f35e413-da6623	dotnet-b5	test	59	method	src/libraries/System.Private.Xml/src/System/Xml/Serialization/SchemaObjectWriter.cs	555	Write9_XmlSchemaSimpleType		remove	generated_file	XmlSerializer generated file
+dotnet-b5-23eb4e86ed-bd79bc	dotnet-b5	test	60	method	src/libraries/System.Text.Json/src/System/Text/Json/ThrowHelper.Serialization.cs	447	ThrowInvalidOperationException_NumberHandlingOnPropertyInvalid		keep		
+dotnet-b5-5f01bfae04-fe68b3	dotnet-b5	test	61	method	src/libraries/System.Threading.Tasks.Dataflow/src/Blocks/JoinBlock.cs	1260	ProcessAsyncIfNecessary_Slow		keep		
+dotnet-b5-74cf9c1b99-6818c0	dotnet-b5	test	62	method	src/mono/mono/mini/ratests.cs	57	test_7_call_clobber_dreg		remove	external_interface	Mono TestDriver requires test_<rc>_* naming
+dotnet-b5-95e05727a3-db0c91	dotnet-b5	test	63	method	src/coreclr/tools/Common/Internal/Metadata/NativeFormat/NativeFormatReaderGen.cs	2594	_Validate		remove	generated_file	Generated file NativeFormatReaderGen.cs
+dotnet-b5-d74902450a-e09a66	dotnet-b5	test	64	method	src/libraries/System.DirectoryServices.AccountManagement/src/System/DirectoryServices/AccountManagement/Context.cs	221	lockedLdapBind		keep		
+dotnet-b5-8d1724acfd-f3e793	dotnet-b5	test	65	method	src/libraries/System.Private.Xml/src/System/Xml/Serialization/SchemaObjectWriter.cs	1029	Write47_XmlSchemaKey		remove	generated_file	XmlSerializer generated file
+dotnet-b5-146d90a38e-1bbcd3	dotnet-b5	test	66	method	src/libraries/System.Text.Json/src/System/Text/Json/ThrowHelper.Serialization.cs	751	ThrowJsonException_MetadataUnexpectedProperty		keep		
+dotnet-b5-ecff3da38f-f7aee8	dotnet-b5	test	67	method	src/libraries/System.Private.CoreLib/src/System/Threading/NamedMutex.Unix.cs	678	Wait_Locked		keep		
+dotnet-b5-d5a183abf1-1b2a95	dotnet-b5	test	68	method	src/libraries/Microsoft.Extensions.Http/src/ActiveHandlerTrackingEntry.cs	76	Timer_Tick		keep		
+dotnet-b5-22b96294cf-49dc09	dotnet-b5	test	69	method	src/libraries/System.Private.Xml/src/System/Xml/Serialization/SchemaObjectWriter.cs	536	Write7_XmlSchemaAppInfo		remove	generated_file	XmlSerializer generated file
+dotnet-b5-1e758788c5-60540e	dotnet-b5	test	70	method	src/libraries/System.Private.CoreLib/src/System/Collections/Hashtable.cs	711	rehash		keep		

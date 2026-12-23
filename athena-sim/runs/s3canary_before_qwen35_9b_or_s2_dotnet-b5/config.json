@@ -1,0 +1,141 @@
+{
+  "run_id": "s3canary_before_qwen35_9b_or_s2_dotnet-b5",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T11:38:12+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "dotnet-b5",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rename",
+    "conditions": "none",
+    "embed_pin": null,
+    "languages": null,
+    "per_language": 30,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:qwen/qwen3.5-9b",
+    "model_pin": "qwen35_9b_or_s2",
+    "pins": null,
+    "repeats": 1,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": false,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.1,
+    "price_out": 0.15,
+    "no_store_prompt": false,
+    "run_id": "s3canary_before_qwen35_9b_or_s2_dotnet-b5",
+    "out": "test_round",
+    "progress": 100,
+    "model_pin_sha256": "7ba9c61b3d213ec2da23235ff5cca12a59d2e29a347f31d7e838d3c81a7269ec"
+  },
+  "backend": {
+    "spec": "openai:qwen/qwen3.5-9b",
+    "is_llm": true,
+    "model": "qwen/qwen3.5-9b",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "enabled": false
+      }
+    }
+  },
+  "pack": {
+    "pack": "dotnet-b5",
+    "ontology": "dotnet_ontology.json",
+    "ontology_sha256": "83f51e79ecfcf021b66ad6ba50199378b8665eb02c6d5d8ac322b59701c2e7f8",
+    "standard_document_id": "dotnet-runtime",
+    "benchmark": "B5",
+    "core_rules_sha256": "06170bdbc3dd441b2d59907a702581fa892be8c2d6fe6ae49fd4fe2803c308e2",
+    "documents": {
+      "dotnet_coding_style": "946ae20377f98773f2d9711eeb5669950c64c676983df84cadf3f871aa541323"
+    },
+    "section_map_sha256": "446932d26e081c21cff75b23f1bb44756bae18842768d17475f423c9ed2a7a17",
+    "core_exemptions_sha256": "c7ce89b0a9c090d4884db3a62f0a9cea82fdca5dca5ac58710e9d3cb1def837e",
+    "tasks_sha256": "d7fc349d282dfad36fdb1901b4422a3371f479c8db0e1e65155033bdef76311e"
+  },
+  "conditions": [
+    "none"
+  ],
+  "embedding": null,
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": null,
+  "n_units": 25,
+  "unit_ids": [
+    "dotnet-b5-37743ff9ba-b7ea34",
+    "dotnet-b5-dc4dc0677d-881fe0",
+    "dotnet-b5-3350d16324-496557",
+    "dotnet-b5-b8bc28ddd0-a27010",
+    "dotnet-b5-3ba1a84630-4229a5",
+    "dotnet-b5-17d6f44970-679ff7",
+    "dotnet-b5-d82ad20a3c-479b4f",
+    "dotnet-b5-aa9e0c345d-9160dd",
+    "dotnet-b5-538b3f7559-20f410",
+    "dotnet-b5-9c526ef160-564522",
+    "dotnet-b5-e495806b9b-d27fa0",
+    "dotnet-b5-2bf33cb67c-cecfda",
+    "dotnet-b5-c43121e2ed-c64ed7",
+    "dotnet-b5-461602b3a9-73ea49",
+    "dotnet-b5-5945a4e7e2-b0231c",
+    "dotnet-b5-48d5afb2a0-a04e9a",
+    "dotnet-b5-d6072d9450-ccbeb4",
+    "dotnet-b5-cf50d0a517-0fc51f",
+    "dotnet-b5-31283265e8-a6f2d5",
+    "dotnet-b5-61fe44ddd3-b534d3",
+    "dotnet-b5-b536360972-63ba9d",
+    "dotnet-b5-77e93584fb-f7784e",
+    "dotnet-b5-81e62c583e-88352e",
+    "dotnet-b5-aa511d5e4d-44d8a4",
+    "dotnet-b5-6eb4a9a6d8-d7e3e8"
+  ],
+  "finished": "2026-12-22T11:38:26+00:00",
+  "trials_ok": 25,
+  "trials_error": 0
+}

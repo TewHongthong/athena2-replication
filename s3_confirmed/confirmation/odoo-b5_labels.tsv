@@ -1,0 +1,20 @@
+task_id	pair	side	rank	stratum	path	line	item	flags	decision	reason	note
+odoo-b5-b0703e5820-18b1bc	odoo-b5	dev	1	parameter	addons/pos_stripe/models/pos_payment_method.py	101	paymentIntentId		keep		
+odoo-b5-ce3b7d281f-52bef9	odoo-b5	dev	2	parameter	addons/partner_autocomplete/models/res_partner.py	88	fieldName		keep		
+odoo-b5-93ffb46bef-da5ae9	odoo-b5	dev	3	parameter	addons/calendar/models/calendar_alarm_manager.py	93	in_the_next_X_seconds		keep		
+odoo-b5-9ebc038748-829390	odoo-b5	dev	4	parameter	addons/l10n_sa_edi/models/l10n_sa_edi_document.py	224	PCSID_data		keep		
+odoo-b5-4215e32314-2ab18d	odoo-b5	dev	5	parameter	addons/pos_sale/models/account_move.py	7	isCancelled		keep		
+odoo-b5-63d524e553-a5f5fc	odoo-b5	test	1	parameter	addons/l10n_sa_edi/models/account_journal.py	501	PCSID_data		keep		
+odoo-b5-f7ba933892-66d494	odoo-b5	test	2	parameter	addons/web_tour/models/tour.py	31	tourName		keep		
+odoo-b5-888925db52-4851ed	odoo-b5	test	3	parameter	addons/website/models/website.py	2669	tagName		keep		
+odoo-b5-6eaa0d9ec1-9bac8f	odoo-b5	test	4	parameter	addons/website/models/website.py	2694	tagName		keep		
+odoo-b5-ff85944e40-4dc8b0	odoo-b5	test	5	parameter	addons/l10n_sa_edi/models/account_journal.py	437	CCSID_data		keep		
+odoo-b5-4bf1161d8f-3f478f	odoo-b5	test	6	parameter	addons/l10n_sa_edi/models/account_journal.py	216	OTP		keep		
+odoo-b5-b01d75e0c6-4fe41a	odoo-b5	test	7	parameter	addons/html_editor/controllers/main.py	57	IrAttachment		keep		
+odoo-b5-6750286047-138755	odoo-b5	test	8	parameter	addons/microsoft_account/models/microsoft_service.py	24	ICP_sudo		keep		
+odoo-b5-ce765798bf-d92c92	odoo-b5	test	9	parameter	addons/web_unsplash/utils.py	5	IrConfigParameter		keep		
+odoo-b5-b192a70fee-8777e7	odoo-b5	test	10	parameter	addons/google_account/models/google_service.py	22	ICP_sudo		keep		
+odoo-b5-abe144f25c-cc300b	odoo-b5	test	11	parameter	addons/website/models/html_text_processor.py	25	IrQweb		keep		
+odoo-b5-c5a118dda9-336aad	odoo-b5	test	12	parameter	addons/microsoft_calendar/utils/microsoft_calendar.py	47	iCalUId		keep		
+odoo-b5-9e96b7c935-1cfdeb	odoo-b5	test	13	parameter	addons/web_unsplash/utils.py	13	IrConfigParameter		keep		
+odoo-b5-764f8e920a-1f31aa	odoo-b5	test	14	parameter	addons/microsoft_calendar/utils/microsoft_calendar.py	126	serieMasterId		keep		

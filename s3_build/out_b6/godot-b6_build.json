@@ -1,0 +1,25 @@
+{
+  "by_rule": {
+    "G1": {
+      "kept": 11,
+      "several_hits": 1,
+      "units_in_scan": 12
+    },
+    "G6": {
+      "kept": 4709,
+      "several_hits": 1813,
+      "units_in_scan": 6522
+    }
+  },
+  "expect_commit": "5ec712e220b7deac64d61dc9f968e72edb910039",
+  "hits_file": "godot_b6_hits.tsv",
+  "pair": "godot",
+  "python": "3.13.18",
+  "root_head": "5ec712e220b7deac64d61dc9f968e72edb910039",
+  "tasks_at_cap3": {
+    "G1": 11,
+    "G6": 1591,
+    "pair": 1601
+  },
+  "unit_window": 60
+}

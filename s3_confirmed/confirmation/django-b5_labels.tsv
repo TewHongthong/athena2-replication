@@ -1,0 +1,101 @@
+task_id	pair	side	rank	stratum	path	line	item	flags	decision	reason	note
+django-b5-49b45c196f-7622c3	django-b5	dev	1	class	tests/utils_tests/test_timesince.py	167	naive		keep		
+django-b5-7e9368c3a0-9111ab	django-b5	dev	2	class	django/db/models/functions/text.py	307	SHA224		remove	not_a_violation	Acronym CapWords allowed by PEP 8
+django-b5-72f59b1d4a-6b621a	django-b5	dev	3	class	tests/dispatch/tests.py	138	sender		keep		
+django-b5-23a81c57fd-2780bb	django-b5	dev	4	variable	tests/postgres_tests/test_bulk_update.py	37	Model		keep		
+django-b5-5205713d73-dd3bf7	django-b5	dev	5	variable	tests/db_utils/tests.py	18	DATABASES		keep		
+django-b5-57012b9cac-e0ef6d	django-b5	dev	6	variable	django/shortcuts.py	116	klass__name		keep		
+django-b5-7e1f13b427-df3650	django-b5	dev	7	variable	tests/responses/test_fileresponse.py	44	BufferClass		keep		
+django-b5-9ad7a3969c-5332b6	django-b5	dev	8	variable	tests/forms_tests/field_tests/test_nullbooleanfield.py	52	NULLBOOL_CHOICES		keep		
+django-b5-9373f6c110-7d38bf	django-b5	dev	9	variable	tests/backends/postgresql/tests.py	609	Wrapper		keep		
+django-b5-eca5d82c97-f4ce12	django-b5	dev	10	variable	django/shortcuts.py	141	klass__name		keep		
+django-b5-909069be94-4ad5c3	django-b5	dev	11	variable	tests/staticfiles_tests/test_liveserver.py	37	old_STATIC_URL		keep		
+django-b5-aa34050263-1ad6d3	django-b5	dev	12	variable	tests/forms_tests/widget_tests/base.py	25	assertEqual		keep		
+django-b5-6e24ede057-5a4908	django-b5	dev	13	variable	tests/db_utils/tests.py	38	DATABASES		keep		
+django-b5-a287ff778e-44d622	django-b5	dev	14	variable	tests/responses/test_fileresponse.py	214	BufferClass		keep		
+django-b5-34e96e78c2-a1648d	django-b5	dev	15	variable	django/shortcuts.py	160	klass__name		keep		
+django-b5-492dcc6fb6-4f3d0c	django-b5	dev	16	method	tests/prefetch_related/tests.py	1242	test_prefetch_GFK_fk_pk		keep		
+django-b5-6918ed9f9e-ee69ca	django-b5	dev	17	method	tests/nested_foreign_keys/tests.py	107	test_explicit_ForeignKey		keep		
+django-b5-1655117352-6f81d6	django-b5	dev	18	method	tests/prefetch_related/tests.py	1220	test_prefetch_GFK_nonint_pk		keep		
+django-b5-6de076afd7-d29b38	django-b5	dev	19	method	django/db/models/fields/related_descriptors.py	149	RelatedObjectDoesNotExist		remove	not_a_violation	cached_property returning an Exception class
+django-b5-ecac89e8a0-0c0a82	django-b5	dev	20	method	tests/prefetch_related/tests.py	1209	test_prefetch_GFK		keep		
+django-b5-c611578036-0e152d	django-b5	dev	21	method	tests/user_commands/tests.py	118	test_find_command_without_PATH		keep		
+django-b5-6c0e03abe9-b67909	django-b5	dev	22	method	tests/gis_tests/gdal_tests/test_geom.py	480	test_25D		keep		
+django-b5-fe85f465d4-f10e2a	django-b5	dev	23	method	tests/validation/tests.py	61	test_FK_validates_using_base_manager		keep		
+django-b5-0b233102a3-c9c018	django-b5	dev	24	method	tests/admin_widgets/tests.py	317	test_changelist_ForeignKey		keep		
+django-b5-ebd77303ed-e81bd2	django-b5	dev	25	method	tests/postgres_tests/test_search.py	133	test_search_with_F_expression		keep		
+django-b5-af7b75ef46-c8be15	django-b5	dev	26	method	tests/i18n/utils.py	14	_assertPoKeyword		keep		
+django-b5-79485c8898-b4390a	django-b5	dev	27	method	tests/middleware/tests.py	114	test_append_slash_no_redirect_in_DEBUG		keep		
+django-b5-40d89c8ab4-2b069e	django-b5	dev	28	method	tests/raw_query/tests.py	154	test_FK_raw_query		keep		
+django-b5-7e6869fe78-a83527	django-b5	dev	29	method	tests/nested_foreign_keys/tests.py	69	test_inheritance_null_FK		keep		
+django-b5-8f76acceb9-bafd0c	django-b5	dev	30	method	tests/validation/tests.py	29	test_wrong_FK_value_raises_error		keep		
+django-b5-8af14bda37-bc2e05	django-b5	test	1	function	django/db/models/deletion.py	52	SET		keep		
+django-b5-7ef0f332e5-2cb547	django-b5	test	2	function	django/test/testcases.py	1641	skipUnlessAnyDBFeature		keep		
+django-b5-d91ab7dbb4-53e711	django-b5	test	3	function	django/db/models/deletion.py	22	CASCADE		keep		
+django-b5-a7cdc07ecb-5821b0	django-b5	test	4	function	tests/serializers/test_data.py	485	serializerTestTextFieldPK		keep		
+django-b5-b4239f63f5-06da96	django-b5	test	5	function	django/test/testcases.py	1623	skipIfDBFeature		keep		
+django-b5-02c062427d-8363e4	django-b5	test	6	function	django/core/serializers/xml_serializer.py	466	getChildrenByTagName		keep		
+django-b5-44aa486289-c38a99	django-b5	test	7	function	tests/serializers/test_data.py	460	serializerTestPK0		keep		
+django-b5-d71235f4b7-f78bcd	django-b5	test	8	function	tests/serializers/test_data.py	472	serializerTestNullValueStingField		keep		
+django-b5-9b3774f5fc-fcc71f	django-b5	test	9	function	django/test/testcases.py	1632	skipUnlessDBFeature		keep		
+django-b5-d7c966a84d-674df3	django-b5	test	10	function	django/db/models/deletion.py	34	PROTECT		keep		
+django-b5-ef79d00b01-506219	django-b5	test	11	class	tests/unmanaged_models/models.py	64	C02		remove	not_a_violation	Valid CapWords with digits
+django-b5-7169551e0b-ed3c6a	django-b5	test	12	class	django/test/utils.py	908	override_script_prefix		remove	not_a_violation	Callable decorator/context manager class per PEP 8
+django-b5-9fa05f433d-068eb6	django-b5	test	13	class	django/db/models/query_utils.py	311	class_or_instance_method		remove	not_a_violation	Callable descriptor/decorator class per PEP 8
+django-b5-c036bd379b-b45bc0	django-b5	test	14	class	tests/unmanaged_models/models.py	52	B02		remove	not_a_violation	Valid CapWords with digits
+django-b5-9ad65f3b6c-ef7ee1	django-b5	test	15	class	django/test/utils.py	939	isolate_apps		remove	not_a_violation	Callable decorator/context manager class per PEP 8
+django-b5-b6cf42afd5-6ffc9a	django-b5	test	16	class	django/utils/translation/__init__.py	189	override		remove	not_a_violation	Callable decorator/context manager class per PEP 8
+django-b5-c5f55abb76-b1cc56	django-b5	test	17	class	django/utils/functional.py	51	classproperty		remove	not_a_violation	Callable decorator class per PEP 8
+django-b5-b7d75eab29-63dd00	django-b5	test	18	class	tests/invalid_models_tests/test_models.py	1462	Test__Model		remove	not_a_violation	Intentional test fixture for double-underscore model name check
+django-b5-7544f9b5bd-bde97c	django-b5	test	19	class	tests/test_client_regress/tests.py	824	zzUrlconfSubstitutionTests		keep		
+django-b5-4193e70d05-86170b	django-b5	test	20	class	tests/i18n/tests.py	543	sideeffect_str		keep		
+django-b5-ed50229abf-079625	django-b5	test	21	class	tests/unmanaged_models/models.py	44	A02		remove	not_a_violation	Valid CapWords with digits
+django-b5-17adf7f83c-60831e	django-b5	test	22	class	django/test/utils.py	618	override_system_checks		remove	not_a_violation	Callable decorator/context manager class per PEP 8
+django-b5-11f25e4c27-8339f9	django-b5	test	23	class	django/contrib/gis/db/backends/postgis/operations.py	105	ST_Polygon		keep		
+django-b5-ba9453c06a-e4c28e	django-b5	test	24	class	django/db/models/functions/uuid.py	6	UUID4		remove	not_a_violation	Acronym CapWords allowed by PEP 8
+django-b5-d26604896b-213d55	django-b5	test	25	class	django/db/backends/oracle/utils.py	44	Oracle_datetime		keep		
+django-b5-2396977863-a9bbdb	django-b5	test	26	class	django/utils/deprecation.py	181	warn_about_renamed_method		remove	not_a_violation	Callable decorator class per PEP 8
+django-b5-9ae16f57ab-5df6f8	django-b5	test	27	class	django/utils/timezone.py	113	override		remove	not_a_violation	Callable decorator/context manager class per PEP 8
+django-b5-abe7717850-2f3aaf	django-b5	test	28	class	tests/mail/__init__.py	11	override_deprecated_email_settings		remove	not_a_violation	Callable decorator/context manager class per PEP 8
+django-b5-6b266ee9d7-6ca6e2	django-b5	test	29	class	django/utils/decorators.py	7	classonlymethod		remove	not_a_violation	Callable decorator class per PEP 8
+django-b5-abf23d5a2f-b768c9	django-b5	test	30	variable	tests/gis_tests/geos_tests/test_mutable_list.py	31	itemList		keep		
+django-b5-1615c98dd2-ac429d	django-b5	test	31	variable	tests/admin_views/tests.py	8535	DATES		keep		
+django-b5-751a5fd454-dbbd97	django-b5	test	32	variable	tests/admin_views/tests.py	8571	DATES		keep		
+django-b5-ae03aa1723-f271fb	django-b5	test	33	variable	tests/schema/tests.py	460	assertIndex		keep		
+django-b5-09c65fbaa4-9e39b5	django-b5	test	34	variable	tests/check_framework/test_templates.py	75	TEMPLATES		keep		
+django-b5-5a0510e570-3ad67b	django-b5	test	35	variable	django/views/i18n.py	79	FORMAT_SETTINGS		keep		
+django-b5-309c9d8870-c55d75	django-b5	test	36	variable	tests/delete/tests.py	569	TEST_SIZE		keep		
+django-b5-8b3541c07d-8d0808	django-b5	test	37	variable	django/contrib/gis/geos/mutable_list.py	289	indexList		keep		
+django-b5-93b3573595-efeef8	django-b5	test	38	variable	tests/view_tests/tests/test_debug.py	642	LINES		keep		
+django-b5-16fa4447fd-35d6e3	django-b5	test	39	variable	tests/admin_views/tests.py	8552	DATES		keep		
+django-b5-3975064deb-073887	django-b5	test	40	variable	tests/check_framework/test_templates.py	83	TEMPLATES		keep		
+django-b5-9c2edac925-d23fa0	django-b5	test	41	variable	tests/check_framework/test_templates.py	90	TEMPLATES		keep		
+django-b5-3137b38172-0cfddc	django-b5	test	42	variable	tests/aggregation/tests.py	2019	Aggregate		keep		
+django-b5-e5f6a27887-971b01	django-b5	test	43	variable	tests/i18n/test_extraction.py	578	BR_PO_BASE		keep		
+django-b5-4e64cd0080-2723aa	django-b5	test	44	variable	tests/aggregation/tests.py	1991	Aggregate		keep		
+django-b5-f8bd219067-409da4	django-b5	test	45	variable	tests/view_tests/tests/test_debug.py	1872	FOOBAR		keep		
+django-b5-fec61a6120-8e802d	django-b5	test	46	variable	django/contrib/admin/options.py	2663	FormSet		keep		
+django-b5-8e26394977-41042d	django-b5	test	47	variable	django/contrib/auth/migrations/0011_update_proxy_permissions.py	26	Model		keep		
+django-b5-596d6ed164-dd6f0c	django-b5	test	48	variable	tests/forms_tests/tests/test_formsets.py	1340	_old_DEFAULT_MAX_NUM		keep		
+django-b5-40a8d4557b-3bce32	django-b5	test	49	variable	tests/aggregation/tests.py	2413	BitAggregate		keep		
+django-b5-8eb9bda224-238d71	django-b5	test	50	method	tests/forms_tests/tests/test_input_formats.py	564	test_dateField		keep		
+django-b5-2adebf3437-a6d922	django-b5	test	51	method	django/utils/dateformat.py	130	O	comment_on_line	remove	external_interface	PHP date format specifier dispatched via getattr
+django-b5-5e2a830af5-88aaa4	django-b5	test	52	method	tests/expressions/tests.py	1161	test_boolean_expression_combined_with_empty_Q		keep		
+django-b5-5a4bf3d647-8054d7	django-b5	test	53	method	tests/test_runner/tests.py	44	addTest		remove	external_interface	Implements unittest.TestSuite.addTest interface
+django-b5-0e63e858db-e70ccc	django-b5	test	54	method	tests/i18n/tests.py	2198	patchGettextFind		keep		
+django-b5-7436bc5d65-b6f16a	django-b5	test	55	method	django/utils/xmlutils.py	18	addQuickElement		keep		
+django-b5-4ce4787d2e-3ef7a8	django-b5	test	56	method	django/utils/feedgenerator.py	260	writeString		keep		
+django-b5-4af3201291-0a9a62	django-b5	test	57	method	django/utils/dateformat.py	298	U		remove	external_interface	PHP date format specifier dispatched via getattr
+django-b5-6cbf9ebbc8-f53ae6	django-b5	test	58	method	django/utils/dateformat.py	278	S		remove	external_interface	PHP date format specifier dispatched via getattr
+django-b5-32bec951ef-45ea88	django-b5	test	59	method	tests/forms_tests/tests/test_input_formats.py	177	test_timeField_with_inputformat		keep		
+django-b5-ca175b7525-b271ed	django-b5	test	60	method	tests/requests_tests/tests.py	714	test_POST_multipart_json_csv		keep		
+django-b5-318b104020-f36284	django-b5	test	61	method	tests/view_tests/tests/test_i18n.py	285	test_jsi18n_USE_I18N_False		keep		
+django-b5-9acd1a0665-17f3d8	django-b5	test	62	method	tests/invalid_models_tests/test_deprecated_fields.py	11	test_IPAddressField_deprecated		keep		
+django-b5-e8e71caf77-350c40	django-b5	test	63	method	tests/requests_tests/tests.py	820	test_POST_binary_only		keep		
+django-b5-109fe97b48-2237ea	django-b5	test	64	method	tests/model_fields/tests.py	330	test_overriding_inherited_FIELD_display		keep		
+django-b5-40dbefc793-9d871f	django-b5	test	65	method	tests/gis_tests/geos_tests/test_geos_mutation.py	115	test02_PointExceptions		keep		
+django-b5-34bd1c214d-521280	django-b5	test	66	method	tests/csrf_tests/tests.py	1249	test_valid_secret_not_replaced_on_GET		keep		
+django-b5-b58972e549-73f684	django-b5	test	67	method	tests/requests_tests/tests.py	1025	test_POST_immutable_for_multipart		keep		
+django-b5-7ea465c602-b20700	django-b5	test	68	method	tests/forms_tests/tests/test_input_formats.py	506	test_dateField_with_inputformat		keep		
+django-b5-90e1062be2-1ca495	django-b5	test	69	method	tests/utils_tests/test_encoding.py	46	test_force_str_DjangoUnicodeDecodeError		keep		
+django-b5-3ba9ab8583-780daf	django-b5	test	70	method	tests/expressions/tests.py	1253	test_range_lookup_allows_F_expressions_and_expressions_for_integers		keep		

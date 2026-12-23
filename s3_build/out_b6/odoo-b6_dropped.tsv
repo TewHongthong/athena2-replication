@@ -1,0 +1,13 @@
+rule	path	start	end	reason	note
+O1	addons/account/models/account_document_import_mixin.py	28	63	several_hits	2
+O2	addons/account/models/company.py	1267	1276	pylint_disabled	
+O2	addons/account/models/partner.py	1194	1201	pylint_disabled	
+O1	addons/account_peppol/models/account_edi_proxy_user.py	57	106	several_hits	2
+O2	addons/account_test/report/report_account_test.py	16	62	pylint_disabled	
+O2	addons/base_import/models/base_import.py	376	419	several_hits	2
+O1	addons/l10n_hu_edi/models/account_move_send.py	52	107	several_hits	2
+O2	addons/l10n_hu_edi/models/account_tax.py	47	66	pylint_disabled	
+O1	addons/l10n_my_edi/models/myinvois_document.py	1112	1156	several_hits	3
+O1	addons/mail/models/mail_scheduled_message.py	181	225	several_hits	2
+O2	addons/sale_stock/controllers/return_order.py	130	156	several_hits	3
+O2	addons/website_event_track/models/website.py	10	62	not_a_function_unit	class

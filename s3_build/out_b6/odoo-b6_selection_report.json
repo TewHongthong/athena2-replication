@@ -1,0 +1,45 @@
+{
+  "mode": "whole",
+  "pair": "odoo-b6",
+  "pool_at_cap3": 85,
+  "pool_units": 86,
+  "seed": "athena2-b1-v1",
+  "sides": {
+    "dev": {
+      "cap_used": 3,
+      "max_per_file": 2,
+      "pool_by_stratum": {
+        "O1": 25,
+        "O2": 6
+      },
+      "pool_files": 24,
+      "pool_units": 31,
+      "selected": 31,
+      "selected_by_stratum": {
+        "O1": 25,
+        "O2": 6
+      },
+      "selected_files": 24
+    },
+    "test": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "O1": 44,
+        "O2": 11
+      },
+      "pool_files": 46,
+      "pool_units": 55,
+      "selected": 54,
+      "selected_by_stratum": {
+        "O1": 43,
+        "O2": 11
+      },
+      "selected_files": 46
+    }
+  },
+  "strata": [
+    "O1",
+    "O2"
+  ]
+}

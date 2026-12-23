@@ -1,0 +1,101 @@
+task_id	pair	side	rank	stratum	path	line	item	flags	decision	reason	note
+godot-b6-e3cfd9d558-25368e	godot-b6	dev	1	G1	drivers/metal/rendering_device_driver_metal.cpp	1132	shared_ptr		remove	extractor_misread	Multiple G1 violations in unit (std::optional, std::shared_ptr, std::nullopt)
+godot-b6-7cd21c9a02-596273	godot-b6	dev	2	G1	modules/svg/image_loader_svg.cpp	108	unique_ptr		keep		
+godot-b6-2781a5316b-a1b1e6	godot-b6	dev	3	G6	modules/navigation_3d/3d/godot_navigation_server_3d.cpp	568	ERR_FAIL_NULL_V		keep		
+godot-b6-640c3ebca7-506327	godot-b6	dev	4	G6	modules/openxr/openxr_api.cpp	4051	ERR_FAIL_NULL_V		keep		
+godot-b6-5abfd26a38-341486	godot-b6	dev	5	G6	modules/openxr/openxr_api.cpp	2583	ERR_FAIL_NULL		keep		
+godot-b6-f1bd7e2a9d-8b9b15	godot-b6	dev	6	G6	modules/jolt_physics/jolt_physics_server_3d.cpp	1585	ERR_FAIL_NULL_V		keep		
+godot-b6-55e24da94c-76e986	godot-b6	dev	7	G6	scene/3d/mesh_instance_3d.cpp	413	ERR_FAIL_COND		keep		
+godot-b6-e7a18a368e-500fca	godot-b6	dev	8	G6	modules/jolt_physics/jolt_physics_server_3d.cpp	1195	ERR_FAIL_NULL_V		keep		
+godot-b6-9e33cffc40-dd9a76	godot-b6	dev	9	G6	scene/resources/text_paragraph.cpp	453	ERR_FAIL_COND_V		keep		
+godot-b6-338916a135-74922d	godot-b6	dev	10	G6	modules/jolt_physics/jolt_physics_server_3d.cpp	775	ERR_FAIL_NULL		keep		
+godot-b6-f38edc3d69-5e16a5	godot-b6	dev	11	G6	scene/3d/physics/joints/slider_joint_3d.cpp	91	ERR_FAIL_INDEX		keep		
+godot-b6-3af3e96c73-50396b	godot-b6	dev	12	G6	servers/rendering/renderer_scene_render.cpp	55	ERR_FAIL_COND		keep		
+godot-b6-6451111eb2-a6a613	godot-b6	dev	13	G6	editor/animation/animation_track_editor.cpp	4570	ERR_FAIL_NULL		keep		
+godot-b6-e8b8632f9e-bcbbed	godot-b6	dev	14	G6	drivers/d3d12/rendering_context_driver_d3d12.cpp	158	ERR_FAIL_COND_V		keep		
+godot-b6-db90d437a1-037c5a	godot-b6	dev	15	G6	modules/tilemap/editor/tile_data_editors.cpp	761	ERR_FAIL_COND		keep		
+godot-b6-53369d54c0-9bf716	godot-b6	dev	16	G6	editor/scene/2d/sprite_2d_editor_plugin.cpp	537	ERR_FAIL_COND		keep		
+godot-b6-559829964b-8a3527	godot-b6	dev	17	G6	scene/resources/mesh.cpp	1918	ERR_FAIL_INDEX		keep		
+godot-b6-43f822e3e6-2c5643	godot-b6	dev	18	G6	scene/2d/cpu_particles_2d.cpp	358	ERR_FAIL_INDEX		keep		
+godot-b6-c17c699ffa-7b284d	godot-b6	dev	19	G6	editor/doc/editor_help.cpp	500	ERR_FAIL_COND		keep		
+godot-b6-f95c6258ce-e2b16e	godot-b6	dev	20	G6	scene/gui/menu_button.cpp	129	ERR_FAIL_COND		keep		
+godot-b6-0c88b727ff-0683c1	godot-b6	dev	21	G6	servers/rendering/renderer_rd/storage_rd/render_scene_buffers_rd.cpp	701	ERR_FAIL_COND_V		keep		
+godot-b6-5c9d672a9b-ea2d18	godot-b6	dev	22	G6	modules/openxr/editor/openxr_action_set_editor.cpp	221	ERR_FAIL_COND		keep		
+godot-b6-6d2162435c-bfb818	godot-b6	dev	23	G6	modules/openxr/editor/openxr_action_map_editor.cpp	279	ERR_FAIL_COND		keep		
+godot-b6-be129a3eb5-2b0592	godot-b6	dev	24	G6	modules/navigation_3d/3d/godot_navigation_server_3d.cpp	926	ERR_FAIL_NULL_V		keep		
+godot-b6-2c29ceb633-38a921	godot-b6	dev	25	G6	modules/gltf/gltf_document.cpp	2181	ERR_CONTINUE		keep		
+godot-b6-139fab070f-5d3e17	godot-b6	dev	26	G6	modules/visual_shader/visual_shader_group.cpp	78	ERR_FAIL_COND_V		keep		
+godot-b6-73f5c05bde-defc6a	godot-b6	dev	27	G6	platform/android/file_access_filesystem_jandroid.cpp	155	ERR_FAIL_NULL_V		keep		
+godot-b6-dd2b8a92c3-8e8f13	godot-b6	dev	28	G6	modules/texture_streaming/texture_streaming.cpp	212	ERR_FAIL_NULL_V		keep		
+godot-b6-331c1ea07d-8c0a9a	godot-b6	dev	29	G6	modules/navigation_3d/3d/godot_navigation_server_3d.cpp	357	ERR_FAIL_NULL_V		keep		
+godot-b6-0a26ee2d75-5d9c28	godot-b6	dev	30	G6	modules/godot_physics_3d/godot_physics_server_3d.cpp	706	ERR_FAIL_NULL		keep		
+godot-b6-2c6380b555-18bb28	godot-b6	test	1	G1	modules/csg/csg_shape.cpp	498	vector		remove	external_interface	Manifold library BatchBoolean API requires std::vector
+godot-b6-5991195efd-b18c1a	godot-b6	test	2	G1	modules/navigation_3d/nav_map_3d.cpp	568	vector		remove	external_interface	RVO2D library buildAgentTree API requires std::vector
+godot-b6-111530c5f3-fb4e89	godot-b6	test	3	G1	drivers/metal/metal_objects_shared.cpp	970	shared_ptr		remove	extractor_misread	Multiple G1 violations in unit (std::shared_ptr in signature and body, std::make_shared)
+godot-b6-c1d4c2773e-928ea0	godot-b6	test	4	G1	modules/navigation_3d/nav_map_3d.cpp	578	vector		remove	external_interface	RVO3D library buildAgentTree API requires std::vector
+godot-b6-7dbb719e57-6c74eb	godot-b6	test	5	G1	modules/camera/camera_android.cpp	162	optional		keep		
+godot-b6-99c0c6e697-a89adc	godot-b6	test	6	G1	modules/text_server_fb/thorvg_svg_in_ot.cpp	332	unique_ptr	duplicate_unit	keep		
+godot-b6-20ec9fe6c4-3113a3	godot-b6	test	7	G1	modules/navigation_2d/nav_map_2d.cpp	504	vector		remove	external_interface	RVO2D library buildAgentTree API requires std::vector
+godot-b6-1672eca0a8-913e01	godot-b6	test	8	G1	drivers/metal/metal_objects_shared.cpp	90	string		keep		
+godot-b6-99c0c6e697-e46cf9	godot-b6	test	9	G1	modules/text_server_adv/thorvg_svg_in_ot.cpp	332	unique_ptr	duplicate_unit	remove	duplicate_unit	Duplicate of modules/text_server_fb/thorvg_svg_in_ot.cpp:332
+godot-b6-80109aa56a-f7782d	godot-b6	test	10	G6	drivers/accesskit/accessibility_server_accesskit.cpp	1823	ERR_FAIL_NULL		keep		
+godot-b6-b94a3edb39-a14ec6	godot-b6	test	11	G6	scene/resources/2d/polygon_path_finder.cpp	503	ERR_FAIL_COND_V		keep		
+godot-b6-197534dbca-f608fc	godot-b6	test	12	G6	scene/3d/importer_mesh_instance_3d.cpp	51	ERR_FAIL_COND		keep		
+godot-b6-979c58fffd-412c0d	godot-b6	test	13	G6	modules/visual_shader/visual_shader.cpp	2839	ERR_FAIL_INDEX_V		keep		
+godot-b6-bced25d711-54ae36	godot-b6	test	14	G6	scene/3d/two_bone_ik_3d.cpp	290	ERR_FAIL_INDEX		keep		
+godot-b6-96866b6a49-97cb24	godot-b6	test	15	G6	modules/text_server_adv/text_server_adv.cpp	5030	ERR_FAIL_NULL_V		keep		
+godot-b6-4f08e182a2-c47331	godot-b6	test	16	G6	drivers/gles3/storage/material_storage.cpp	1878	ERR_FAIL_COND		keep		
+godot-b6-f3f3556ae8-0c4bb3	godot-b6	test	17	G6	servers/rendering/renderer_rd/storage_rd/light_storage.cpp	518	ERR_FAIL_NULL_V		keep		
+godot-b6-0dfb2297a7-b82962	godot-b6	test	18	G6	scene/3d/retarget_modifier_3d.cpp	166	ERR_FAIL_INDEX		keep		
+godot-b6-f5add3b3d9-77dce9	godot-b6	test	19	G6	core/io/resource_uid.cpp	171	ERR_FAIL_COND		keep		
+godot-b6-373f5f2aa3-6142a1	godot-b6	test	20	G6	servers/rendering/renderer_canvas_cull.cpp	2232	ERR_FAIL_NULL		keep		
+godot-b6-2975af4199-502a19	godot-b6	test	21	G6	scene/gui/foldable_container.cpp	221	ERR_FAIL_NULL		keep		
+godot-b6-989764bf24-f59aa9	godot-b6	test	22	G6	core/math/geometry_3d.cpp	972	ERR_FAIL_COND_V		keep		
+godot-b6-68c09ecc7e-4372ef	godot-b6	test	23	G6	drivers/gles3/rasterizer_scene_gles3.cpp	681	ERR_FAIL_COND_V		keep		
+godot-b6-c5f1d9b60e-8bc231	godot-b6	test	24	G6	modules/text_server_adv/text_server_adv.cpp	2724	ERR_FAIL_NULL		keep		
+godot-b6-9cb72074cf-fb4e22	godot-b6	test	25	G6	modules/godot_physics_3d/joints/godot_jacobian_entry_3d.h	123	ERR_FAIL_COND		keep		
+godot-b6-87721c7fcb-331cd5	godot-b6	test	26	G6	scene/gui/menu_bar.cpp	961	ERR_FAIL_INDEX		keep		
+godot-b6-32f4228a98-0174f0	godot-b6	test	27	G6	scene/resources/font.cpp	2844	ERR_CONTINUE		keep		
+godot-b6-773a9bdc89-23fd8d	godot-b6	test	28	G6	modules/mbedtls/stream_peer_mbedtls.cpp	163	ERR_FAIL_COND_V		keep		
+godot-b6-1dd7148384-60b0f4	godot-b6	test	29	G6	core/templates/list.h	711	ERR_FAIL_COND		keep		
+godot-b6-d712dedba3-31f85d	godot-b6	test	30	G6	scene/3d/xr/xr_nodes.cpp	212	ERR_FAIL_NULL_V		keep		
+godot-b6-4561bd5a34-0d24a7	godot-b6	test	31	G6	servers/audio/audio_server.cpp	1270	ERR_FAIL_COND_V		keep		
+godot-b6-0da8e0ef41-12505c	godot-b6	test	32	G6	drivers/gles3/storage/light_storage.cpp	182	ERR_FAIL_NULL		keep		
+godot-b6-3c3a6ede12-0b19d9	godot-b6	test	33	G6	drivers/accesskit/accessibility_server_accesskit.cpp	1667	ERR_FAIL_NULL		keep		
+godot-b6-ed2cf47f45-b3eb2e	godot-b6	test	34	G6	modules/text_server_adv/text_server_adv.cpp	5160	ERR_FAIL_NULL_V		keep		
+godot-b6-d23fa4f1e1-300bec	godot-b6	test	35	G6	modules/navigation_2d/2d/godot_navigation_server_2d.cpp	139	ERR_FAIL_NULL		keep		
+godot-b6-e24189c9cb-b0d96e	godot-b6	test	36	G6	platform/windows/display_server_windows.cpp	3354	ERR_FAIL_INDEX		keep		
+godot-b6-e68933df5d-713243	godot-b6	test	37	G6	servers/rendering/renderer_rd/storage_rd/material_storage.cpp	2605	ERR_FAIL_NULL		keep		
+godot-b6-ff91d4bb8a-b88706	godot-b6	test	38	G6	modules/godot_physics_2d/godot_physics_server_2d.cpp	821	ERR_FAIL_NULL		keep		
+godot-b6-79c04fbea5-7aca25	godot-b6	test	39	G6	editor/docks/dock_tab_container.cpp	356	ERR_FAIL_INDEX		keep		
+godot-b6-7bfda05de4-342790	godot-b6	test	40	G6	core/templates/rid_owner.h	284	ERR_FAIL_NULL		keep		
+godot-b6-0694d8253e-dc6c50	godot-b6	test	41	G6	platform/windows/display_server_windows.cpp	417	ERR_FAIL_NULL		keep		
+godot-b6-7c11e16fea-110474	godot-b6	test	42	G6	editor/debugger/debug_adapter/debug_adapter_parser.cpp	418	ERR_FAIL_COND_V		keep		
+godot-b6-8bd91ad3e2-b6559a	godot-b6	test	43	G6	modules/websocket/editor/editor_debugger_server_websocket.cpp	43	ERR_FAIL_COND	comment_on_line	keep		
+godot-b6-720355b1b0-a1d4d2	godot-b6	test	44	G6	servers/rendering/renderer_rd/storage_rd/texture_storage.cpp	4851	ERR_FAIL_NULL_V		keep		
+godot-b6-45e254a27c-ac18ab	godot-b6	test	45	G6	scene/gui/menu_bar.cpp	913	ERR_FAIL_INDEX		keep		
+godot-b6-caf1933867-06a4ab	godot-b6	test	46	G6	platform/windows/display_server_windows.cpp	5241	ERR_FAIL_COND_V		keep		
+godot-b6-32276e3680-c87645	godot-b6	test	47	G6	modules/openxr/extensions/spatial_container/openxr_spatial_container_extension.cpp	480	ERR_FAIL_NULL		keep		
+godot-b6-2e6994986c-3edbb6	godot-b6	test	48	G6	modules/visual_shader/vs_nodes/visual_shader_nodes.cpp	5071	ERR_FAIL_INDEX		keep		
+godot-b6-d3b0a98a87-de2549	godot-b6	test	49	G6	modules/mono/csharp_script.cpp	1351	CRASH_COND		keep		
+godot-b6-459069f7bc-1119ac	godot-b6	test	50	G6	editor/export/project_export.cpp	788	ERR_FAIL_COND		keep		
+godot-b6-c39e91129f-c056c6	godot-b6	test	51	G6	modules/webp/image_loader_webp.cpp	42	ERR_FAIL_COND_V		keep		
+godot-b6-203111f2f6-1f5862	godot-b6	test	52	G6	editor/plugins/plugin_config_dialog.cpp	83	ERR_FAIL_COND		keep		
+godot-b6-2c90843a5b-e6aab1	godot-b6	test	53	G6	modules/openxr/extensions/spatial_entities/openxr_spatial_entity_extension.cpp	188	ERR_FAIL_NULL		keep		
+godot-b6-514cd35850-670bd0	godot-b6	test	54	G6	editor/docks/inspector_dock.cpp	661	ERR_FAIL_NULL		keep		
+godot-b6-d7554c78a7-1b7246	godot-b6	test	55	G6	scene/resources/compositor.cpp	102	ERR_FAIL_NULL		keep		
+godot-b6-531938bab7-ddd0d8	godot-b6	test	56	G6	servers/rendering/renderer_rd/storage_rd/texture_storage.cpp	2192	ERR_FAIL_NULL		keep		
+godot-b6-6f1493af0d-65cdb6	godot-b6	test	57	G6	editor/translations/localization_editor.cpp	600	ERR_FAIL_COND		keep		
+godot-b6-3318260a05-40e4c4	godot-b6	test	58	G6	scene/gui/control.cpp	2662	ERR_FAIL_INDEX		keep		
+godot-b6-1400d3155f-da1600	godot-b6	test	59	G6	modules/openxr/action_map/openxr_action_map.cpp	161	ERR_FAIL_COND		keep		
+godot-b6-74e63afe22-cf8217	godot-b6	test	60	G6	platform/android/java_godot_wrapper.cpp	490	ERR_FAIL_NULL_V		keep		
+godot-b6-abdf25c054-f96dc0	godot-b6	test	61	G6	modules/godot_physics_2d/godot_physics_server_2d.cpp	517	ERR_FAIL_NULL		keep		
+godot-b6-c333b4b0e3-542d28	godot-b6	test	62	G6	modules/text_server_fb/text_server_fb.cpp	3379	ERR_FAIL_NULL		keep		
+godot-b6-0a7bfdeb4d-a52faf	godot-b6	test	63	G6	scene/resources/3d/primitive_meshes.cpp	2353	ERR_FAIL_COND		keep		
+godot-b6-2ea63b2fad-f5cd59	godot-b6	test	64	G6	drivers/gles3/storage/light_storage.cpp	218	ERR_FAIL_NULL		keep		
+godot-b6-133c8fe63d-185aa6	godot-b6	test	65	G6	scene/3d/limit_angular_velocity_modifier_3d.cpp	42	ERR_FAIL_INDEX_V		keep		
+godot-b6-76e5c7eca4-ee3c50	godot-b6	test	66	G6	scene/resources/text_file.cpp	64	ERR_FAIL_COND_V		keep		
+godot-b6-bda8640d6f-839ed2	godot-b6	test	67	G6	modules/webrtc/webrtc_multiplayer_peer.cpp	274	ERR_FAIL_COND_V		keep		
+godot-b6-15fef84de2-363cb4	godot-b6	test	68	G6	platform/android/tts_android.cpp	213	ERR_FAIL_NULL_V		keep		
+godot-b6-3fa5c24d72-d1ddaa	godot-b6	test	69	G6	scene/main/viewport.cpp	4028	ERR_FAIL_COND_V		keep		
+godot-b6-f3b75d9fc6-8209aa	godot-b6	test	70	G6	modules/godot_physics_3d/joints/godot_generic_6dof_joint_3d.cpp	662	ERR_FAIL_INDEX_V		keep		

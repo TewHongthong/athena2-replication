@@ -1,0 +1,19 @@
+{
+  "by_rule": {
+    "M2": {
+      "kept": 2099,
+      "several_hits": 1172,
+      "units_in_scan": 3271
+    }
+  },
+  "expect_commit": "90b211c2bff14cb6692d6be432008dcbd3cb6499",
+  "hits_file": "mozilla_b6_hits.tsv",
+  "pair": "mozilla",
+  "python": "3.13.18",
+  "root_head": "90b211c2bff14cb6692d6be432008dcbd3cb6499",
+  "tasks_at_cap3": {
+    "M2": 1299,
+    "pair": 1299
+  },
+  "unit_window": 60
+}

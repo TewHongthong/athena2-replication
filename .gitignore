@@ -3,3 +3,4 @@ __pycache__/
 *.bak
 .cache/
 athena-corpus/corpus_v2/corpus/
+athena-sim/packs/*-s3/documents/

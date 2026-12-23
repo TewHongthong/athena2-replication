@@ -1,0 +1,150 @@
+{
+  "run_id": "s3dev_deepseek41f_s3_django-b6",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T06:10:34+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "django-b6",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rewrite",
+    "conditions": "none,fulldoc,section,chunk,bm25,dense,graph",
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "languages": null,
+    "per_language": 0,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:deepseek/deepseek-v4.1-flash-1214",
+    "model_pin": "deepseek41f_s3",
+    "pins": null,
+    "repeats": 1,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": true,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepseek"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "data_collection": "allow"
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.3,
+    "price_out": 1.2,
+    "no_store_prompt": false,
+    "run_id": "s3dev_deepseek41f_s3_django-b6",
+    "out": "dev_round",
+    "progress": 10,
+    "model_pin_sha256": "194ce7f49369dd8b1df9ff9aa74e464b3fa0a559d5a71c56f336001a4e276c11",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2"
+  },
+  "backend": {
+    "spec": "openai:deepseek/deepseek-v4.1-flash-1214",
+    "is_llm": true,
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "omit_temperature": true,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepseek"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "data_collection": "allow"
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    }
+  },
+  "pack": {
+    "pack": "django-b6",
+    "ontology": "django_ontology.json",
+    "ontology_sha256": "db7df893e013b20f56b9be3886cb23c06ef61eab335b82af398d44a4f3165601",
+    "standard_document_id": "django",
+    "benchmark": "B6",
+    "core_rules_sha256": "919649523225f67e9a9bb37edcd11dab576e07590410b57ab4692c710d831e1a",
+    "documents": {
+      "django_coding_style": "b65903b157848a1584287a87765911e66b8b5e2a8fe178f7c99e5d5d15a30d7e"
+    },
+    "section_map_sha256": "b50aa7b0e8e6e86acf1857b7104d801e4b69fd9b5dc42e585a66e74878e89e57",
+    "core_exemptions_sha256": "5034b9bc6d6e809e48c91d93365456ad98f925ebcb0596514e6eec0c8ac525d3",
+    "tasks_sha256": "216c8626723d78691e330421605fccc4037bfa147c41b61b1ae019c58b0a044c"
+  },
+  "conditions": [
+    "none",
+    "fulldoc",
+    "section",
+    "chunk",
+    "bm25",
+    "dense",
+    "graph"
+  ],
+  "embedding": {
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2",
+    "model": "qwen3-embedding-0.6b-q8_0",
+    "cache": "qwen3_embedding_06b_cpu-ee55f2daf889af0e.jsonl",
+    "cached_vectors": 800,
+    "requests": 0
+  },
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": null,
+  "n_units": 23,
+  "unit_ids": [
+    "django-b6-d7151cf9eb-83fc4f",
+    "django-b6-05c9a5bac1-efc100",
+    "django-b6-0c6ef3c07e-7fb8a1",
+    "django-b6-8a2b82a763-fdf6ac",
+    "django-b6-3f844eea56-38032c",
+    "django-b6-552ee5db48-03af7c",
+    "django-b6-d76d2ebb0d-ae38f4",
+    "django-b6-4816726f79-baf5ec",
+    "django-b6-9271142f07-c5683a",
+    "django-b6-2883ce258a-7d9d7e",
+    "django-b6-9129b66abf-e47b0e",
+    "django-b6-b557699926-f504e2",
+    "django-b6-d8955c9c66-edb53b",
+    "django-b6-ac18cabcb7-141717",
+    "django-b6-4f3fad50c9-e1953c",
+    "django-b6-d9424f3ae1-8864e2",
+    "django-b6-d61c6a1522-987b31",
+    "django-b6-a7dc72b093-439364",
+    "django-b6-8e2c5e0c06-534272",
+    "django-b6-c16c03b2ac-255882",
+    "django-b6-354d5a61b4-7a71b5",
+    "django-b6-4833326d80-79ba02",
+    "django-b6-456b453e80-04ead7"
+  ],
+  "finished": "2026-12-22T06:10:34+00:00",
+  "trials_ok": 0,
+  "trials_error": 0
+}

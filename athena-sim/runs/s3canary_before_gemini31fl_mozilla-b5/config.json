@@ -1,0 +1,128 @@
+{
+  "run_id": "s3canary_before_gemini31fl_mozilla-b5",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T11:38:13+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "mozilla-b5",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rename",
+    "conditions": "none",
+    "embed_pin": null,
+    "languages": null,
+    "per_language": 30,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:google/gemini-3.1-flash-lite",
+    "model_pin": "gemini31fl",
+    "pins": null,
+    "repeats": 1,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": true,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "google-vertex"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.25,
+    "price_out": 1.5,
+    "no_store_prompt": false,
+    "run_id": "s3canary_before_gemini31fl_mozilla-b5",
+    "out": "test_round",
+    "progress": 100,
+    "model_pin_sha256": "084cbaa850cd3961d15994053d1fff69119ab79db4ede83305e135e46517b529"
+  },
+  "backend": {
+    "spec": "openai:google/gemini-3.1-flash-lite",
+    "is_llm": true,
+    "model": "google/gemini-3.1-flash-lite",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "omit_temperature": true,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "google-vertex"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    }
+  },
+  "pack": {
+    "pack": "mozilla-b5",
+    "ontology": "mozilla_ontology.json",
+    "ontology_sha256": "d5c1022288820263e21183139f7bc687f718b27957a5256e41c860ef3013d06e",
+    "standard_document_id": "mozilla",
+    "benchmark": "B5",
+    "core_rules_sha256": "878b3ea69d4dab2da67f975353edafe0b303e5991e2511e6a0eb7976f865b1fb",
+    "documents": {
+      "mozilla_coding_style_cpp": "07bc9dc8cd478b7f3b4b2b7cb6316b3f73e53e98359a2f189979e541a8c45bdd"
+    },
+    "section_map_sha256": "fad911bbd61d5ef6d31f6e4aefb793cbd0568cda17015f593e35e9307da37fed",
+    "core_exemptions_sha256": "085c046a1a13adf1feb20cdcf6fbcbd6d0f6d42b449dec14c2552cc05e1174b8",
+    "tasks_sha256": "547e2f9d1fbdf02956d24568c1b23fd019f65296c1f6461ab5d5017883182137"
+  },
+  "conditions": [
+    "none"
+  ],
+  "embedding": null,
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": null,
+  "n_units": 23,
+  "unit_ids": [
+    "mozilla-b5-c71812e20c-ac5a3f",
+    "mozilla-b5-d4e74646db-7e434b",
+    "mozilla-b5-112d3bac67-424497",
+    "mozilla-b5-0193490907-18a3df",
+    "mozilla-b5-651f704c17-143906",
+    "mozilla-b5-5ed6ac1bb7-89c9e9",
+    "mozilla-b5-bd287ece0d-bc8a1b",
+    "mozilla-b5-32120137d8-bdb082",
+    "mozilla-b5-88c72f0dfd-43fc18",
+    "mozilla-b5-081c552d40-66da4b",
+    "mozilla-b5-7e44f3807a-da4ada",
+    "mozilla-b5-96c1d33524-4ad8ef",
+    "mozilla-b5-c71796354f-d51cb8",
+    "mozilla-b5-938e6c4c24-fa9fad",
+    "mozilla-b5-5c784e742f-a54984",
+    "mozilla-b5-cfba9cbc6c-d0b28a",
+    "mozilla-b5-b2bd7a63dd-96172c",
+    "mozilla-b5-92951ef512-62b3fc",
+    "mozilla-b5-7af383d4c0-c0d9d4",
+    "mozilla-b5-a352f6c750-095206",
+    "mozilla-b5-0dd92ee9db-b46590",
+    "mozilla-b5-459c53a3ca-dddd5f",
+    "mozilla-b5-f7d6442b7a-dc5909"
+  ],
+  "finished": "2026-12-22T11:38:21+00:00",
+  "trials_ok": 23,
+  "trials_error": 0
+}

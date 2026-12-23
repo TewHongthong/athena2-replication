@@ -1,0 +1,155 @@
+{
+  "run_id": "s3infer_deepseek41f_s3_dotnet-b5",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T08:21:30+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "dotnet-b5",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rename",
+    "conditions": "graph",
+    "embed_pin": null,
+    "languages": null,
+    "per_language": 0,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": true,
+    "backend": "openai:deepseek/deepseek-v4.1-flash-1214",
+    "model_pin": "deepseek41f_s3",
+    "pins": null,
+    "repeats": 1,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": true,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepseek"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "data_collection": "allow"
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.3,
+    "price_out": 1.2,
+    "no_store_prompt": false,
+    "run_id": "s3infer_deepseek41f_s3_dotnet-b5",
+    "out": "dev_round_infer",
+    "progress": 10,
+    "model_pin_sha256": "194ce7f49369dd8b1df9ff9aa74e464b3fa0a559d5a71c56f336001a4e276c11"
+  },
+  "backend": {
+    "spec": "openai:deepseek/deepseek-v4.1-flash-1214",
+    "is_llm": true,
+    "model": "deepseek/deepseek-v4.1-flash-1214",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "omit_temperature": true,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepseek"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true,
+        "data_collection": "allow"
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    }
+  },
+  "pack": {
+    "pack": "dotnet-b5",
+    "ontology": "dotnet_ontology.json",
+    "ontology_sha256": "83f51e79ecfcf021b66ad6ba50199378b8665eb02c6d5d8ac322b59701c2e7f8",
+    "standard_document_id": "dotnet-runtime",
+    "benchmark": "B5",
+    "core_rules_sha256": "06170bdbc3dd441b2d59907a702581fa892be8c2d6fe6ae49fd4fe2803c308e2",
+    "documents": {
+      "dotnet_coding_style": "946ae20377f98773f2d9711eeb5669950c64c676983df84cadf3f871aa541323"
+    },
+    "section_map_sha256": "446932d26e081c21cff75b23f1bb44756bae18842768d17475f423c9ed2a7a17",
+    "core_exemptions_sha256": "1af45049ec40847cfcf6b7a349b1bfd5f0633bdf9c208ebd79edd7f1d236d12e",
+    "tasks_sha256": "d7fc349d282dfad36fdb1901b4422a3371f479c8db0e1e65155033bdef76311e"
+  },
+  "conditions": [
+    "graph"
+  ],
+  "embedding": null,
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": {
+    "pipeline_version": "0.1+s2",
+    "curation_sha256": {
+      "kind_infer.py": "f9e6ddc16d7c487f172e1ec96e06b33441166a0f3e036502b7bc6fa2ac613fb0",
+      "scope_check.py": "54dccd3c1ed543a241075a26331accdf906073e97a472b667a8aba76547572dd",
+      "scope_common.py": "04077407a957de6c20930bbaf5f1bbbb3425a35c3936b8fd62fba61d011dddc1",
+      "scope_py.py": "c3c019c125bb628295ad51c65cc55a1d25698c94eb35c13966b1959a6b67c007",
+      "scope_ts.py": "fd5d94ecc4bfc0e68c3132ebf7df7253fde4bc28fa3ac7cf8ffa72dfc95f6721",
+      "lang_python.py": "b4880ce0187ad9af373e27b5cb0613a760ea5d386e6f514d5a916603e1b20a94",
+      "lang_ts.py": "2eef0e0141b368c69726d3a5f74db8d613772a3633cb665b9b22232cfdda19d2",
+      "tsbind.py": "6184f9216667f6ac752da9d9189cce14c4c620db2dc2fef4a202516678c8fb63",
+      "libtsall.so": "3b2a0ad1cebda1b601810fa2889942b66935099781a1bc3ab150f4252239f466",
+      "facts.py": "1f5881e360f6ff23038812efb0509cb5f52741d95e7e5c75fe9d0d0cbd123e78",
+      "facets_s2.py": "e7e3eef5271e8595696ec4de5a619a0d8bf08c69352c8cd2a868ba1ea485ac25",
+      "kind_infer_s2.py": "8169105cd028110ff2102c155736219e3e159f843eb44777216a89ecbe3ec788",
+      "ALL": "472f40ed06a1916e0bf9fcee41c57ad5ce908e528fae8161f03741dfbb161df1"
+    }
+  },
+  "n_units": 25,
+  "unit_ids": [
+    "dotnet-b5-37743ff9ba-b7ea34",
+    "dotnet-b5-dc4dc0677d-881fe0",
+    "dotnet-b5-3350d16324-496557",
+    "dotnet-b5-b8bc28ddd0-a27010",
+    "dotnet-b5-3ba1a84630-4229a5",
+    "dotnet-b5-17d6f44970-679ff7",
+    "dotnet-b5-d82ad20a3c-479b4f",
+    "dotnet-b5-aa9e0c345d-9160dd",
+    "dotnet-b5-538b3f7559-20f410",
+    "dotnet-b5-9c526ef160-564522",
+    "dotnet-b5-e495806b9b-d27fa0",
+    "dotnet-b5-2bf33cb67c-cecfda",
+    "dotnet-b5-c43121e2ed-c64ed7",
+    "dotnet-b5-461602b3a9-73ea49",
+    "dotnet-b5-5945a4e7e2-b0231c",
+    "dotnet-b5-48d5afb2a0-a04e9a",
+    "dotnet-b5-d6072d9450-ccbeb4",
+    "dotnet-b5-cf50d0a517-0fc51f",
+    "dotnet-b5-31283265e8-a6f2d5",
+    "dotnet-b5-61fe44ddd3-b534d3",
+    "dotnet-b5-b536360972-63ba9d",
+    "dotnet-b5-77e93584fb-f7784e",
+    "dotnet-b5-81e62c583e-88352e",
+    "dotnet-b5-aa511d5e4d-44d8a4",
+    "dotnet-b5-6eb4a9a6d8-d7e3e8"
+  ],
+  "finished": "2026-12-22T08:21:30+00:00",
+  "trials_ok": 0,
+  "trials_error": 0
+}

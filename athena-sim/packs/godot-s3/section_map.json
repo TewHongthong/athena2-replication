@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "naming": {
+    "documents": [
+      "godot_cpp_usage_guidelines"
+    ]
+  },
+  "rules": {
+    "G1": {
+      "document": "godot_cpp_usage_guidelines",
+      "headings": [
+        "C++ rules and guidelines > Disallowed features"
+      ]
+    },
+    "G6": {
+      "document": "godot_common_engine_methods_and_macros",
+      "headings": [
+        "Common engine methods and macros > Error macros"
+      ]
+    }
+  },
+  "note": "The heading of each rule was checked by the author against the pinned documents."
+}

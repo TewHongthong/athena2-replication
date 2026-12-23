@@ -1,0 +1,32 @@
+{
+ "eligible": 140,
+ "left_out": {
+  "django-b5:dev:4": "no_covering_test",
+  "django-b5:dev:9": "no_covering_test",
+  "django-b5:dev:22": "no_covering_test",
+  "django-b5:dev:25": "no_covering_test",
+  "django-b5:test:23": "no_covering_test",
+  "django-b5:test:25": "no_covering_test",
+  "django-b5:test:30": "no_covering_test",
+  "django-b5:test:33": "no_covering_test",
+  "django-b5:test:37": "no_covering_test",
+  "django-b5:test:43": "no_covering_test",
+  "django-b5:test:49": "no_covering_test",
+  "django-b5:test:65": "no_covering_test",
+  "django-b6:dev:4": "no_covering_test",
+  "django-b6:dev:6": "no_covering_test",
+  "django-b6:dev:17": "no_covering_test",
+  "django-b6:dev:18": "no_covering_test",
+  "django-b6:dev:25": "no_covering_test",
+  "django-b6:dev:27": "no_covering_test",
+  "django-b6:test:6": "no_covering_test",
+  "django-b6:test:12": "no_covering_test",
+  "django-b6:test:14": "no_covering_test",
+  "django-b6:test:22": "no_covering_test",
+  "django-b6:test:35": "no_covering_test",
+  "django-b6:test:49": "no_covering_test",
+  "django-b6:test:54": "no_covering_test",
+  "django-b6:test:61": "no_covering_test"
+ },
+ "time_cap": 60.0
+}

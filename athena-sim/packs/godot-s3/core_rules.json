@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "core": {
+    "cpp": {
+      "input_parameter": [
+        "GODOT-PARAMETER-CASE",
+        "GODOT-PARAM-INPUT-PREFIX"
+      ],
+      "output_parameter": [
+        "GODOT-PARAMETER-CASE",
+        "GODOT-PARAM-OUTPUT-PREFIX"
+      ]
+    }
+  },
+  "excluded": {
+    "GODOT-TYPE-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) class, struct, union, enum, type_alias, type_parameter.",
+    "GODOT-NAMESPACE-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) namespace.",
+    "GODOT-MACRO-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) macro.",
+    "GODOT-CONSTANT-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) constant, enum_member.",
+    "GODOT-FUNCTION-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) function.",
+    "GODOT-METHOD-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) method.",
+    "GODOT-VARIABLE-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) variable.",
+    "GODOT-FIELD-CASE": "Outside the naming core of Study 3 (the choice between the parameter prefixes p_ and r_). In the frozen pack the rule is a core rule for the kind(s) field.",
+    "GODOT-OTHER-IDENTIFIER-CASE": "Every kind this rule is assigned to already has a kind-specific snake_case rule as a core rule, so this duplicate rule is excluded to avoid duplicate targets for the gate and for violation injection.",
+    "GODOT-IDENTIFIER-FULL-WORDS": "Has no mechanically checkable attribute, and deciding whether a name is a full word depends on the meaning of the name.",
+    "GODOT-IDENTIFIER-ABBREVIATION-LIMIT": "Has no mechanically checkable attribute, and the exception for readability depends on context; it cannot be replaced by a fixed forbidden-word list drawn from this document."
+  }
+}

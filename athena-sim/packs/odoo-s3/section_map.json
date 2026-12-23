@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "naming": {
+    "documents": [
+      "odoo_coding_guidelines"
+    ],
+    "headings": [
+      "Coding guidelines > Python"
+    ]
+  },
+  "rules": {
+    "O1": {
+      "document": "odoo_coding_guidelines",
+      "headings": [
+        "Coding guidelines > Python > Programming in Odoo > Never commit the transaction"
+      ]
+    },
+    "O2": {
+      "document": "odoo_coding_guidelines",
+      "headings": [
+        "Coding guidelines > Python > Programming in Odoo > Use translation method correctly"
+      ]
+    }
+  },
+  "note": "The heading of each rule was checked by the author against the pinned documents."
+}

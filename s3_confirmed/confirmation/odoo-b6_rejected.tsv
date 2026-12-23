@@ -1,0 +1,2 @@
+task_id	reason	note	pair	side	rank	stratum	path	unit_index	end	hit_line	hit_sub	scope	unit_lines	unit_sha256
+odoo-b6-ebfaff65da-fd4268	extractor_misread	self.env.cr is rebound to own cursor via with self.pool.cursor() as cr	odoo-b6	test	51	O1	addons/l10n_ro_edi/models/res_company.py	52	65	65	foreign_cursor	src	14	ebfaff65da94be7f17ec9fdd555c8eb5d60b9a1221f27e86ee48a82c16ca4e04

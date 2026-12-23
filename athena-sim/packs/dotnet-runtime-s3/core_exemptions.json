@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "standard": "dotnet-runtime",
+  "language": "csharp",
+  "by_structure": [
+    {
+      "construct": "constructor, destructor, operator",
+      "how": "the extractor does not emit these as an identifier of the kinds of the core, so they are never candidates"
+    }
+  ],
+  "by_name": [],
+  "by_pattern": [],
+  "by_construct": [],
+  "removed_by_author_at_confirmation": {
+    "what": "candidates that the author rejects when confirming the task lists (for example a name that an external interface forces, or a name that the extractor misread), each with a reason code",
+    "how": "removed from the task list at confirmation; the number removed per reason code is reported",
+    "reason_codes": {
+      "external_interface": "a name forced by an external interface (COM, STL style, a web-service field, code taken from another project)",
+      "extractor_misread": "the extractor took something that is not an identifier of the kind, or the wrong line",
+      "generated_file": "the file is generated or is marked as generated",
+      "duplicate_unit": "the unit repeats another unit of the list",
+      "not_a_violation": "B5 and B6: the code follows the standard or the rule does not apply there; B4: the change is not a convention rename"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+ "rows": [
+  {
+   "rule": "J2",
+   "condition": "graph",
+   "core_ok": false,
+   "trials": 21,
+   "failed": 1,
+   "message": 0
+  },
+  {
+   "rule": "J2",
+   "condition": "graph",
+   "core_ok": true,
+   "trials": 144,
+   "failed": 0,
+   "message": 0
+  },
+  {
+   "rule": "J2",
+   "condition": "none",
+   "core_ok": false,
+   "trials": 131,
+   "failed": 3,
+   "message": 0
+  },
+  {
+   "rule": "J2",
+   "condition": "none",
+   "core_ok": true,
+   "trials": 34,
+   "failed": 1,
+   "message": 0
+  },
+  {
+   "rule": "J3",
+   "condition": "graph",
+   "core_ok": false,
+   "trials": 287,
+   "failed": 20,
+   "message": 19
+  },
+  {
+   "rule": "J3",
+   "condition": "graph",
+   "core_ok": true,
+   "trials": 388,
+   "failed": 187,
+   "message": 179
+  },
+  {
+   "rule": "J3",
+   "condition": "none",
+   "core_ok": false,
+   "trials": 585,
+   "failed": 69,
+   "message": 5
+  },
+  {
+   "rule": "J3",
+   "condition": "none",
+   "core_ok": true,
+   "trials": 90,
+   "failed": 42,
+   "message": 3
+  }
+ ],
+ "other_failures": [
+  [
+   "J2",
+   "graph",
+   "fail",
+   "test itself",
+   1
+  ],
+  [
+   "J2",
+   "none",
+   "fail",
+   "other tests",
+   1
+  ],
+  [
+   "J2",
+   "none",
+   "fail",
+   "test itself",
+   3
+  ],
+  [
+   "J3",
+   "graph",
+   "fail",
+   "other tests",
+   8
+  ],
+  [
+   "J3",
+   "graph",
+   "fail",
+   "test itself",
+   1
+  ],
+  [
+   "J3",
+   "none",
+   "apply_error",
+   "other tests",
+   5
+  ],
+  [
+   "J3",
+   "none",
+   "fail",
+   "other tests",
+   11
+  ],
+  [
+   "J3",
+   "none",
+   "fail",
+   "test itself",
+   79
+  ],
+  [
+   "J3",
+   "none",
+   "no_parse",
+   "other tests",
+   8
+  ]
+ ],
+ "tasks_with_message_failure": 39
+}

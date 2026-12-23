@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "naming": {
+    "documents": [
+      "mozilla_coding_style_cpp"
+    ]
+  },
+  "rules": {
+    "M2": {
+      "document": "mozilla_coding_style_cpp",
+      "headings": [
+        "C++ Coding style > Error handling > Use the NS_WARN_IF macro when errors are unexpected"
+      ]
+    }
+  },
+  "note": "The heading of each rule was checked by the author against the pinned document."
+}

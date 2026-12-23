@@ -1,0 +1,139 @@
+{
+  "run_id": "s3canary_before_qwen35_9b_or_s2_django-b6",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T11:47:28+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "django-b6",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rewrite",
+    "conditions": "none",
+    "embed_pin": null,
+    "languages": null,
+    "per_language": 30,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:qwen/qwen3.5-9b",
+    "model_pin": "qwen35_9b_or_s2",
+    "pins": null,
+    "repeats": 1,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": false,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.1,
+    "price_out": 0.15,
+    "no_store_prompt": false,
+    "run_id": "s3canary_before_qwen35_9b_or_s2_django-b6",
+    "out": "test_round",
+    "progress": 100,
+    "model_pin_sha256": "7ba9c61b3d213ec2da23235ff5cca12a59d2e29a347f31d7e838d3c81a7269ec"
+  },
+  "backend": {
+    "spec": "openai:qwen/qwen3.5-9b",
+    "is_llm": true,
+    "model": "qwen/qwen3.5-9b",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "enabled": false
+      }
+    }
+  },
+  "pack": {
+    "pack": "django-b6",
+    "ontology": "django_ontology.json",
+    "ontology_sha256": "db7df893e013b20f56b9be3886cb23c06ef61eab335b82af398d44a4f3165601",
+    "standard_document_id": "django",
+    "benchmark": "B6",
+    "core_rules_sha256": "919649523225f67e9a9bb37edcd11dab576e07590410b57ab4692c710d831e1a",
+    "documents": {
+      "django_coding_style": "b65903b157848a1584287a87765911e66b8b5e2a8fe178f7c99e5d5d15a30d7e"
+    },
+    "section_map_sha256": "255eccf1a1f5cbf8e55d704e7bcce0a7fb249a45ba8dd885512240a17cef4cd7",
+    "core_exemptions_sha256": "8eb3a7ba74e8386c7ae2f6722641a75463691abe032ac849ec25749f7bf942fc",
+    "tasks_sha256": "216c8626723d78691e330421605fccc4037bfa147c41b61b1ae019c58b0a044c"
+  },
+  "conditions": [
+    "none"
+  ],
+  "embedding": null,
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": null,
+  "n_units": 23,
+  "unit_ids": [
+    "django-b6-d7151cf9eb-83fc4f",
+    "django-b6-05c9a5bac1-efc100",
+    "django-b6-0c6ef3c07e-7fb8a1",
+    "django-b6-8a2b82a763-fdf6ac",
+    "django-b6-3f844eea56-38032c",
+    "django-b6-552ee5db48-03af7c",
+    "django-b6-d76d2ebb0d-ae38f4",
+    "django-b6-4816726f79-baf5ec",
+    "django-b6-9271142f07-c5683a",
+    "django-b6-2883ce258a-7d9d7e",
+    "django-b6-9129b66abf-e47b0e",
+    "django-b6-b557699926-f504e2",
+    "django-b6-d8955c9c66-edb53b",
+    "django-b6-ac18cabcb7-141717",
+    "django-b6-4f3fad50c9-e1953c",
+    "django-b6-d9424f3ae1-8864e2",
+    "django-b6-d61c6a1522-987b31",
+    "django-b6-a7dc72b093-439364",
+    "django-b6-8e2c5e0c06-534272",
+    "django-b6-c16c03b2ac-255882",
+    "django-b6-354d5a61b4-7a71b5",
+    "django-b6-4833326d80-79ba02",
+    "django-b6-456b453e80-04ead7"
+  ],
+  "finished": "2026-12-22T11:47:49+00:00",
+  "trials_ok": 3,
+  "trials_error": 0
+}

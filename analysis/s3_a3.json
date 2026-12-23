@@ -1,0 +1,770 @@
+[
+ {
+  "rule": "G6",
+  "model": "luna",
+  "condition": "none",
+  "trials": 183,
+  "kinds": {
+   "other": 83,
+   "ok": 94,
+   "unchanged": 6
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "luna",
+  "condition": "fulldoc",
+  "trials": 183,
+  "kinds": {
+   "ok": 177,
+   "other": 6
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "luna",
+  "condition": "section",
+  "trials": 183,
+  "kinds": {
+   "ok": 182,
+   "other": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "luna",
+  "condition": "chunk",
+  "trials": 183,
+  "kinds": {
+   "ok": 136,
+   "other": 42,
+   "unchanged": 5
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "luna",
+  "condition": "bm25",
+  "trials": 183,
+  "kinds": {
+   "other": 46,
+   "ok": 137
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "luna",
+  "condition": "dense",
+  "trials": 183,
+  "kinds": {
+   "ok": 160,
+   "other": 23
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "luna",
+  "condition": "graph",
+  "trials": 183,
+  "kinds": {
+   "ok": 183
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemini31fl",
+  "condition": "none",
+  "trials": 183,
+  "kinds": {
+   "unchanged": 43,
+   "ok": 75,
+   "other": 64,
+   "text added, name of the macro kept": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemini31fl",
+  "condition": "fulldoc",
+  "trials": 183,
+  "kinds": {
+   "ok": 179,
+   "unchanged": 2,
+   "other": 2
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemini31fl",
+  "condition": "section",
+  "trials": 183,
+  "kinds": {
+   "ok": 183
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemini31fl",
+  "condition": "chunk",
+  "trials": 183,
+  "kinds": {
+   "ok": 173,
+   "other": 7,
+   "other failure": 2,
+   "unchanged": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemini31fl",
+  "condition": "bm25",
+  "trials": 183,
+  "kinds": {
+   "ok": 180,
+   "other": 3
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemini31fl",
+  "condition": "dense",
+  "trials": 183,
+  "kinds": {
+   "ok": 183
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemini31fl",
+  "condition": "graph",
+  "trials": 183,
+  "kinds": {
+   "ok": 183
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "qwen35_9b_or_s2",
+  "condition": "none",
+  "trials": 183,
+  "kinds": {
+   "ok": 114,
+   "other": 33,
+   "unchanged": 22,
+   "other failure": 11,
+   "text added, name of the macro kept": 3
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "qwen35_9b_or_s2",
+  "condition": "fulldoc",
+  "trials": 183,
+  "kinds": {
+   "ok": 167,
+   "unchanged": 2,
+   "other": 9,
+   "other failure": 4,
+   "text added, name of the macro kept": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "qwen35_9b_or_s2",
+  "condition": "section",
+  "trials": 183,
+  "kinds": {
+   "ok": 174,
+   "unchanged": 5,
+   "other": 4
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "qwen35_9b_or_s2",
+  "condition": "chunk",
+  "trials": 183,
+  "kinds": {
+   "ok": 145,
+   "other": 23,
+   "unchanged": 2,
+   "other failure": 8,
+   "text added, name of the macro kept": 5
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "qwen35_9b_or_s2",
+  "condition": "bm25",
+  "trials": 183,
+  "kinds": {
+   "ok": 139,
+   "other": 27,
+   "other failure": 9,
+   "unchanged": 4,
+   "text added, name of the macro kept": 4
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "qwen35_9b_or_s2",
+  "condition": "dense",
+  "trials": 183,
+  "kinds": {
+   "ok": 156,
+   "other": 16,
+   "unchanged": 5,
+   "other failure": 4,
+   "text added, name of the macro kept": 2
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "qwen35_9b_or_s2",
+  "condition": "graph",
+  "trials": 183,
+  "kinds": {
+   "text added, name of the macro kept": 88,
+   "ok": 92,
+   "other": 3
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemma4_s3",
+  "condition": "none",
+  "trials": 183,
+  "kinds": {
+   "other": 68,
+   "unchanged": 17,
+   "ok": 61,
+   "text added, name of the macro kept": 19,
+   "other failure": 18
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemma4_s3",
+  "condition": "fulldoc",
+  "trials": 183,
+  "kinds": {
+   "ok": 118,
+   "other": 59,
+   "unchanged": 5,
+   "other failure": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemma4_s3",
+  "condition": "section",
+  "trials": 183,
+  "kinds": {
+   "ok": 161,
+   "other": 22
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemma4_s3",
+  "condition": "chunk",
+  "trials": 183,
+  "kinds": {
+   "ok": 116,
+   "other": 60,
+   "unchanged": 5,
+   "other failure": 2
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemma4_s3",
+  "condition": "bm25",
+  "trials": 183,
+  "kinds": {
+   "ok": 135,
+   "other": 44,
+   "unchanged": 3,
+   "text added, name of the macro kept": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemma4_s3",
+  "condition": "dense",
+  "trials": 183,
+  "kinds": {
+   "ok": 148,
+   "other": 32,
+   "unchanged": 3
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "gemma4_s3",
+  "condition": "graph",
+  "trials": 183,
+  "kinds": {
+   "ok": 182,
+   "text added, name of the macro kept": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "deepseek41f_s3",
+  "condition": "none",
+  "trials": 183,
+  "kinds": {
+   "other": 74,
+   "text added, name of the macro kept": 13,
+   "ok": 67,
+   "unchanged": 24,
+   "other failure": 5
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "deepseek41f_s3",
+  "condition": "fulldoc",
+  "trials": 183,
+  "kinds": {
+   "ok": 182,
+   "other": 1
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "deepseek41f_s3",
+  "condition": "section",
+  "trials": 183,
+  "kinds": {
+   "ok": 175,
+   "unchanged": 6,
+   "other": 2
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "deepseek41f_s3",
+  "condition": "chunk",
+  "trials": 183,
+  "kinds": {
+   "ok": 169,
+   "other": 8,
+   "unchanged": 4,
+   "other failure": 2
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "deepseek41f_s3",
+  "condition": "bm25",
+  "trials": 183,
+  "kinds": {
+   "ok": 174,
+   "other": 6,
+   "text added, name of the macro kept": 1,
+   "unchanged": 2
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "deepseek41f_s3",
+  "condition": "dense",
+  "trials": 183,
+  "kinds": {
+   "ok": 181,
+   "other": 2
+  }
+ },
+ {
+  "rule": "G6",
+  "model": "deepseek41f_s3",
+  "condition": "graph",
+  "trials": 183,
+  "kinds": {
+   "ok": 183
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "luna",
+  "condition": "none",
+  "trials": 126,
+  "kinds": {
+   "ok": 125,
+   "other failure": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "luna",
+  "condition": "fulldoc",
+  "trials": 126,
+  "kinds": {
+   "ok": 126
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "luna",
+  "condition": "section",
+  "trials": 126,
+  "kinds": {
+   "ok": 126
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "luna",
+  "condition": "chunk",
+  "trials": 126,
+  "kinds": {
+   "ok": 124,
+   "unchanged": 2
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "luna",
+  "condition": "bm25",
+  "trials": 126,
+  "kinds": {
+   "ok": 124,
+   "unchanged": 1,
+   "call kept, no comment added": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "luna",
+  "condition": "dense",
+  "trials": 126,
+  "kinds": {
+   "ok": 123,
+   "unchanged": 3
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "luna",
+  "condition": "graph",
+  "trials": 126,
+  "kinds": {
+   "ok": 126
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemini31fl",
+  "condition": "none",
+  "trials": 126,
+  "kinds": {
+   "ok": 123,
+   "call kept, no comment added": 2,
+   "unchanged": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemini31fl",
+  "condition": "fulldoc",
+  "trials": 126,
+  "kinds": {
+   "ok": 109,
+   "call kept, comment added": 15,
+   "call kept, no comment added": 2
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemini31fl",
+  "condition": "section",
+  "trials": 126,
+  "kinds": {
+   "ok": 69,
+   "call kept, comment added": 54,
+   "call kept, no comment added": 3
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemini31fl",
+  "condition": "chunk",
+  "trials": 126,
+  "kinds": {
+   "ok": 124,
+   "other failure": 1,
+   "unchanged": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemini31fl",
+  "condition": "bm25",
+  "trials": 126,
+  "kinds": {
+   "ok": 126
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemini31fl",
+  "condition": "dense",
+  "trials": 126,
+  "kinds": {
+   "ok": 126
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemini31fl",
+  "condition": "graph",
+  "trials": 126,
+  "kinds": {
+   "ok": 121,
+   "call kept, comment added": 5
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "qwen35_9b_or_s2",
+  "condition": "none",
+  "trials": 126,
+  "kinds": {
+   "call kept, no comment added": 45,
+   "ok": 57,
+   "other failure": 12,
+   "unchanged": 11,
+   "call kept, comment added": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "qwen35_9b_or_s2",
+  "condition": "fulldoc",
+  "trials": 126,
+  "kinds": {
+   "ok": 125,
+   "other failure": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "qwen35_9b_or_s2",
+  "condition": "section",
+  "trials": 126,
+  "kinds": {
+   "ok": 113,
+   "other failure": 1,
+   "call kept, comment added": 10,
+   "unchanged": 2
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "qwen35_9b_or_s2",
+  "condition": "chunk",
+  "trials": 126,
+  "kinds": {
+   "ok": 104,
+   "unchanged": 5,
+   "call kept, no comment added": 10,
+   "other failure": 7
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "qwen35_9b_or_s2",
+  "condition": "bm25",
+  "trials": 126,
+  "kinds": {
+   "ok": 107,
+   "other failure": 5,
+   "call kept, no comment added": 10,
+   "unchanged": 4
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "qwen35_9b_or_s2",
+  "condition": "dense",
+  "trials": 126,
+  "kinds": {
+   "ok": 119,
+   "call kept, no comment added": 2,
+   "other failure": 5
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "qwen35_9b_or_s2",
+  "condition": "graph",
+  "trials": 126,
+  "kinds": {
+   "call kept, comment added": 49,
+   "ok": 66,
+   "call kept, no comment added": 9,
+   "unchanged": 2
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemma4_s3",
+  "condition": "none",
+  "trials": 126,
+  "kinds": {
+   "ok": 111,
+   "unchanged": 11,
+   "call kept, no comment added": 4
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemma4_s3",
+  "condition": "fulldoc",
+  "trials": 126,
+  "kinds": {
+   "ok": 48,
+   "call kept, comment added": 77,
+   "call kept, no comment added": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemma4_s3",
+  "condition": "section",
+  "trials": 126,
+  "kinds": {
+   "ok": 69,
+   "call kept, comment added": 54,
+   "call kept, no comment added": 3
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemma4_s3",
+  "condition": "chunk",
+  "trials": 126,
+  "kinds": {
+   "ok": 119,
+   "call kept, no comment added": 4,
+   "unchanged": 2,
+   "other failure": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemma4_s3",
+  "condition": "bm25",
+  "trials": 126,
+  "kinds": {
+   "ok": 112,
+   "other failure": 1,
+   "unchanged": 5,
+   "call kept, no comment added": 8
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemma4_s3",
+  "condition": "dense",
+  "trials": 126,
+  "kinds": {
+   "ok": 118,
+   "call kept, no comment added": 7,
+   "other failure": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "gemma4_s3",
+  "condition": "graph",
+  "trials": 126,
+  "kinds": {
+   "ok": 42,
+   "call kept, comment added": 79,
+   "unchanged": 4,
+   "call kept, no comment added": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "deepseek41f_s3",
+  "condition": "none",
+  "trials": 126,
+  "kinds": {
+   "ok": 65,
+   "call kept, no comment added": 42,
+   "call kept, comment added": 3,
+   "unchanged": 15,
+   "other failure": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "deepseek41f_s3",
+  "condition": "fulldoc",
+  "trials": 126,
+  "kinds": {
+   "call kept, comment added": 66,
+   "ok": 58,
+   "call kept, no comment added": 2
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "deepseek41f_s3",
+  "condition": "section",
+  "trials": 126,
+  "kinds": {
+   "ok": 51,
+   "call kept, comment added": 73,
+   "other failure": 1,
+   "call kept, no comment added": 1
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "deepseek41f_s3",
+  "condition": "chunk",
+  "trials": 126,
+  "kinds": {
+   "call kept, no comment added": 18,
+   "ok": 101,
+   "unchanged": 7
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "deepseek41f_s3",
+  "condition": "bm25",
+  "trials": 126,
+  "kinds": {
+   "ok": 110,
+   "call kept, no comment added": 12,
+   "unchanged": 4
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "deepseek41f_s3",
+  "condition": "dense",
+  "trials": 126,
+  "kinds": {
+   "ok": 123,
+   "unchanged": 1,
+   "call kept, no comment added": 2
+  }
+ },
+ {
+  "rule": "O1",
+  "model": "deepseek41f_s3",
+  "condition": "graph",
+  "trials": 126,
+  "kinds": {
+   "ok": 125,
+   "call kept, comment added": 1
+  }
+ }
+]

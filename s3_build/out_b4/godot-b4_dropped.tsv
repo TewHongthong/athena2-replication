@@ -1,0 +1,10 @@
+commit	path	old_name	new_name	reason	note
+a3088fecf183	core/templates/rb_set.h	max_d	p_max_d	duplicate_unit	same as core/templates/rb_map.h:586
+a3088fecf183	core/variant/variant_op.h	left	p_left	ambiguous_unit	3 units with the label method ?.validated_evaluate
+a3088fecf183	core/variant/variant_op.h	right	p_right	ambiguous_unit	3 units with the label method ?.validated_evaluate
+a3088fecf183	core/variant/variant_setget.cpp	base	r_base	ambiguous_unit	5 units with the label function set
+a3088fecf183	core/variant/variant_setget.cpp	base	r_base	ambiguous_unit	5 units with the label function validated_set
+a3088fecf183	core/variant/variant_setget.cpp	base	r_base	ambiguous_unit	5 units with the label function ptr_set
+a3088fecf183	core/variant/variant_setget.cpp	oob	r_oob	ambiguous_unit	5 units with the label function set
+a3088fecf183	core/variant/variant_setget.cpp	oob	r_oob	ambiguous_unit	5 units with the label function validated_set
+a3088fecf1837aa22fcf2bccae413598a2e91766	core/variant/variant_construct.cpp	base	p_base	same_path_and_line	kept: commit 8f25d413a2b0

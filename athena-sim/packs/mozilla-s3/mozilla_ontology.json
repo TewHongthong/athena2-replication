@@ -1,0 +1,587 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "name": "Mozilla ontology for Study 3 (human-authored)",
+    "version": "3.0",
+    "schemaRef": "ontology_schema.md"
+  },
+  "nodes": [
+    {
+      "id": "cpp",
+      "type": "Language",
+      "name": "C++",
+      "fileExtensions": [
+        ".cpp",
+        ".h"
+      ],
+      "defaultStandardId": "mozilla"
+    },
+    {
+      "id": "method",
+      "type": "IdentifierKind",
+      "name": "Method",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "field",
+      "type": "IdentifierKind",
+      "name": "Field",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "parameter",
+      "type": "IdentifierKind",
+      "name": "Parameter",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "static_field",
+      "type": "IdentifierKind",
+      "name": "Static field",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "global_variable",
+      "type": "IdentifierKind",
+      "name": "Global variable",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "constant",
+      "type": "IdentifierKind",
+      "name": "Constant",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "enum_member_scoped",
+      "type": "IdentifierKind",
+      "name": "Enum member scoped",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "enum_member_unscoped",
+      "type": "IdentifierKind",
+      "name": "Enum member unscoped",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "macro",
+      "type": "IdentifierKind",
+      "name": "Macro",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "error_check_macro",
+      "type": "ConstructKind",
+      "name": "Error check macro",
+      "definition": "A macro invocation matching NS_ENSURE_* or an if (NS_WARN_IF(...)) early-return check inside a C++ function or method body, excluding macro definitions and comments.",
+      "applicableLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "mozilla",
+      "type": "Standard",
+      "name": "C++ Coding style",
+      "publisher": "Mozilla",
+      "url": "https://github.com/mozilla-firefox/firefox/blob/90b211c2bff14cb6692d6be432008dcbd3cb6499/docs/code-quality/coding-style/coding_style_cpp.md",
+      "retrievedDate": "2026-12-21",
+      "scopeLanguages": [
+        "cpp"
+      ]
+    },
+    {
+      "id": "MOZ-METHOD-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Method names use UpperCamelCase.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Methods and functions"
+    },
+    {
+      "id": "MOZ-FIELD-PREFIX",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": "m",
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Non-static class member variables use the m prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-FIELD-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Non-static class member variables use UpperCamelCase after the m prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-PARAM-PREFIX",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": "a",
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Function and method parameter names use the a prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-PARAM-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Function and method parameter names use UpperCamelCase after the a prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-STATIC-FIELD-PREFIX",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": "s",
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Static class member variables use the s prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-STATIC-FIELD-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Static class member variables use UpperCamelCase after the s prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-GLOBAL-PREFIX",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": "g",
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Global variables use the g prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-GLOBAL-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Global variables use UpperCamelCase after the g prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-CONSTANT-PREFIX",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": "k",
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Constant names use the k prefix.",
+      "rationale": null,
+      "severity": "SHOULD",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-CONSTANT-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Constant names use UpperCamelCase after the k prefix.",
+      "rationale": null,
+      "severity": "SHOULD",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-ENUM-SCOPED-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Enumerators in scoped enums use UpperCamelCase without a prefix.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-ENUM-UNSCOPED-PREFIX",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": "e",
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Enumerators in unscoped enums use the e prefix.",
+      "rationale": null,
+      "severity": "SHOULD",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-ENUM-UNSCOPED-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Enumerators in unscoped enums use UpperCamelCase after the e prefix.",
+      "rationale": null,
+      "severity": "SHOULD",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "MOZ-MACRO-PREFIX",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": "MOZ_",
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Global preprocessor macros use the MOZ_ prefix.",
+      "rationale": null,
+      "severity": "SHOULD",
+      "sourceStandardId": "mozilla",
+      "sourceSection": "Prefixes"
+    },
+    {
+      "id": "M2",
+      "type": "CodeRule",
+      "description": "NS_ENSURE_* is not used; failures are reported with NS_WARN_IF and an early return",
+      "constructKind": "error_check_macro",
+      "sourceStandardId": "mozilla"
+    }
+  ],
+  "links": [
+    {
+      "source": "MOZ-METHOD-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-METHOD-CASE",
+      "target": "method",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-METHOD-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-FIELD-PREFIX",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-FIELD-PREFIX",
+      "target": "field",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-FIELD-PREFIX",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-FIELD-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-FIELD-CASE",
+      "target": "field",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-FIELD-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-PARAM-PREFIX",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-PARAM-PREFIX",
+      "target": "parameter",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-PARAM-PREFIX",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-PARAM-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-PARAM-CASE",
+      "target": "parameter",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-PARAM-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-STATIC-FIELD-PREFIX",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-STATIC-FIELD-PREFIX",
+      "target": "static_field",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-STATIC-FIELD-PREFIX",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-STATIC-FIELD-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-STATIC-FIELD-CASE",
+      "target": "static_field",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-STATIC-FIELD-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-GLOBAL-PREFIX",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-GLOBAL-PREFIX",
+      "target": "global_variable",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-GLOBAL-PREFIX",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-GLOBAL-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-GLOBAL-CASE",
+      "target": "global_variable",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-GLOBAL-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-CONSTANT-PREFIX",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-CONSTANT-PREFIX",
+      "target": "constant",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-CONSTANT-PREFIX",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-CONSTANT-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-CONSTANT-CASE",
+      "target": "constant",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-CONSTANT-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-ENUM-SCOPED-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-ENUM-SCOPED-CASE",
+      "target": "enum_member_scoped",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-ENUM-SCOPED-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-ENUM-UNSCOPED-PREFIX",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-ENUM-UNSCOPED-PREFIX",
+      "target": "enum_member_unscoped",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-ENUM-UNSCOPED-PREFIX",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-ENUM-UNSCOPED-CASE",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-ENUM-UNSCOPED-CASE",
+      "target": "enum_member_unscoped",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-ENUM-UNSCOPED-CASE",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "MOZ-MACRO-PREFIX",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-MACRO-PREFIX",
+      "target": "macro",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "MOZ-MACRO-PREFIX",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "M2",
+      "target": "cpp",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "M2",
+      "target": "error_check_macro",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "M2",
+      "target": "mozilla",
+      "relation": "DEFINED_IN"
+    }
+  ]
+}

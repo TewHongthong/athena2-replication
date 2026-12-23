@@ -1,0 +1,135 @@
+{
+  "run_id": "s3canary_before_gemini31fl_odoo-b6",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T11:39:53+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "odoo-b6",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rewrite",
+    "conditions": "none",
+    "embed_pin": null,
+    "languages": null,
+    "per_language": 30,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:google/gemini-3.1-flash-lite",
+    "model_pin": "gemini31fl",
+    "pins": null,
+    "repeats": 1,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": true,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "google-vertex"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.25,
+    "price_out": 1.5,
+    "no_store_prompt": false,
+    "run_id": "s3canary_before_gemini31fl_odoo-b6",
+    "out": "test_round",
+    "progress": 100,
+    "model_pin_sha256": "084cbaa850cd3961d15994053d1fff69119ab79db4ede83305e135e46517b529"
+  },
+  "backend": {
+    "spec": "openai:google/gemini-3.1-flash-lite",
+    "is_llm": true,
+    "model": "google/gemini-3.1-flash-lite",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "omit_temperature": true,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "google-vertex"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    }
+  },
+  "pack": {
+    "pack": "odoo-b6",
+    "ontology": "odoo_ontology.json",
+    "ontology_sha256": "ab892d403ee13fb592953120dd7e9da6bcb8048bb511564153e2d52dd07622ec",
+    "standard_document_id": "odoo",
+    "benchmark": "B6",
+    "core_rules_sha256": "97805498adc1c6f3cd003dd56676f7c324ea732d68fdd7d4664eeb2810e63cb9",
+    "documents": {
+      "odoo_coding_guidelines": "04b8cb436658fa94324a000cdce336df2e23de07b88311e3bccf3bb97e4e6c0a"
+    },
+    "section_map_sha256": "c380a2812d3efb5096cdc495993b56ce4be36b7c7729df5ba80ce3818b0163f5",
+    "core_exemptions_sha256": "0dae26fd46941a5e8e3557258b0b80b2c1e6f17f760abf91c2fb8f5b8158dda1",
+    "tasks_sha256": "28a4a00f86202bbf3c4f438b093ada83efb1883ffad61a8b26747ee12a3e8913"
+  },
+  "conditions": [
+    "none"
+  ],
+  "embedding": null,
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": null,
+  "n_units": 30,
+  "unit_ids": [
+    "odoo-b6-a7ff13dc3f-09f4fd",
+    "odoo-b6-e501abe401-167830",
+    "odoo-b6-2b021fb175-0f36aa",
+    "odoo-b6-8e2a7ac858-7f55e3",
+    "odoo-b6-04a2da4d05-39b5b9",
+    "odoo-b6-1f30cdd931-dc35a9",
+    "odoo-b6-798eedc8b6-6fc09e",
+    "odoo-b6-d577f8c987-5dc289",
+    "odoo-b6-6a5e49d3fb-d989e3",
+    "odoo-b6-244ce0bb7c-bd4f61",
+    "odoo-b6-f9f8309b0c-cf859f",
+    "odoo-b6-f91d1480b5-f0c731",
+    "odoo-b6-37a52d04fc-365f13",
+    "odoo-b6-f5092d7f40-b04034",
+    "odoo-b6-28c2d3c4a3-f12260",
+    "odoo-b6-8c3d9ff269-0ddef6",
+    "odoo-b6-d0f559d318-5d3ba4",
+    "odoo-b6-8cb1e88718-b47614",
+    "odoo-b6-2220952cb1-3f3aaa",
+    "odoo-b6-95e52c9f71-08c503",
+    "odoo-b6-7f4cec147a-a1e9bd",
+    "odoo-b6-c8a7799488-2e1c7d",
+    "odoo-b6-8de34bfaac-0ffc1f",
+    "odoo-b6-7daa3679ae-9eb22b",
+    "odoo-b6-490376f701-ca5dfb",
+    "odoo-b6-680ade3f7b-d0b2eb",
+    "odoo-b6-9771caeb28-b67780",
+    "odoo-b6-a6a1aaa194-61d401",
+    "odoo-b6-7a693834c2-34fc99",
+    "odoo-b6-89c7835633-39390a"
+  ],
+  "finished": "2026-12-22T11:40:07+00:00",
+  "trials_ok": 30,
+  "trials_error": 0
+}

@@ -1,0 +1,25 @@
+{
+  "by_stratum": {
+    "parameter": {
+      "kept": 21,
+      "rows": 30,
+      "several_violations": 9,
+      "tests_scope": 3
+    }
+  },
+  "expect_commit": "65afaad766f31102688257ec09e44414204ffb08",
+  "generated_header_files": [],
+  "keep_generated": false,
+  "multi": "one",
+  "pair": "odoo",
+  "python": "3.13.18",
+  "root_head": "65afaad766f31102688257ec09e44414204ffb08",
+  "scan_file": "odoo_nonconforming.tsv",
+  "tasks_at_cap3": {
+    "pair": 19,
+    "parameter": 19
+  },
+  "unit_kinds": {
+    "function": 21
+  }
+}

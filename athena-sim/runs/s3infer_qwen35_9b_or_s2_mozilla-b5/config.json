@@ -1,0 +1,156 @@
+{
+  "run_id": "s3infer_qwen35_9b_or_s2_mozilla-b5",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T08:24:16+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "mozilla-b5",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rename",
+    "conditions": "graph",
+    "embed_pin": null,
+    "languages": null,
+    "per_language": 0,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": true,
+    "backend": "openai:qwen/qwen3.5-9b",
+    "model_pin": "qwen35_9b_or_s2",
+    "pins": null,
+    "repeats": 1,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": false,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "enabled": false
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.1,
+    "price_out": 0.15,
+    "no_store_prompt": false,
+    "run_id": "s3infer_qwen35_9b_or_s2_mozilla-b5",
+    "out": "dev_round_infer",
+    "progress": 10,
+    "model_pin_sha256": "7ba9c61b3d213ec2da23235ff5cca12a59d2e29a347f31d7e838d3c81a7269ec"
+  },
+  "backend": {
+    "spec": "openai:qwen/qwen3.5-9b",
+    "is_llm": true,
+    "model": "qwen/qwen3.5-9b",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "enabled": false
+      }
+    }
+  },
+  "pack": {
+    "pack": "mozilla-b5",
+    "ontology": "mozilla_ontology.json",
+    "ontology_sha256": "d5c1022288820263e21183139f7bc687f718b27957a5256e41c860ef3013d06e",
+    "standard_document_id": "mozilla",
+    "benchmark": "B5",
+    "core_rules_sha256": "878b3ea69d4dab2da67f975353edafe0b303e5991e2511e6a0eb7976f865b1fb",
+    "documents": {
+      "mozilla_coding_style_cpp": "07bc9dc8cd478b7f3b4b2b7cb6316b3f73e53e98359a2f189979e541a8c45bdd"
+    },
+    "section_map_sha256": "c64e6b3cd34dc796df9e6074e1b22389c60cb84fef450cfef4e6bf65c7de149a",
+    "core_exemptions_sha256": "6cf18ddef18db44b7f846abe36c6aaef1f29a8dbc0b5275892444a8ea0340ee7",
+    "tasks_sha256": "547e2f9d1fbdf02956d24568c1b23fd019f65296c1f6461ab5d5017883182137"
+  },
+  "conditions": [
+    "graph"
+  ],
+  "embedding": null,
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": {
+    "pipeline_version": "0.1+s2",
+    "curation_sha256": {
+      "kind_infer.py": "f9e6ddc16d7c487f172e1ec96e06b33441166a0f3e036502b7bc6fa2ac613fb0",
+      "scope_check.py": "54dccd3c1ed543a241075a26331accdf906073e97a472b667a8aba76547572dd",
+      "scope_common.py": "04077407a957de6c20930bbaf5f1bbbb3425a35c3936b8fd62fba61d011dddc1",
+      "scope_py.py": "c3c019c125bb628295ad51c65cc55a1d25698c94eb35c13966b1959a6b67c007",
+      "scope_ts.py": "fd5d94ecc4bfc0e68c3132ebf7df7253fde4bc28fa3ac7cf8ffa72dfc95f6721",
+      "lang_python.py": "b4880ce0187ad9af373e27b5cb0613a760ea5d386e6f514d5a916603e1b20a94",
+      "lang_ts.py": "2eef0e0141b368c69726d3a5f74db8d613772a3633cb665b9b22232cfdda19d2",
+      "tsbind.py": "6184f9216667f6ac752da9d9189cce14c4c620db2dc2fef4a202516678c8fb63",
+      "libtsall.so": "3b2a0ad1cebda1b601810fa2889942b66935099781a1bc3ab150f4252239f466",
+      "facts.py": "1f5881e360f6ff23038812efb0509cb5f52741d95e7e5c75fe9d0d0cbd123e78",
+      "facets_s2.py": "e7e3eef5271e8595696ec4de5a619a0d8bf08c69352c8cd2a868ba1ea485ac25",
+      "kind_infer_s2.py": "8169105cd028110ff2102c155736219e3e159f843eb44777216a89ecbe3ec788",
+      "ALL": "472f40ed06a1916e0bf9fcee41c57ad5ce908e528fae8161f03741dfbb161df1"
+    }
+  },
+  "n_units": 23,
+  "unit_ids": [
+    "mozilla-b5-c71812e20c-ac5a3f",
+    "mozilla-b5-d4e74646db-7e434b",
+    "mozilla-b5-112d3bac67-424497",
+    "mozilla-b5-0193490907-18a3df",
+    "mozilla-b5-651f704c17-143906",
+    "mozilla-b5-5ed6ac1bb7-89c9e9",
+    "mozilla-b5-bd287ece0d-bc8a1b",
+    "mozilla-b5-32120137d8-bdb082",
+    "mozilla-b5-88c72f0dfd-43fc18",
+    "mozilla-b5-081c552d40-66da4b",
+    "mozilla-b5-7e44f3807a-da4ada",
+    "mozilla-b5-96c1d33524-4ad8ef",
+    "mozilla-b5-c71796354f-d51cb8",
+    "mozilla-b5-938e6c4c24-fa9fad",
+    "mozilla-b5-5c784e742f-a54984",
+    "mozilla-b5-cfba9cbc6c-d0b28a",
+    "mozilla-b5-b2bd7a63dd-96172c",
+    "mozilla-b5-92951ef512-62b3fc",
+    "mozilla-b5-7af383d4c0-c0d9d4",
+    "mozilla-b5-a352f6c750-095206",
+    "mozilla-b5-0dd92ee9db-b46590",
+    "mozilla-b5-459c53a3ca-dddd5f",
+    "mozilla-b5-f7d6442b7a-dc5909"
+  ],
+  "finished": "2026-12-22T08:24:16+00:00",
+  "trials_ok": 0,
+  "trials_error": 0
+}

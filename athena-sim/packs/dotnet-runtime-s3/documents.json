@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "id": "dotnet_coding_style",
+      "title": ".NET runtime C# coding style",
+      "path": "documents/coding-style.md",
+      "format": "md",
+      "sha256": "946ae20377f98773f2d9711eeb5669950c64c676983df84cadf3f871aa541323"
+    }
+  ]
+}

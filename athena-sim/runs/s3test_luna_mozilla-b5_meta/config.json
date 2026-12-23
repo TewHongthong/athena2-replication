@@ -1,0 +1,179 @@
+{
+  "run_id": "s3test_luna_mozilla-b5_meta",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T12:14:15+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "mozilla-b5",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rename",
+    "conditions": "none,fulldoc,section,chunk,bm25,dense,graph",
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "languages": null,
+    "per_language": 0,
+    "limit": 0,
+    "seed": 42,
+    "split": "test",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:openai/gpt-6-luna",
+    "model_pin": "luna",
+    "pins": null,
+    "repeats": 3,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": true,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "openai"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "medium"
+      }
+    },
+    "frozen": "athena-sim/frozen_s3/frozen_mozilla-b5_luna_meta.json",
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.1,
+    "price_out": 0.5,
+    "no_store_prompt": false,
+    "run_id": "s3test_luna_mozilla-b5_meta",
+    "out": "test_round",
+    "progress": 200,
+    "model_pin_sha256": "60e5573eb2805c1347ce76b19041db6e586f16041e584edf2306acfdb3fad7de",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2"
+  },
+  "backend": {
+    "spec": "openai:openai/gpt-6-luna",
+    "is_llm": true,
+    "model": "openai/gpt-6-luna",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": null,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "omit_temperature": true,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "openai"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "medium"
+      }
+    }
+  },
+  "pack": {
+    "pack": "mozilla-b5",
+    "ontology": "mozilla_ontology.json",
+    "ontology_sha256": "d5c1022288820263e21183139f7bc687f718b27957a5256e41c860ef3013d06e",
+    "standard_document_id": "mozilla",
+    "benchmark": "B5",
+    "core_rules_sha256": "878b3ea69d4dab2da67f975353edafe0b303e5991e2511e6a0eb7976f865b1fb",
+    "documents": {
+      "mozilla_coding_style_cpp": "07bc9dc8cd478b7f3b4b2b7cb6316b3f73e53e98359a2f189979e541a8c45bdd"
+    },
+    "section_map_sha256": "fad911bbd61d5ef6d31f6e4aefb793cbd0568cda17015f593e35e9307da37fed",
+    "core_exemptions_sha256": "085c046a1a13adf1feb20cdcf6fbcbd6d0f6d42b449dec14c2552cc05e1174b8",
+    "tasks_sha256": "547e2f9d1fbdf02956d24568c1b23fd019f65296c1f6461ab5d5017883182137"
+  },
+  "conditions": [
+    "none",
+    "fulldoc",
+    "section",
+    "chunk",
+    "bm25",
+    "dense",
+    "graph"
+  ],
+  "embedding": {
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2",
+    "model": "qwen3-embedding-0.6b-q8_0",
+    "cache": "qwen3_embedding_06b_cpu-ee55f2daf889af0e.jsonl",
+    "cached_vectors": 1292,
+    "requests": 0
+  },
+  "split": "test",
+  "frozen": {
+    "file": "frozen_mozilla-b5_luna_meta.json",
+    "sha256": "0f2a702280a69c1959a2a4c8e955faf801aea6e36df0423cc2817b0b0df262e8",
+    "rerun": false
+  },
+  "oracle_free": null,
+  "n_units": 50,
+  "unit_ids": [
+    "mozilla-b5-f4b062029a-9be985",
+    "mozilla-b5-0776aa3107-4ce533",
+    "mozilla-b5-1c77fd2af8-310ae9",
+    "mozilla-b5-070e575d62-b743c8",
+    "mozilla-b5-1c379e4bb3-adc3cf",
+    "mozilla-b5-1d6d49f1d6-d7b9a0",
+    "mozilla-b5-959c371587-857207",
+    "mozilla-b5-3cbf4324b7-0e74da",
+    "mozilla-b5-88f6e0698f-785780",
+    "mozilla-b5-41cccf490b-df5dd9",
+    "mozilla-b5-ff6c7fa72f-609cac",
+    "mozilla-b5-c0d45d02d7-ff332c",
+    "mozilla-b5-b41ceff9b9-eda2f9",
+    "mozilla-b5-f909919a15-a06b84",
+    "mozilla-b5-eb8eb112b6-18e882",
+    "mozilla-b5-51c772d5d3-82a3ac",
+    "mozilla-b5-e67d14120a-ed6db2",
+    "mozilla-b5-257d5cb731-a6cea5",
+    "mozilla-b5-60db9b7bd4-06904f",
+    "mozilla-b5-84466567f6-ba127f",
+    "mozilla-b5-a02aa4e596-05e61a",
+    "mozilla-b5-7b857b9755-4ecd31",
+    "mozilla-b5-dcf0a5028b-901118",
+    "mozilla-b5-a20d21a936-2d40ae",
+    "mozilla-b5-b0f3284165-aecc98",
+    "mozilla-b5-c4a0592982-bf0cdc",
+    "mozilla-b5-28513fc3fc-8d7a0a",
+    "mozilla-b5-c32bc192ae-aba9d7",
+    "mozilla-b5-6339bb0255-11a81d",
+    "mozilla-b5-2a812a9760-9323ab",
+    "mozilla-b5-0081c8d795-cd657b",
+    "mozilla-b5-cdfa54bed6-a5d869",
+    "mozilla-b5-8d0e6c5909-86a4ce",
+    "mozilla-b5-2c4b3b225c-f7d9a7",
+    "mozilla-b5-9fb54b98c1-4a1876",
+    "mozilla-b5-fc3d4dbda2-a87897",
+    "mozilla-b5-145ee40e31-7717ac",
+    "mozilla-b5-32c6221c0b-633d5b",
+    "mozilla-b5-7cee53fa13-6f7a62",
+    "mozilla-b5-b769a854a9-2ffedb",
+    "mozilla-b5-4f8c9e7d92-82d4bb",
+    "mozilla-b5-a5eb37e254-e06611",
+    "mozilla-b5-2b1ed5ee55-1fc0b3",
+    "mozilla-b5-915c372e58-128cf3",
+    "mozilla-b5-474d71dc57-1a19b1",
+    "mozilla-b5-1ce7df7ed1-85ca49",
+    "mozilla-b5-31eda32299-6a1bd8",
+    "mozilla-b5-745d0b8891-3eacbb",
+    "mozilla-b5-896be98ee1-32c827",
+    "mozilla-b5-8d23e22682-264efc"
+  ],
+  "finished": "2026-12-22T12:30:15+00:00",
+  "trials_ok": 1050,
+  "trials_error": 0
+}

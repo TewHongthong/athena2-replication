@@ -1,0 +1,156 @@
+{
+  "run_id": "s3dev_gemma4_s3_godot-b4",
+  "harness_version": "0.1.0",
+  "status": "complete",
+  "started": "2026-12-22T06:17:46+00:00",
+  "python": "3.14.4",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "args": {
+    "cmd": "run",
+    "pack": "godot-b4",
+    "corpus": null,
+    "ontology_variant": "human",
+    "task": "rename",
+    "conditions": "none,fulldoc,section,chunk,bm25,dense,graph",
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "languages": null,
+    "per_language": 0,
+    "limit": 0,
+    "seed": 42,
+    "split": "dev",
+    "top_k": null,
+    "chunk_k": 3,
+    "examples": 2,
+    "no_oracle": false,
+    "backend": "openai:google/gemma-4-26b-a4b-it",
+    "model_pin": "gemma4_s3",
+    "pins": null,
+    "repeats": 1,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "base_url": "https://openrouter.ai/api/v1",
+    "omit_temperature": false,
+    "no_think": false,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "coreweave"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    },
+    "frozen": null,
+    "allow_rerun": false,
+    "timeout": 180.0,
+    "retries": 5,
+    "workers": 4,
+    "max_errors": 20,
+    "price_in": 0.1,
+    "price_out": 0.3,
+    "no_store_prompt": false,
+    "run_id": "s3dev_gemma4_s3_godot-b4",
+    "out": "dev_round",
+    "progress": 10,
+    "model_pin_sha256": "fac1f975280daa8c16b2432905ee0b7d64bcafc7813ca147ebb3db5d3803f214",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2"
+  },
+  "backend": {
+    "spec": "openai:google/gemma-4-26b-a4b-it",
+    "is_llm": true,
+    "model": "google/gemma-4-26b-a4b-it",
+    "base_url": "https://openrouter.ai/api/v1",
+    "reasoning_model": false,
+    "temperature": 0.2,
+    "max_tokens": 8192,
+    "reasoning_effort": null,
+    "extra_body": {
+      "provider": {
+        "order": [
+          "coreweave"
+        ],
+        "allow_fallbacks": false,
+        "quantizations": [
+          "bf16"
+        ],
+        "require_parameters": true
+      },
+      "reasoning": {
+        "effort": "none"
+      }
+    }
+  },
+  "pack": {
+    "pack": "godot-b4",
+    "ontology": "godot_ontology.json",
+    "ontology_sha256": "8a83044d4d2ba852e5eb8e6ad7d843c74430aac54f124b5204f98ea6a380822a",
+    "standard_document_id": "godot",
+    "benchmark": "B4",
+    "core_rules_sha256": "bae52355fee9d5c5b71ec58fd07b57b293e4467c2cd51bc3607af091059314c0",
+    "documents": {
+      "godot_cpp_usage_guidelines": "b55b6958c778fbb427c03e76a9ff0cdaa81678cc631c6ee474565b3e0729eaed",
+      "godot_common_engine_methods_and_macros": "d165b1b29a86c0d80f8b8a1eba9fd89c68bd0b9cbdfc9b46413f2bfd7aface18"
+    },
+    "section_map_sha256": "21791922c1a5373376b632f267746193220ae873a6e181e9dd6ae42a2ae3014a",
+    "core_exemptions_sha256": "2f64a2414d6c230111e27fbd6c2f310816ccfe2e543d079253599fcbf400c22c",
+    "tasks_sha256": "9417220f6694ce4c03a164849598953da9036f939c1339207eab72c92729dfa9"
+  },
+  "conditions": [
+    "none",
+    "fulldoc",
+    "section",
+    "chunk",
+    "bm25",
+    "dense",
+    "graph"
+  ],
+  "embedding": {
+    "embed_pin": "qwen3_embedding_06b_cpu",
+    "embed_pin_sha256": "ee55f2daf889af0e3a154f8d497189333f8f230c504b02d44c6b8df2908f69b2",
+    "model": "qwen3-embedding-0.6b-q8_0",
+    "cache": "qwen3_embedding_06b_cpu-ee55f2daf889af0e.jsonl",
+    "cached_vectors": 800,
+    "requests": 0
+  },
+  "split": "dev",
+  "frozen": null,
+  "oracle_free": null,
+  "n_units": 25,
+  "unit_ids": [
+    "godot-b4-21acc33a7b-36c8f2",
+    "godot-b4-ac042f5e8a-b6b4f8",
+    "godot-b4-157003cb64-859dc1",
+    "godot-b4-b140e6abb1-bd352e",
+    "godot-b4-99a2b69f64-08916d",
+    "godot-b4-fec6c36a52-924e22",
+    "godot-b4-4aa6344a59-4a9a25",
+    "godot-b4-16ab6ffd3d-63c2d3",
+    "godot-b4-c70765a1a7-b13276",
+    "godot-b4-88c9309a8f-00412d",
+    "godot-b4-a4a91b9ba6-e0a22f",
+    "godot-b4-9d2ddc478e-150825",
+    "godot-b4-1e692d9ddf-02c57b",
+    "godot-b4-ffa99cf324-fdc91f",
+    "godot-b4-1ce3237889-4398f3",
+    "godot-b4-cbce87df43-9bfc52",
+    "godot-b4-94ffc071a6-9c1c7b",
+    "godot-b4-96e65539a6-d4f8e9",
+    "godot-b4-a771d3183e-129d48",
+    "godot-b4-c06a0abb81-0ed4f9",
+    "godot-b4-c1d0f46094-a55ead",
+    "godot-b4-7864ec3c69-9a2506",
+    "godot-b4-4fa05b9403-084f68",
+    "godot-b4-977d5cb45d-646f17",
+    "godot-b4-947b08d4b3-2b489f"
+  ],
+  "finished": "2026-12-22T06:17:46+00:00",
+  "trials_ok": 0,
+  "trials_error": 0
+}

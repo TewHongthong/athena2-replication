@@ -1,0 +1,314 @@
+{
+  "schema": "athena2-model-pins/1",
+  "description": "Request settings of the Study 3 model panel (HYPOTHESES_v2_study3, Section 1.5). All five models are called through OpenRouter. luna and gemini31fl are copies of the entries of model_pins_s2.json, qwen35_9b_or_s2 is a copy of the entry of model_pins_s2_or.json, and the \"embeddings\" section is a copy of the one of model_pins_s2.json (the SHA-256 of each entry is the same, so a run records the same pin hash as in Studies 1 and 2). gemma4_s3 is the entry gemma4 of model_pins.json with the output limit raised from 2,048 to 8,192 tokens, its only difference. deepseek41f_s3 is new: it differs from the deepseek41f entry of model_pins.json in the dated model slug and in the reasoning setting (effort none). model_pins.json, model_pins_s2.json and model_pins_s2_or.json are not changed.",
+  "models": {
+    "luna": {
+      "panel_name": "GPT-6 Luna",
+      "status": "pinned",
+      "route": "OpenRouter, provider locked to OpenAI (no fallback)",
+      "request": {
+        "backend": "openai:openai/gpt-6-luna",
+        "base_url": "https://openrouter.ai/api/v1",
+        "omit_temperature": true,
+        "max_tokens": 8192,
+        "extra_body": {
+          "provider": {
+            "order": [
+              "openai"
+            ],
+            "allow_fallbacks": false,
+            "require_parameters": true
+          },
+          "reasoning": {
+            "effort": "medium"
+          }
+        },
+        "price_in": 0.1,
+        "price_out": 0.5
+      },
+      "identity": {
+        "vendor_model_id": "gpt-6-luna",
+        "dated_snapshot": null,
+        "note": "The vendor model page lists gpt-6-luna as the only snapshot; no dated identifier exists, so the served version cannot be fixed by the request. Reasoning effort is set to the documented default (medium) so that a later change of the default does not change the request."
+      },
+      "vendor_facts": {
+        "release_date": "2026-09-22",
+        "knowledge_cutoff": "2026-05-18",
+        "context_window": 1050000,
+        "temperature": "not among the supported parameters of any OpenRouter endpoint of this model"
+      },
+      "vol1": {
+        "backend": "openai:openai/gpt-6-luna",
+        "settings": "temperature 0.2 sent, max_tokens 8192, reasoning effort not sent (provider default), provider not locked",
+        "remark": "temperature is not a supported parameter of the model's endpoints, so the 0.2 sent in Vol. 1 is unlikely to have had an effect; omitting it is expected to give the same request as served"
+      },
+      "sources": [
+        "https://developers.openai.com/api/docs/models/gpt-6-luna",
+        "https://openrouter.ai/openai/gpt-6-luna",
+        "https://openrouter.ai/api/v1/models/openai/gpt-6-luna/endpoints"
+      ]
+    },
+    "gemini31fl": {
+      "panel_name": "Gemini 3.1 Flash-Lite",
+      "status": "pinned",
+      "route": "OpenRouter, provider locked to Google Vertex (no fallback)",
+      "request": {
+        "backend": "openai:google/gemini-3.1-flash-lite",
+        "base_url": "https://openrouter.ai/api/v1",
+        "omit_temperature": true,
+        "max_tokens": 8192,
+        "extra_body": {
+          "provider": {
+            "order": [
+              "google-vertex"
+            ],
+            "allow_fallbacks": false,
+            "require_parameters": true
+          }
+        },
+        "price_in": 0.25,
+        "price_out": 1.5
+      },
+      "identity": {
+        "vendor_model_id": "gemini-3.1-flash-lite",
+        "dated_snapshot": null,
+        "note": "Stable (GA) model code; the vendor page lists no dated version. A separate preview code (gemini-3.1-flash-lite-preview) exists and is not used. Thinking level is left at the provider default, as in Vol. 1."
+      },
+      "vendor_facts": {
+        "release_date": "2026-05-07",
+        "knowledge_cutoff": "2025-01",
+        "context_window": 1048576
+      },
+      "vol1": {
+        "backend": "openai:google/gemini-3.1-flash-lite",
+        "settings": "temperature omitted (vendor default), max_tokens 8192, provider-default thinking, provider not locked",
+        "served_by": "Google (Vertex) in every recorded ablation trial"
+      },
+      "sources": [
+        "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite",
+        "https://openrouter.ai/google/gemini-3.1-flash-lite",
+        "https://openrouter.ai/api/v1/models/google/gemini-3.1-flash-lite/endpoints"
+      ]
+    },
+    "qwen35_9b_or_s2": {
+      "panel_name": "Qwen3.5-9B (hosted)",
+      "status": "pinned",
+      "route": "OpenRouter, provider locked to DeepInfra at bf16 (no fallback)",
+      "request": {
+        "backend": "openai:qwen/qwen3.5-9b",
+        "base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.2,
+        "max_tokens": 8192,
+        "extra_body": {
+          "provider": {
+            "order": [
+              "deepinfra"
+            ],
+            "allow_fallbacks": false,
+            "quantizations": [
+              "bf16"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "enabled": false
+          }
+        },
+        "price_in": 0.1,
+        "price_out": 0.15
+      },
+      "identity": {
+        "vendor_model_id": "Qwen/Qwen3.5-9B (open weights, Apache-2.0, post-trained; thinking is on by default)",
+        "dated_snapshot": null,
+        "note": "The same open weights as qwen35_9b_s2, served by a hosted provider at bf16 instead of the local 8-bit GGUF (UD-Q8_K_XL). The provider does not state which weight revision it serves and sends no system fingerprint. Thinking is turned off with the OpenRouter reasoning parameter instead of the chat-template argument of the local server. DeepInfra is chosen among the three bf16 endpoints for its stated quantization, uptime and support of every parameter sent; if it becomes unavailable during the run, the replacement provider is reported."
+      },
+      "vendor_facts": {
+        "release_date": null,
+        "knowledge_cutoff": null,
+        "context_window": 262144
+      },
+      "study2": {
+        "replaces": "qwen35_9b_s2 in the test round (ADDENDUM_study2.md, S2-A11)",
+        "change": "same request settings (temperature 0.2, max_tokens 8192, thinking off); hosted bf16 deployment instead of the local llama-server"
+      },
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen3.5-9B",
+        "https://openrouter.ai/qwen/qwen3.5-9b",
+        "https://openrouter.ai/api/v1/models/qwen/qwen3.5-9b/endpoints"
+      ]
+    },
+    "gemma4_s3": {
+      "panel_name": "Gemma 4 26B (A4B, instruction-tuned)",
+      "status": "pinned",
+      "route": "OpenRouter, provider locked to CoreWeave at bf16 (no fallback)",
+      "request": {
+        "backend": "openai:google/gemma-4-26b-a4b-it",
+        "base_url": "https://openrouter.ai/api/v1",
+        "temperature": 0.2,
+        "max_tokens": 8192,
+        "extra_body": {
+          "provider": {
+            "order": [
+              "coreweave"
+            ],
+            "allow_fallbacks": false,
+            "quantizations": [
+              "bf16"
+            ],
+            "require_parameters": true
+          },
+          "reasoning": {
+            "effort": "none"
+          }
+        },
+        "price_in": 0.1,
+        "price_out": 0.3
+      },
+      "identity": {
+        "vendor_model_id": "google/gemma-4-26b-a4b-it (open weights)",
+        "dated_snapshot": null,
+        "note": "Open weights, but the hosted deployment does not state which weight revision it serves. Without a provider lock the slug is served by any of 13 endpoints with different or unstated quantization. CoreWeave is chosen among the bf16 endpoints for its stated quantization, uptime and support of every parameter sent; if it becomes unavailable during the run, the replacement provider is reported."
+      },
+      "vendor_facts": {
+        "release_date": "2026-04-03",
+        "knowledge_cutoff": "2025-01",
+        "context_window": 262144
+      },
+      "vol1": {
+        "backend": "openai:gemma4:26b (Ollama, local)",
+        "settings": "main runs: local Ollama gemma4:26b, Q4_K_M, thinking off, temperature 0.2, max_tokens 2048; ablation: OpenRouter bf16 with reasoning effort none, provider not locked",
+        "served_by": "ablation trials were answered by at least five providers (NextBit, DekaLLM, Parasail, Venice, Novita)",
+        "remark": "the Vol. 1 main runs used a 4-bit local model, which is not the deployment pinned here"
+      },
+      "sources": [
+        "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+        "https://openrouter.ai/api/v1/models/google/gemma-4-26b-a4b-it/endpoints"
+      ],
+      "study3": {
+        "base_pin": "gemma4",
+        "change": "request.max_tokens 2048 -> 8192"
+      }
+    },
+    "deepseek41f_s3": {
+      "panel_name": "DeepSeek V4.1-Flash",
+      "status": "pinned",
+      "route": "OpenRouter, provider locked to DeepSeek (no fallback); the request accepts data collection by the provider",
+      "request": {
+        "backend": "openai:deepseek/deepseek-v4.1-flash-1214",
+        "base_url": "https://openrouter.ai/api/v1",
+        "omit_temperature": true,
+        "max_tokens": 8192,
+        "extra_body": {
+          "provider": {
+            "order": [
+              "deepseek"
+            ],
+            "allow_fallbacks": false,
+            "require_parameters": true,
+            "data_collection": "allow"
+          },
+          "reasoning": {
+            "effort": "none"
+          }
+        },
+        "price_in": 0.3,
+        "price_out": 1.2
+      },
+      "identity": {
+        "vendor_model_id": "deepseek-flash",
+        "dated_snapshot": "deepseek/deepseek-v4.1-flash-1214",
+        "note": "The vendor API name deepseek-flash is an alias that has pointed to three checkpoints (V4.1-Flash, 1017, 1214). The OpenRouter slug with the checkpoint suffix requests the 1214 checkpoint, and the model field of a response names the checkpoint that answered; it must equal the slug in this pin. Thinking is on by default at the vendor (effort high); reasoning effort none is set so that a later change of the default does not change the request. Prices are the vendor's peak-hour rates; off-peak rates are half."
+      },
+      "vendor_facts": {
+        "release_date": "2026-09-10",
+        "later_checkpoints": {
+          "1017": "2026-10-17",
+          "1214": "2026-12-14"
+        },
+        "knowledge_cutoff": null,
+        "context_window": 1048576,
+        "thinking_default": "enabled, effort high"
+      },
+      "vol1": {
+        "backend": "openai:deepseek/deepseek-v4-flash",
+        "settings": "temperature omitted (vendor default), max_tokens 8192, provider-default reasoning, provider not locked",
+        "remark": "Vol. 1 ran DeepSeek V4 Flash, not V4.1-Flash"
+      },
+      "sources": [
+        "https://api-docs.deepseek.com/updates/",
+        "https://api-docs.deepseek.com/quick_start/pricing",
+        "https://api-docs.deepseek.com/guides/thinking_mode",
+        "https://api-docs.deepseek.com/news/news261214/",
+        "https://openrouter.ai/deepseek/deepseek-v4.1-flash-20260910"
+      ]
+    }
+  },
+  "embeddings": {
+    "qwen3_embedding_06b_cpu": {
+      "panel_name": "Qwen3-Embedding-0.6B on CPU (embedding model of the dense retrieval condition of Study 3)",
+      "status": "pinned",
+      "route": "local llama-server in embedding mode on the CPU of the author's computer (Linux under WSL), 127.0.0.1; the address is read from $ATHENA_EMBED_BASE_URL and is not part of the pin. The machine that served the entry qwen3_embedding_06b in Studies 1 and 2 is no longer available.",
+      "request": {
+        "model": "qwen3-embedding-0.6b-q8_0",
+        "query_template": "Instruct: Given an identifier and the code around it, retrieve the passages of the coding standard that apply to it\nQuery:{query}",
+        "document_template": "{text}",
+        "batch": 8
+      },
+      "identity": {
+        "vendor_model_id": "Qwen/Qwen3-Embedding-0.6B (open weights, Apache-2.0)",
+        "gguf_repository": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "gguf_revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "gguf_file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+        "gguf_size_bytes": 639150592,
+        "gguf_sha256_listed": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "llama_cpp_build": "version 0.6.0-dev (build 11433, commit 50569eb87), built with GNU 11.4.0 for Linux x86_64 (release asset llama-b11433-bin-ubuntu-x64.tar.gz)",
+        "server_alias": "qwen3-embedding-0.6b-q8_0",
+        "server_context": 8192,
+        "server_command": "llama-server -m Qwen3-Embedding-0.6B-Q8_0.gguf --alias qwen3-embedding-0.6b-q8_0 --embedding --pooling last -c 8192 -b 8192 -ub 8192 -np 1 --host 127.0.0.1 --port 8081",
+        "note": "Same model file (repository, revision, SHA-256), llama.cpp commit, context, pooling and templates as the entry qwen3_embedding_06b; the server runs on a CPU (no -ngl), so vectors can differ from the GPU deployment by numerical rounding. The script that starts the server checks the SHA-256 of the file and of the release asset before use.",
+        "release_asset_sha256": "d6ff12a557793e302ddbba9660a0f045c403e2f67ab5dcdc1254b343c560c015"
+      },
+      "vendor_facts": {
+        "context_window": 32768,
+        "embedding_dimension": 1024
+      },
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+        "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF"
+      ]
+    },
+    "qwen3_embedding_06b": {
+      "panel_name": "Qwen3-Embedding-0.6B (embedding model of the dense retrieval condition)",
+      "status": "pinned",
+      "route": "local llama-server in embedding mode on the lab Windows machine, reached through an SSH tunnel; the address is read from $ATHENA_EMBED_BASE_URL and is not part of the pin",
+      "request": {
+        "model": "qwen3-embedding-0.6b-q8_0",
+        "query_template": "Instruct: Given an identifier and the code around it, retrieve the passages of the coding standard that apply to it\nQuery:{query}",
+        "document_template": "{text}",
+        "batch": 8
+      },
+      "identity": {
+        "vendor_model_id": "Qwen/Qwen3-Embedding-0.6B (open weights, Apache-2.0)",
+        "gguf_repository": "Qwen/Qwen3-Embedding-0.6B-GGUF",
+        "gguf_revision": "370f27d7550e0def9b39c1f16d3fbaa13aa67728",
+        "gguf_file": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+        "gguf_size_bytes": 639150592,
+        "gguf_sha256_listed": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "gguf_sha256_local": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439",
+        "llama_cpp_build": "version 0.6.0-dev (build 11433, commit 50569eb87), built with Clang 20.1.8 for Windows x86_64",
+        "server_alias": "qwen3-embedding-0.6b-q8_0",
+        "server_context": 8192,
+        "server_command": "llama-server.exe -m Qwen3-Embedding-0.6B-Q8_0.gguf --alias qwen3-embedding-0.6b-q8_0 --embedding --pooling last -c 8192 -b 8192 -ub 8192 -np 1 -ngl 99 --host 127.0.0.1 --port 8081",
+        "note": "Queries are embedded with the instruction of query_template and passages without one, as the model card prescribes; the instruction is fixed here and is not tuned. Vectors are L2-normalised by the harness and compared by dot product. gguf_sha256_listed is the LFS hash shown by the repository at the pinned revision; gguf_sha256_local, computed on the serving machine, matches it. A different llama.cpp build or server command is a different deployment."
+      },
+      "vendor_facts": {
+        "context_window": 32768,
+        "embedding_dimension": 1024
+      },
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B",
+        "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B-GGUF"
+      ]
+    }
+  }
+}

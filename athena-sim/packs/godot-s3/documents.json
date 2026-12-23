@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "id": "godot_cpp_usage_guidelines",
+      "title": "C++ rules and guidelines (Godot)",
+      "path": "documents/godot_cpp_usage_guidelines.rst",
+      "format": "rst",
+      "sha256": "b55b6958c778fbb427c03e76a9ff0cdaa81678cc631c6ee474565b3e0729eaed"
+    },
+    {
+      "id": "godot_common_engine_methods_and_macros",
+      "title": "Common engine methods and macros (Godot)",
+      "path": "documents/godot_common_engine_methods_and_macros.rst",
+      "format": "rst",
+      "sha256": "d165b1b29a86c0d80f8b8a1eba9fd89c68bd0b9cbdfc9b46413f2bfd7aface18"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"run_id": "s3test_qwen35_9b_or_s2_dotnet-b5_infer", "event": "start", "backend": "openai:qwen/qwen3.5-9b", "rerun": false, "trials": 159, "ts": "2026-12-22T17:20:10+00:00"}
+{"run_id": "s3test_qwen35_9b_or_s2_dotnet-b5_infer", "event": "end", "status": "complete", "trials_ok": 157, "trials_error": 2, "ts": "2026-12-22T17:23:25+00:00"}
+{"run_id": "s3test_qwen35_9b_or_s2_dotnet-b5_infer", "event": "start", "backend": "openai:qwen/qwen3.5-9b", "rerun": false, "trials": 159, "ts": "2026-12-22T18:23:12+00:00"}
+{"run_id": "s3test_qwen35_9b_or_s2_dotnet-b5_infer", "event": "end", "status": "complete", "trials_ok": 2, "trials_error": 0, "ts": "2026-12-22T18:23:22+00:00"}

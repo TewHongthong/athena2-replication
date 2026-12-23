@@ -1,0 +1,247 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "name": "Odoo Python naming ontology (human-authored) with construct kinds for Study 3",
+    "version": "3.0",
+    "schemaRef": "ontology_schema.md"
+  },
+  "nodes": [
+    {
+      "id": "python",
+      "type": "Language",
+      "name": "Python",
+      "fileExtensions": [
+        ".py"
+      ],
+      "defaultStandardId": "ODOO"
+    },
+    {
+      "id": "module",
+      "type": "IdentifierKind",
+      "name": "Module",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "package",
+      "type": "IdentifierKind",
+      "name": "Package",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "constant",
+      "type": "IdentifierKind",
+      "name": "Constant",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "parameter",
+      "type": "IdentifierKind",
+      "name": "Parameter",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "ODOO",
+      "type": "Standard",
+      "name": "Odoo coding guidelines",
+      "publisher": "Odoo S.A.",
+      "url": "https://github.com/odoo/documentation",
+      "retrievedDate": "2026-10-14",
+      "scopeLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "ODOO-MODULE-CASE",
+      "type": "NamingRule",
+      "casing": "lowercase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Python module names use lowercase or snake_case without uppercase letters.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "ODOO",
+      "sourceSection": "Coding Guidelines"
+    },
+    {
+      "id": "ODOO-PACKAGE-CASE",
+      "type": "NamingRule",
+      "casing": "lowercase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Python package names use lowercase or snake_case without uppercase letters.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "ODOO",
+      "sourceSection": "Coding Guidelines"
+    },
+    {
+      "id": "ODOO-CONSTANT-CASE",
+      "type": "NamingRule",
+      "casing": "UPPER_SNAKE_CASE",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Global constant names use UPPER_SNAKE_CASE.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "ODOO",
+      "sourceSection": "Coding Guidelines"
+    },
+    {
+      "id": "ODOO-PARAMETER-CASE",
+      "type": "NamingRule",
+      "casing": "snake_case",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Method and function parameter names use snake_case, with self as the first argument for instance methods and cls for class methods.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "ODOO",
+      "sourceSection": "Coding Guidelines"
+    },
+    {
+      "id": "cursor_commit_call",
+      "type": "ConstructKind",
+      "name": "Cursor commit call",
+      "definition": "A Python method call invoking .commit() on a database cursor object (such as cr.commit(), self.cr.commit(), or self.env.cr.commit()) inside a function or method body, excluding commit() calls on unrelated objects, other cursor methods (such as rollback() or execute()), comments, and string literals.",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "translation_call",
+      "type": "ConstructKind",
+      "name": "Translation call",
+      "definition": "A Python function call to the translation helper _(...) or _lt(...) (including its argument expression and any immediately chained .format(...) or % formatting applied to the call result), excluding assignments to the throwaway variable _, other functions, comments, and string literals.",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "O1",
+      "type": "CodeRule",
+      "description": "cr.commit() is not called unless the code created the cursor itself, and then with a comment",
+      "constructKind": "cursor_commit_call",
+      "sourceStandardId": "ODOO"
+    },
+    {
+      "id": "O2",
+      "type": "CodeRule",
+      "description": "_() takes a literal; variables are passed as arguments, not formatted inside or outside",
+      "constructKind": "translation_call",
+      "sourceStandardId": "ODOO"
+    }
+  ],
+  "links": [
+    {
+      "source": "ODOO-MODULE-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-MODULE-CASE",
+      "target": "module",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-MODULE-CASE",
+      "target": "ODOO",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "ODOO-PACKAGE-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-PACKAGE-CASE",
+      "target": "package",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-PACKAGE-CASE",
+      "target": "ODOO",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "ODOO-CONSTANT-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-CONSTANT-CASE",
+      "target": "constant",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-CONSTANT-CASE",
+      "target": "ODOO",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "ODOO-PARAMETER-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-PARAMETER-CASE",
+      "target": "parameter",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "ODOO-PARAMETER-CASE",
+      "target": "ODOO",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "O1",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "O1",
+      "target": "cursor_commit_call",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "O1",
+      "target": "ODOO",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "O2",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "O2",
+      "target": "translation_call",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "O2",
+      "target": "ODOO",
+      "relation": "DEFINED_IN"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "core": {
+    "python": {
+      "class": [
+        "DJANGO-CLASS-CASE"
+      ],
+      "function": [
+        "DJANGO-FUNCTION-CASE"
+      ],
+      "method": [
+        "DJANGO-METHOD-CASE"
+      ],
+      "variable": [
+        "DJANGO-VARIABLE-CASE"
+      ],
+      "field": [
+        "DJANGO-FIELD-CASE"
+      ]
+    }
+  },
+  "excluded": {
+    "DJANGO-VIEW-REQUEST-PARAM": "Identifying whether a function is a Django view requires semantic or framework context beyond syntax alone."
+  }
+}

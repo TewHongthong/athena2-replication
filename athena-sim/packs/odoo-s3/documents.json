@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "id": "odoo_coding_guidelines",
+      "title": "Odoo coding guidelines",
+      "path": "documents/odoo_coding_guidelines.rst",
+      "format": "rst",
+      "sha256": "04b8cb436658fa94324a000cdce336df2e23de07b88311e3bccf3bb97e4e6c0a"
+    }
+  ]
+}

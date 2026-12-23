@@ -1,0 +1,271 @@
+stratum	path	line	name	reason	note
+field_nonpublic	dom/bindings/PinnedStringId.h	23	id	several_violations	2
+field_nonpublic	dom/gamepad/GamepadRemapping.cpp	107	numAxes	several_violations	2
+field_nonpublic	dom/gamepad/GamepadRemapping.cpp	108	numButtons	several_violations	2
+field_nonpublic	dom/gamepad/cocoa/CocoaGamepad.cpp	90	buttons	several_violations	8
+field_nonpublic	dom/gamepad/cocoa/CocoaGamepad.cpp	91	axes	several_violations	8
+field_nonpublic	dom/media/gmp/rlz/mac/lib/machine_id_mac.cc	60	object_	several_violations	2
+field_nonpublic	dom/media/gmp/rlz/mac/lib/machine_id_mac.cc	95	object_	several_violations	2
+field_nonpublic	dom/media/platforms/agnostic/DAV1DDecoder.h	70	m8bpcOutput	several_violations	2
+field_nonpublic	dom/media/platforms/agnostic/DAV1DDecoder.h	71	m8bpcRecycleBin	several_violations	2
+field_nonpublic	dom/media/webaudio/blink/DenormalDisabler.h	126	m_savedCSR	several_violations	2
+field_nonpublic	dom/media/webaudio/blink/FFTConvolver.h	71	m_frame	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/FFTConvolver.h	74	m_readWriteIndex	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/FFTConvolver.h	75	m_inputBuffer	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/FFTConvolver.h	78	m_outputBuffer	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/FFTConvolver.h	82	m_lastOverlapBuffer	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/HRTFDatabase.h	91	m_elevations	several_violations	4
+field_nonpublic	dom/media/webaudio/blink/HRTFDatabase.h	92	m_sampleRate	several_violations	4
+field_nonpublic	dom/media/webaudio/blink/HRTFElevation.h	100	m_kernelListL	several_violations	7
+field_nonpublic	dom/media/webaudio/blink/HRTFElevation.h	101	m_elevationAngle	several_violations	7
+field_nonpublic	dom/media/webaudio/blink/HRTFElevation.h	102	m_sampleRate	several_violations	7
+field_nonpublic	dom/media/webaudio/blink/HRTFKernel.h	95	m_fftFrame	several_violations	9
+field_nonpublic	dom/media/webaudio/blink/HRTFKernel.h	96	m_frameDelay	several_violations	9
+field_nonpublic	dom/media/webaudio/blink/HRTFKernel.h	97	m_sampleRate	several_violations	9
+field_nonpublic	dom/media/webaudio/blink/IIRFilter.h	46	m_xBuffer	several_violations	5
+field_nonpublic	dom/media/webaudio/blink/IIRFilter.h	47	m_yBuffer	several_violations	5
+field_nonpublic	dom/media/webaudio/blink/IIRFilter.h	53	m_bufferIndex	several_violations	5
+field_nonpublic	dom/media/webaudio/blink/IIRFilter.h	56	m_feedback	several_violations	5
+field_nonpublic	dom/media/webaudio/blink/IIRFilter.h	57	m_feedforward	several_violations	5
+field_nonpublic	dom/media/webaudio/blink/Reverb.h	70	m_impulseResponseLength	several_violations	4
+field_nonpublic	dom/media/webaudio/blink/Reverb.h	72	m_convolvers	several_violations	4
+field_nonpublic	dom/media/webaudio/blink/Reverb.h	75	m_tempBuffer	several_violations	4
+field_nonpublic	dom/media/webaudio/blink/ReverbAccumulationBuffer.h	69	m_buffer	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/ReverbAccumulationBuffer.h	70	m_readIndex	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/ReverbAccumulationBuffer.h	71	m_readTimeFrame	several_violations	6
+field_nonpublic	dom/media/webaudio/blink/ReverbConvolverStage.h	69	m_fftKernel	several_violations	8
+field_nonpublic	dom/media/webaudio/blink/ReverbConvolverStage.h	70	m_fftConvolver	several_violations	8
+field_nonpublic	dom/media/webaudio/blink/ReverbConvolverStage.h	72	m_accumulationBuffer	several_violations	8
+field_nonpublic	dom/media/webaudio/blink/ReverbConvolverStage.h	73	m_accumulationReadIndex	several_violations	8
+field_nonpublic	dom/media/webaudio/blink/ReverbConvolverStage.h	74	m_inputReadIndex	several_violations	8
+field_nonpublic	dom/media/webaudio/blink/ReverbConvolverStage.h	76	m_postDelayLength	several_violations	8
+field_nonpublic	dom/media/webaudio/blink/ReverbConvolverStage.h	78	m_temporaryBuffer	several_violations	8
+field_nonpublic	dom/media/webaudio/blink/ReverbInputBuffer.h	67	m_buffer	several_violations	4
+field_nonpublic	dom/media/webaudio/blink/ReverbInputBuffer.h	68	m_writeIndex	several_violations	4
+field_nonpublic	dom/media/webaudio/blink/ZeroPole.h	55	m_zero	several_violations	9
+field_nonpublic	dom/media/webaudio/blink/ZeroPole.h	56	m_pole	several_violations	9
+field_nonpublic	dom/media/webaudio/blink/ZeroPole.h	57	m_lastX	several_violations	9
+field_nonpublic	dom/media/webaudio/blink/ZeroPole.h	58	m_lastY	several_violations	9
+field_nonpublic	dom/media/webrtc/common/Wrapper.h	89	handleMap	several_violations	6
+field_nonpublic	dom/media/webrtc/common/Wrapper.h	90	handleMapMutex	several_violations	6
+field_nonpublic	dom/media/webrtc/jsapi/PeerConnectionImpl.h	966	impl_	several_violations	2
+field_nonpublic	dom/media/webrtc/libwebrtc_overrides/modules/desktop_capture/linux/x11/x_error_trap.h	36	async_handler_	several_violations	5
+field_nonpublic	dom/media/webrtc/libwebrtc_overrides/modules/desktop_capture/linux/x11/x_error_trap.h	37	display_	several_violations	5
+field_nonpublic	dom/media/webrtc/libwebrtc_overrides/modules/desktop_capture/linux/x11/x_error_trap.h	38	last_ignored_request_	several_violations	5
+field_nonpublic	dom/media/webrtc/libwebrtc_overrides/modules/desktop_capture/linux/x11/x_error_trap.h	39	last_xserver_error_code_	several_violations	5
+field_nonpublic	dom/media/webrtc/libwebrtc_overrides/modules/desktop_capture/linux/x11/x_error_trap.h	40	enabled_	several_violations	5
+field_nonpublic	dom/media/webrtc/transport/nr_socket_prsock.h	190	fd_	several_violations	2
+field_nonpublic	dom/media/webrtc/transport/nr_socket_prsock.h	191	ststhread_	several_violations	2
+field_nonpublic	dom/media/webrtc/transport/nr_socket_prsock.h	221	sts_thread_	several_violations	2
+field_nonpublic	dom/media/webrtc/transport/nr_socket_prsock.h	225	io_thread_	several_violations	2
+field_nonpublic	dom/media/webrtc/transport/nr_timer.cpp	81	cb_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/nr_timer.cpp	82	cb_arg_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/nr_timer.cpp	83	function_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/nr_timer.cpp	84	line_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/nrinterfaceprioritizer.cpp	208	local_addrs_	several_violations	6
+field_nonpublic	dom/media/webrtc/transport/nrinterfaceprioritizer.cpp	209	preference_map_	several_violations	6
+field_nonpublic	dom/media/webrtc/transport/nrinterfaceprioritizer.cpp	210	sorted_	several_violations	6
+field_nonpublic	dom/media/webrtc/transport/rlogconnector.h	113	log_messages_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/rlogconnector.h	115	log_limit_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/rlogconnector.h	116	mutex_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/rlogconnector.h	117	disableCount_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/sigslot.h	181	m_critsec	several_violations	3
+field_nonpublic	dom/media/webrtc/transport/sigslot.h	207	m_mutex	several_violations	3
+field_nonpublic	dom/media/webrtc/transport/sigslot.h	231	m_signal_connect	several_violations	6
+field_nonpublic	dom/media/webrtc/transport/sigslot.h	232	m_signal_disconnect	several_violations	6
+field_nonpublic	dom/media/webrtc/transport/sigslot.h	233	m_disconnect_all	several_violations	6
+field_nonpublic	dom/media/webrtc/transport/sigslot.h	266	m_slot_disconnect	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/sigslot.h	267	m_slot_duplicate	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/simpletokenbucket.h	41	max_tokens_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/simpletokenbucket.h	42	num_tokens_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/simpletokenbucket.h	43	tokens_per_second_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/simpletokenbucket.h	44	last_time_tokens_added_	several_violations	4
+field_nonpublic	dom/media/webrtc/transport/transportlayerdtls.h	55	output_	several_violations	3
+field_nonpublic	dom/media/webrtc/transport/transportlayerdtls.h	56	input_	several_violations	3
+field_nonpublic	dom/media/webrtc/transport/transportlayerdtls.h	57	enabled_	several_violations	3
+field_nonpublic	dom/media/webrtc/transportbridge/MediaPipelineFilter.h	78	remote_ssrc_set_	several_violations	3
+field_nonpublic	dom/media/webrtc/transportbridge/MediaPipelineFilter.h	79	unique_payload_type_set_	several_violations	3
+field_nonpublic	dom/media/webrtc/transportbridge/MediaPipelineFilter.h	80	other_payload_type_set_	several_violations	3
+field_nonpublic	dom/xslt/base/txList.h	64	firstItem	several_violations	4
+field_nonpublic	dom/xslt/base/txList.h	65	lastItem	several_violations	4
+field_nonpublic	dom/xslt/base/txList.h	66	itemCount	several_violations	4
+field_nonpublic	layout/generic/nsLineBox.h	55	_mNext	several_violations	2
+field_nonpublic	layout/generic/nsLineBox.h	56	_mPrev	several_violations	2
+field_nonpublic	netwerk/cookie/ThirdPartyCookieBlockingExceptions.h	45	m3PCBExceptionService	several_violations	2
+field_nonpublic	netwerk/cookie/ThirdPartyCookieBlockingExceptions.h	69	m3PCBExceptionsSet	several_violations	2
+field_nonpublic	parser/html/nsHtml5ByteReadable.h	27	current	several_violations	3
+field_nonpublic	parser/html/nsHtml5ByteReadable.h	28	end	several_violations	3
+field_nonpublic	parser/html/nsHtml5StackNode.h	70	refcount	generated_header	
+field_nonpublic	parser/html/nsHtml5StackNode.h	71	htmlCreator	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	58	stack	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	59	listOfActiveFormattingElements	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	60	templateModeStack	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	61	formPointer	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	62	headPointer	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	63	mode	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	64	originalMode	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	65	framesetOk	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	66	needToDropLF	generated_header	
+field_nonpublic	parser/html/nsHtml5StateSnapshot.h	67	quirks	generated_header	
+field_nonpublic	parser/html/nsHtml5UTF16Buffer.h	58	buffer	generated_header	
+field_nonpublic	parser/html/nsHtml5UTF16Buffer.h	59	start	generated_header	
+field_nonpublic	parser/html/nsHtml5UTF16Buffer.h	60	end	generated_header	
+field_nonpublic	toolkit/components/url-classifier/RiceDeltaDecoder.cpp	63	bytes_	several_violations	4
+field_nonpublic	toolkit/components/url-classifier/RiceDeltaDecoder.cpp	65	byte_count_	several_violations	4
+field_nonpublic	toolkit/components/url-classifier/RiceDeltaDecoder.cpp	67	byte_offset_	several_violations	4
+field_nonpublic	toolkit/components/url-classifier/RiceDeltaDecoder.cpp	69	bit_offset_	several_violations	4
+field_nonpublic	widget/android/jni/Refs.h	1071	localRef	several_violations	2
+field_nonpublic	widget/android/jni/Refs.h	1072	objRef	several_violations	2
+field_nonpublic	widget/android/jni/Refs.h	1097	globalRef	several_violations	3
+field_nonpublic	widget/android/jni/Refs.h	1098	objRef	several_violations	3
+field_nonpublic	widget/android/jni/Refs.h	1099	clsRef	several_violations	3
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	136	dialog	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	137	shrink_to_fit_toggle	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	138	print_bg_colors_toggle	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	139	print_bg_images_toggle	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	140	selection_only_toggle	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	143	header_dropdown	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	144	footer_dropdown	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	146	printBundle	several_violations	9
+field_nonpublic	widget/gtk/nsPrintDialogGTK.cpp	148	useNativeSelection	several_violations	9
+field_nonpublic	widget/windows/filedialog/WinFileDialogParent.h	96	data	several_violations	2
+field_nonpublic	xpcom/glue/FileUtils.cpp	287	fd	several_violations	4
+field_nonpublic	xpcom/glue/FileUtils.cpp	288	buf	several_violations	4
+field_nonpublic	xpcom/glue/FileUtils.cpp	289	size	several_violations	4
+method	accessible/base/IDSet.h	106	compare	generated_header	
+method	dom/bindings/DOMJSClass.h	115	isEnabled	generated_header	
+method	dom/bindings/DOMJSClass.h	164	isEnabled	generated_header	
+method	dom/ipc/ContentParent.cpp	5642	if	keyword_name	
+method	parser/html/nsHtml5AttributeName.h	74	levelOrderBinarySearch	generated_header	
+method	parser/html/nsHtml5AttributeName.h	158	bufToHash	generated_header	
+method	parser/html/nsHtml5AttributeName.h	212	setNameForNonInterned	generated_header	
+method	parser/html/nsHtml5ElementName.h	104	levelOrderBinarySearch	generated_header	
+method	parser/html/nsHtml5ElementName.h	190	bufToHash	generated_header	
+method	parser/html/nsHtml5ElementName.h	227	setNameForNonInterned	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	78	setValues	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	93	setValues	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	108	setValues	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	124	setValues	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	137	setValues	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	150	setValues	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	165	prepareSvgFlags	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	176	prepareMathFlags	generated_header	
+method	parser/html/nsHtml5StackNode.cpp	196	release	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	152	dropBufferIfLongerThan	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	166	setStateAndEndTagExpectation	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	233	emitOrAppendCharRefBuf	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	244	emitComment	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	252	flushChars	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	259	strBufToElementNameString	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	286	emitCurrentTagToken	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	321	attributeNameComplete	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	340	addAttributeWithoutValue	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	350	addAttributeWithValue	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	363	start	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	449	initDoctypeFields	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	469	maybeEmitReplacementCharacter	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	476	emitPlaintextReplacementCharacter	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	493	handleNcrValue	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	835	emitDoctypeToken	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	950	internalEncodingDeclaration	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	959	end	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	982	resetToDataState	generated_header	
+method	parser/html/nsHtml5Tokenizer.cpp	1082	initializeWithoutStarting	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	362	appendStrBuf	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	370	strBufToString	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	377	strBufToAttributeValueString	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	396	emitStrBuf	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	410	appendStrBuf	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	4523	emitCarriageReturn	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	4546	suspendIfRequestedAfterCurrentNonTextToken	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	4560	emitOrAppendTwo	generated_header	
+method	parser/html/nsHtml5Tokenizer.h	4569	emitOrAppendOne	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	107	dropBufferIfLongerThan	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	214	doctype	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	241	comment	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	514	zeroOriginatingReplacementCharacter	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	629	endTokenization	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	2015	startTagTitleInHead	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	2024	startTagGenericRawText	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	2033	startTagScriptInHead	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	2042	startTagTemplateInHead	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	2061	isSpecialParentInForeign	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	2267	checkMetaCharset	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3044	endTagTemplateInHead	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3063	findLastInTableScopeOrRootTemplateTbodyTheadTfoot	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3074	findLast	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3083	findLastInTableScope	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3097	findLastInButtonScope	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3113	findLastInScope	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3124	findLastInListScope	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3141	findLastInScopeHn	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3153	generateImpliedEndTagsExceptFor	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3177	generateImpliedEndTags	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3197	generateImpliedEndTagsThoroughly	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3226	documentModeInternal	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3238	isAlmostStandards	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3303	closeTheCell	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3316	findLastInTableScopeTdTh	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3330	clearStackBackTo	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3416	implicitlyCloseP	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3440	pushTemplateMode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3452	push	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3464	silentPush	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3475	append	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3489	clearTheListOfActiveFormattingElementsUpToTheLastMarker	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3500	removeFromStack	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3511	removeFromStack	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3529	removeFromListOfActiveFormattingElements	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3544	anyOtherEndTagInBody	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3723	insertIntoStack	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3737	insertIntoListOfActiveFormattingElements	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3749	findInListOfActiveFormattingElements	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3760	findInListOfActiveFormattingElementsContainsBetweenEndAndLastMarker	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3773	maybeForgetEarlierDuplicateFormattingElement	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3792	findLastOrRoot	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3801	findLastOrRoot	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3810	addAttributesToBody	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3827	pushHeadPointerOntoStack	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3888	getUnusedStackNode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3909	createStackNode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3918	createStackNode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3925	createStackNode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3933	createStackNode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3940	createStackNode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3947	createStackNode	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3955	insertIntoFosterParent	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3968	createAndInsertFosterParentedElement	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3975	createAndInsertFosterParentedElement	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	3992	isInStack	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4003	pop	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4014	popForeign	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4028	silentPop	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4036	popOnEof	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4048	appendHtmlElementToDocumentAndPush	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4059	appendToCurrentNodeAndPushHeadElement	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4080	appendToCurrentNodeAndPushFormElementMayFoster	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4101	appendToCurrentNodeAndPushFormattingElementMayFoster	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4123	appendToCurrentNodeAndPushElement	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4192	appendToCurrentNodeAndPushElementMayFoster	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4211	appendToCurrentNodeAndPushElementMayFosterMathML	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4235	annotationXmlEncodingPermitsHtml	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4248	appendToCurrentNodeAndPushElementMayFosterSVG	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4267	appendToCurrentNodeAndPushElementMayFoster	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4289	appendVoidElementToCurrent	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4301	appendVoidElementToCurrentMayFoster	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4324	appendVoidElementToCurrentMayFoster	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4343	appendVoidElementToCurrentMayFosterSVG	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4362	appendVoidElementToCurrentMayFosterMathML	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4380	appendVoidInputToCurrent	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4392	appendVoidFormToCurrent	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4413	isInForeignButNotHtmlOrMathTextIntegrationPoint	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4420	setFragmentContext	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4456	flushCharacters	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4486	charBufferContainsNonWhitespace	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4504	newSnapshot	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4653	findInArray	generated_header	
+method	parser/html/nsHtml5TreeBuilder.cpp	4663	nodeFromStackWithBlinkCompat	generated_header	
+method	parser/html/nsHtml5TreeBuilder.h	314	htmlCreator	generated_header	
+method	parser/html/nsHtml5TreeBuilder.h	321	svgCreator	generated_header	
+method	xpcom/string/nsCharTraits.h	261	uninitialize	duplicate_unit	xpcom/string/nsCharTraits.h:66
+method	xpcom/string/nsStringIterator.h	71	advance	generated_header	

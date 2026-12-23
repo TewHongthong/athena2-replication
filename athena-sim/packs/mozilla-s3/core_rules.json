@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "core": {
+    "cpp": {
+      "method": [
+        "MOZ-METHOD-CASE"
+      ],
+      "field": [
+        "MOZ-FIELD-PREFIX"
+      ]
+    }
+  },
+  "excluded": {
+    "MOZ-FIELD-CASE": "The casing applies to the part of the name after the prefix, and the checker does not remove a prefix before it checks the casing.",
+    "MOZ-PARAM-PREFIX": "The pinned code follows the rule for 87.5% of 169,747 names of kind parameter, below the 90% limit for a core rule.",
+    "MOZ-PARAM-CASE": "The casing applies to the part of the name after the prefix, and the checker does not remove a prefix before it checks the casing.",
+    "MOZ-STATIC-FIELD-PREFIX": "The pinned code follows the rule for 85.5% of 763 names of kind static_field, below the 90% limit for a core rule.",
+    "MOZ-STATIC-FIELD-CASE": "The casing applies to the part of the name after the prefix, and the checker does not remove a prefix before it checks the casing.",
+    "MOZ-GLOBAL-PREFIX": "The extractor has no slot for kind global_variable, so the share of names that follow the rule cannot be measured and the kind cannot be a target of the benchmark.",
+    "MOZ-GLOBAL-CASE": "The casing applies to the part of the name after the prefix, and the checker does not remove a prefix before it checks the casing.",
+    "MOZ-CONSTANT-PREFIX": "The pinned code follows the rule for 7.8% of 13,493 names of kind constant, below the 90% limit for a core rule.",
+    "MOZ-CONSTANT-CASE": "The casing applies to the part of the name after the prefix, and the checker does not remove a prefix before it checks the casing.",
+    "MOZ-ENUM-SCOPED-CASE": "The pinned code follows the rule for 70.7% of 5,484 names of kind enum_member_scoped, below the 90% limit for a core rule.",
+    "MOZ-ENUM-UNSCOPED-PREFIX": "The pinned code follows the rule for 6.7% of 14,256 names of kind enum_member_unscoped, below the 90% limit for a core rule.",
+    "MOZ-ENUM-UNSCOPED-CASE": "The casing applies to the part of the name after the prefix, and the checker does not remove a prefix before it checks the casing.",
+    "MOZ-MACRO-PREFIX": "The pinned code follows the rule for 1.0% of 20,537 names of kind macro, below the 90% limit for a core rule."
+  }
+}

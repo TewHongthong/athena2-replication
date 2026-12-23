@@ -1,6 +1,6 @@
 # Athena-2 replication package
 
-Replication package of "Rule Selection Helps LLMs Follow Naming Conventions Only Beyond Their Default: Evidence from Project Coding Standards".
+Replication package of "When Does Rule Selection Help LLMs Follow Project Coding Standards? Evidence from Real Violations in Open-Source Projects".
 It holds the harness, the registered hypotheses and their freeze, the ontologies, the model pins, the trial
 records of every run, the benchmark files, and the scripts and outputs of the analyses.
 
@@ -69,9 +69,19 @@ The runs of qwen35_9b_s2 under s2test_ and s2canary_before_ are the local runs o
 
 ## Study 3 (registered amendment)
 
-HYPOTHESES_v2_study3.md registers a third study of Vol. 2, written after the results of Studies 1 and 2 were known. It was added to this package after the task lists of Study 3 were confirmed and its development rounds were run, and before the freeze and the test runs; its status line lists the changes made after the development round of the meta family. athena-corpus/pins/study3_pins.json records the repositories, commits and documents of Study 3. athena-corpus/pins/study3_bench_sha256.txt records the SHA-256 and the number of lines of each confirmed task list. The task lists are not included, because they hold code of the pinned repositories. The harness, checkers, packs and analysis scripts of Study 3 are not in this version; at the time of registration they were in commit 354a537d91c8b2ef44da5d886e97c7558a3c0fc2 of the authors' working repository, which is not public. No data, code or result of the earlier studies changes.
+HYPOTHESES_v2_study3.md registers a third study of Vol. 2, written after the results of Studies 1 and 2 were known. It was added to this package after the task lists of Study 3 were confirmed and its development rounds were run, and before the freeze and the test runs; its status line lists the changes made after the development round of the meta family. athena-corpus/pins/study3_pins.json records the repositories, commits and documents of Study 3. athena-corpus/pins/study3_bench_sha256.txt records the SHA-256 and the number of lines of each confirmed task list. The task lists are not included, because they hold code of the pinned repositories. The harness, checkers, packs and analysis scripts of Study 3 were not yet in the package at that time; they were in commit 354a537d91c8b2ef44da5d886e97c7558a3c0fc2 of the authors' working repository, which is not public. No data, code or result of the earlier studies changes.
 
-The freeze of Study 3 was added in version 1.12.0, before any model was run on the test part. athena-sim/frozen_s3/ holds the 70 frozen setups, one for each pair, model and condition family (45 meta, 25 infer). Each records the settings of one test run and the SHA-256 of the code, pins, pack, task list, checkers and registered hypotheses that the run uses; a test run refuses to start when one of them differs. The task-list hashes are those of athena-corpus/pins/study3_bench_sha256.txt. athena-sim/eligibility_study3.md records which pairs are in H1-S3, decided on the development part as Section 3.2 asks. The harness, checkers, packs, model pins and analysis scripts of Study 3 are still not in this version; at the time of the freeze they were in commit cb55a515753d36464c504120ec84669dbd26df04 of the same non-public repository.
+The freeze of Study 3 was added in version 1.12.0, before any model was run on the test part. athena-sim/frozen_s3/ holds the 70 frozen setups, one for each pair, model and condition family (45 meta, 25 infer). Each records the settings of one test run and the SHA-256 of the code, pins, pack, task list, checkers and registered hypotheses that the run uses; a test run refuses to start when one of them differs. The task-list hashes are those of athena-corpus/pins/study3_bench_sha256.txt. athena-sim/eligibility_study3.md records which pairs are in H1-S3, decided on the development part as Section 3.2 asks. The harness, checkers, packs, model pins and analysis scripts of Study 3 were still not in the package at that time; they were in commit cb55a515753d36464c504120ec84669dbd26df04 of the same non-public repository.
+
+Version 1.13.0 adds the material and the results of Study 3:
+
+- the harness (athena-sim/athena3.py, athena-sim/athena_s3/), the packs (athena-sim/packs/*-s3/), the checkers (s3_checkers/), the model pins (models/model_pins_s3.json) and the tests (athena-sim/tests_s3/);
+- the builders of the task lists with their pools and dropped candidates (s3_build/), the confirmed lists and the reason of every removal (s3_confirmed/), and one table of the 711 confirmed tasks (athena-corpus/pins/study3_tasks.tsv);
+- the behaviour check on Django: the coverage map (s3_covmap/), the tools, the controls and the results (s3_h3/);
+- the runs (athena-sim/runs/s3dev_*, s3infer_*, s3canary_*, s3test_*) and the ledgers of the frozen setups;
+- the analysis scripts, their outputs (analysis/study3.*, analysis/s3_*) and the steps specified after the freeze (ADDENDUM_study3.md).
+
+The task lists and the runs of Study 3 are given without the code of the repositories. s3_build/s3_export_bench.py rebuilds the task lists from the pinned commits and checks every unit against its SHA-256. In the trial records the prompt, the raw answer, the reasoning text and the rewritten unit are replaced by their SHA-256; the proposed names, metrics, tokens, cost, provider and response identifier are kept. The registered analysis, H3-S3 and S3-A1 run from this package without an API key; S3-A2 and S3-A3 read the rewritten units and need runs made with the harness. The texts of the standards are fetched into the packs with standards/fetch_documents_s3.py. The commands are in athena-sim/README_study3.md.
 
 ## License
 

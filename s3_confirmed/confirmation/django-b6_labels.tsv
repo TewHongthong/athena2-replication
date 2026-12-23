@@ -1,0 +1,101 @@
+task_id	pair	side	rank	stratum	path	line	item	flags	decision	reason	note
+django-b6-d7151cf9eb-83fc4f	django-b6	dev	1	J2	tests/queries/tests.py	1988	Call		keep		
+django-b6-3f844eea56-38032c	django-b6	dev	2	J2	tests/utils_tests/test_csp.py	173	Call		keep		
+django-b6-0c6ef3c07e-7fb8a1	django-b6	dev	3	J2	tests/mail/test_deprecated.py	214	Call		keep		
+django-b6-c16c03b2ac-255882	django-b6	dev	4	J3	tests/backends/postgresql/test_server_side_cursors.py	155	assertRaises		keep		
+django-b6-4f3fad50c9-e1953c	django-b6	dev	5	J3	tests/template_tests/syntax_tests/test_cache.py	217	assertRaises		keep		
+django-b6-a7dc72b093-439364	django-b6	dev	6	J3	tests/postgres_tests/test_constraints.py	1106	assertRaises		keep		
+django-b6-d8955c9c66-edb53b	django-b6	dev	7	J3	tests/migrations/test_operations.py	5318	assertRaises		keep		
+django-b6-6eb162e583-d47a55	django-b6	dev	8	J3	tests/file_storage/tests.py	522	assertRaises		remove	not_a_violation	Exception raised with no message
+django-b6-9d4756acc6-c34301	django-b6	dev	9	J3	tests/multiple_database/tests.py	2508	assertRaises		remove	not_a_violation	Inspects custom exception attributes via context manager
+django-b6-d76d2ebb0d-ae38f4	django-b6	dev	10	J3	tests/forms_tests/tests/test_validators.py	48	assertRaises		keep		
+django-b6-456b453e80-04ead7	django-b6	dev	11	J3	tests/utils_tests/test_lazyobject.py	416	assertRaises		keep		
+django-b6-9129b66abf-e47b0e	django-b6	dev	12	J3	tests/file_storage/tests.py	377	assertRaises		keep		
+django-b6-4833326d80-79ba02	django-b6	dev	13	J3	tests/middleware_exceptions/tests.py	157	assertRaises		keep		
+django-b6-cf07abdea7-8cc763	django-b6	dev	14	J3	tests/utils_tests/test_autoreload.py	496	assertRaises		remove	not_a_violation	Inspects exception args and __cause__ via context manager
+django-b6-354d5a61b4-7a71b5	django-b6	dev	15	J3	tests/admin_filters/tests.py	1362	assertRaises		keep		
+django-b6-432eabbee4-a13c55	django-b6	dev	16	J3	tests/multiple_database/tests.py	2560	assertRaises		remove	not_a_violation	Inspects custom exception attributes via context manager
+django-b6-d61c6a1522-987b31	django-b6	dev	17	J3	tests/gis_tests/test_geoforms.py	181	assertRaises		keep		
+django-b6-05c9a5bac1-efc100	django-b6	dev	18	J3	tests/postgres_tests/test_constraints.py	138	assertRaises		keep		
+django-b6-8e2c5e0c06-534272	django-b6	dev	19	J3	tests/raw_query/tests.py	380	assertRaises		keep		
+django-b6-b557699926-f504e2	django-b6	dev	20	J3	tests/many_to_one_null/tests.py	46	assertRaises		keep		
+django-b6-9271142f07-c5683a	django-b6	dev	21	J3	tests/auth_tests/test_models.py	460	assertRaises		keep		
+django-b6-4816726f79-baf5ec	django-b6	dev	22	J3	tests/template_backends/test_dummy.py	52	assertRaises		keep		
+django-b6-497ea49d77-f9a95e	django-b6	dev	23	J3	tests/multiple_database/tests.py	2494	assertRaises		remove	not_a_violation	Inspects custom exception attributes via context manager
+django-b6-8a2b82a763-fdf6ac	django-b6	dev	24	J3	tests/migrations/test_operations.py	4703	assertRaises		keep		
+django-b6-552ee5db48-03af7c	django-b6	dev	25	J3	tests/postgres_tests/test_constraints.py	1197	assertRaises		keep		
+django-b6-ac18cabcb7-141717	django-b6	dev	26	J3	tests/datatypes/tests.py	100	assertRaises		keep		
+django-b6-d9424f3ae1-8864e2	django-b6	dev	27	J3	tests/gis_tests/test_geoforms.py	136	assertRaises		keep		
+django-b6-053f381317-8c4d4d	django-b6	dev	28	J3	tests/asgi/tests.py	428	assertRaises		remove	not_a_violation	asyncio.TimeoutError has no message
+django-b6-b921638ecd-124818	django-b6	dev	29	J3	tests/template_tests/tests.py	162	assertRaises		remove	not_a_violation	Inspects template_debug metadata via context manager
+django-b6-2883ce258a-7d9d7e	django-b6	dev	30	J3	tests/migrations/test_operations.py	4820	assertRaises		keep		
+django-b6-69702936a8-122bf7	django-b6	test	1	J2	tests/mail/tests.py	244	Call		keep		
+django-b6-cf5dc4adb1-ce8c51	django-b6	test	2	J2	tests/expressions/test_queryset_values.py	54	Call		keep		
+django-b6-ba01953330-10392b	django-b6	test	3	J2	django/test/runner.py	453	Call		keep		
+django-b6-17d1ca5c3f-2c3b27	django-b6	test	4	J2	tests/annotations/tests.py	1220	Call		keep		
+django-b6-13ad77219b-5fce84	django-b6	test	5	J2	tests/annotations/tests.py	1593	Call		keep		
+django-b6-be30a2da5e-39ee3a	django-b6	test	6	J2	tests/admin_views/test_skip_link_to_content.py	99	Call		keep		
+django-b6-41e05fb024-a27281	django-b6	test	7	J2	tests/annotations/tests.py	1201	Call		keep		
+django-b6-d5be7b3edd-aa0eb7	django-b6	test	8	J2	django/core/mail/backends/base.py	83	Attribute		keep		
+django-b6-dce2d9c2f5-b16111	django-b6	test	9	J2	tests/i18n/tests.py	1866	BinOp		keep		
+django-b6-a8c60ca2ce-fd7a34	django-b6	test	10	J2	tests/mail/tests.py	1406	Subscript		keep		
+django-b6-bf99fd9224-1025bb	django-b6	test	11	J2	tests/forms_tests/widget_tests/test_selectdatewidget.py	610	BinOp		keep		
+django-b6-4c4d247c05-7471e9	django-b6	test	12	J2	django/core/mail/backends/smtp.py	244	Call		keep		
+django-b6-06563143bf-ab1188	django-b6	test	13	J2	tests/aggregation/tests.py	2307	Call		keep		
+django-b6-4d716817b9-273769	django-b6	test	14	J2	tests/gis_tests/geos_tests/test_geos.py	134	Call		keep		
+django-b6-75355415d0-2850fd	django-b6	test	15	J3	tests/template_tests/syntax_tests/test_partials.py	402	assertRaises		remove	not_a_violation	Inspects template_debug metadata via context manager
+django-b6-1f5973497e-bc049f	django-b6	test	16	J3	tests/admin_views/test_autocomplete_view.py	231	assertRaises		keep		
+django-b6-249679b3b5-1e4e5c	django-b6	test	17	J3	tests/template_tests/syntax_tests/test_include.py	219	assertRaises		keep		
+django-b6-258792439a-a7198b	django-b6	test	18	J3	tests/auth_tests/test_validators.py	394	assertRaises		keep		
+django-b6-6657846979-2647ac	django-b6	test	19	J3	tests/admin_views/tests.py	8860	assertRaises		keep		
+django-b6-39c4d92277-865c0c	django-b6	test	20	J3	tests/migrations/test_commands.py	1784	assertRaises		keep		
+django-b6-9c9355ce97-ea1870	django-b6	test	21	J3	tests/file_uploads/tests.py	88	assertRaises		keep		
+django-b6-82ee90802e-63e384	django-b6	test	22	J3	tests/postgres_tests/test_ranges.py	880	assertRaises		keep		
+django-b6-fa9dcc3ff5-4d745d	django-b6	test	23	J3	tests/template_backends/test_jinja2.py	52	assertRaises		remove	not_a_violation	Inspects template_debug metadata via context manager
+django-b6-68167a9013-4b128a	django-b6	test	24	J3	tests/validators/tests.py	1024	assertRaises		keep		
+django-b6-4f7e74c0a0-19ae32	django-b6	test	25	J3	tests/auth_tests/test_validators.py	355	assertRaises		keep		
+django-b6-10f53b01b3-cf7f25	django-b6	test	26	J3	tests/test_runner/tests.py	1015	assertRaises		keep		
+django-b6-8c438ac437-15665b	django-b6	test	27	J3	tests/forms_tests/tests/test_forms.py	4970	assertRaises		keep		
+django-b6-d146c26b44-092184	django-b6	test	28	J3	tests/sessions_tests/tests.py	375	assertRaises		keep		
+django-b6-f1aa6f7d3d-74e94c	django-b6	test	29	J3	tests/backends/tests.py	658	assertRaises		keep		
+django-b6-acc1961d9e-8993e9	django-b6	test	30	J3	tests/forms_tests/tests/test_input_formats.py	487	assertRaises		keep		
+django-b6-fc2050619d-c19f52	django-b6	test	31	J3	tests/template_backends/test_jinja2.py	106	assertRaises		remove	not_a_violation	Inspects template_debug metadata via context manager
+django-b6-b4bc4a3212-9e2150	django-b6	test	32	J3	tests/cache/tests.py	760	assertWarns		keep		
+django-b6-a6adb57e2c-95c157	django-b6	test	33	J3	tests/forms_tests/tests/test_input_formats.py	646	assertRaises		keep		
+django-b6-bca068b0c3-67ecab	django-b6	test	34	J3	tests/urlpatterns_reverse/tests.py	594	assertRaises		keep		
+django-b6-9fea9af6ce-8d97bf	django-b6	test	35	J3	tests/postgres_tests/test_array.py	1113	assertRaises		keep		
+django-b6-718f7c237c-acfb0d	django-b6	test	36	J3	tests/forms_tests/tests/test_forms.py	4685	assertRaises		keep		
+django-b6-6528819ae9-7839e3	django-b6	test	37	J3	tests/utils_tests/test_choices.py	56	assertRaises		keep		
+django-b6-50ee7d01b8-336c3a	django-b6	test	38	J3	tests/forms_tests/tests/test_input_formats.py	620	assertRaises		keep		
+django-b6-aaccfb9ea1-539d25	django-b6	test	39	J3	tests/get_or_create/tests.py	238	assertRaises		keep		
+django-b6-2a22a327e9-298533	django-b6	test	40	J3	tests/transactions/tests.py	458	assertRaises		keep		
+django-b6-1ce90c2180-061725	django-b6	test	41	J3	tests/migrations/test_commands.py	2637	assertRaises		remove	not_a_violation	SystemExit checked by exit code not message
+django-b6-4418972149-58bcfc	django-b6	test	42	J3	tests/get_or_create/tests.py	355	assertRaises		keep		
+django-b6-95966ceb3c-15f829	django-b6	test	43	J3	tests/select_related_onetoone/tests.py	205	assertRaises		keep		
+django-b6-6a88505c9f-c83426	django-b6	test	44	J3	tests/forms_tests/tests/test_formsets.py	1263	assertRaises		keep		
+django-b6-a6a1615d52-7faf1b	django-b6	test	45	J3	tests/urlpatterns/tests.py	433	assertRaises		keep		
+django-b6-6ac4a77551-f25f12	django-b6	test	46	J3	tests/template_tests/syntax_tests/test_exceptions.py	65	assertRaises		keep		
+django-b6-a5fb872fbd-e379a3	django-b6	test	47	J3	tests/template_tests/syntax_tests/test_verbatim.py	33	assertRaises		keep		
+django-b6-09e46f5955-60aa60	django-b6	test	48	J3	tests/apps/tests.py	170	assertRaises		keep		
+django-b6-9b86775f55-351380	django-b6	test	49	J3	tests/gis_tests/geoapp/tests.py	906	assertRaises		keep		
+django-b6-9600f530f6-6be519	django-b6	test	50	J3	tests/test_runner/test_discover_runner.py	287	assertRaises		keep		
+django-b6-3c8654f1b7-8da16b	django-b6	test	51	J3	tests/template_tests/syntax_tests/test_basic.py	210	assertRaises		keep		
+django-b6-33dc36bcec-225a79	django-b6	test	52	J3	tests/cache/tests.py	1046	assertRaises		keep		
+django-b6-c6aa301fc9-599c2d	django-b6	test	53	J3	tests/auth_tests/test_validators.py	209	assertRaises		keep		
+django-b6-f5e74d1bd2-f7104d	django-b6	test	54	J3	tests/postgres_tests/test_ranges.py	907	assertRaises		keep		
+django-b6-e83ee09627-378148	django-b6	test	55	J3	tests/test_utils/tests.py	226	assertRaises		remove	not_a_violation	Exception raised with no message
+django-b6-326d36c4f5-dd30e5	django-b6	test	56	J3	tests/version/tests.py	181	assertRaises		keep		
+django-b6-a659725ae5-351c35	django-b6	test	57	J3	tests/migrations/test_commands.py	2712	assertWarns		keep		
+django-b6-83dcacba3b-f2194e	django-b6	test	58	J3	tests/template_tests/syntax_tests/test_filter_syntax.py	235	assertRaises		keep		
+django-b6-c7c0afeb2c-72fd74	django-b6	test	59	J3	tests/view_tests/tests/test_debug.py	405	assertRaises		keep		
+django-b6-d0e1e6c066-f4f7db	django-b6	test	60	J3	tests/template_tests/syntax_tests/test_include.py	212	assertRaises		keep		
+django-b6-cd59e15be2-58b3bc	django-b6	test	61	J3	tests/postgres_tests/test_hstore.py	372	assertRaises		keep		
+django-b6-42db88a38a-6aad03	django-b6	test	62	J3	tests/template_tests/syntax_tests/test_named_endblock.py	46	assertRaises		keep		
+django-b6-aa26ff8568-04c8ea	django-b6	test	63	J3	tests/model_fields/test_filefield.py	105	assertRaises		keep		
+django-b6-91ea01dda2-91b81e	django-b6	test	64	J3	tests/admin_views/tests.py	1520	assertRaises		keep		
+django-b6-27072876bb-0ca606	django-b6	test	65	J3	tests/template_tests/syntax_tests/test_exceptions.py	40	assertRaises		keep		
+django-b6-32db390b5c-a62413	django-b6	test	66	J3	tests/validators/tests.py	892	assertRaises		keep		
+django-b6-054d57df61-fd769e	django-b6	test	67	J3	tests/pagination/tests.py	518	assertRaises		keep		
+django-b6-fb182b4f5d-060eef	django-b6	test	68	J3	tests/backends/tests.py	469	assertRaises		keep		
+django-b6-8362d5c29a-25d471	django-b6	test	69	J3	tests/select_related_onetoone/tests.py	183	assertRaises		keep		
+django-b6-061d3f5d04-519135	django-b6	test	70	J3	tests/dbshell/test_postgresql.py	185	assertRaises		remove	not_a_violation	Asserts substring is NOT in exception message

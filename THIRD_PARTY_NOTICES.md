@@ -5,7 +5,7 @@ The material below comes from other projects and keeps its own license.
 
 ## Code excerpts
 
-The trial records (athena-sim/runs/*/trials.jsonl) and the benchmark files (benchmark/) contain excerpts of 6 to 40
+The trial records of Studies 1 and 2 (athena-sim/runs/*/trials.jsonl) and the benchmark files (benchmark/) contain excerpts of 6 to 40
 lines of source code from three repositories, at the commits pinned in athena-corpus/pins/corpus_pins.json.
 The excerpts keep the license of their repository.
 
@@ -32,6 +32,18 @@ athena-sim/packs/<standard>/ is an adaptation of its standard and carries the li
 The ontology of Odoo (athena-sim/packs/odoo/) is shared under CC BY-SA 4.0. The ontology of Godot
 (athena-sim/packs/godot/) is shared under CC BY 3.0 with the attribution above. The ontology of the .NET runtime
 (athena-sim/packs/dotnet-runtime/) is shared under the MIT license.
+
+The packs of Study 3 (athena-sim/packs/*-s3/) hold no text of the documents. Their ontologies are adaptations of the
+documents above and of three more, and carry the license of their documents:
+
+| Standard | Document | License | Attribution |
+|---|---|---|---|
+| Godot (rule G6) | godotengine/godot-docs, common_engine_methods_and_macros.rst | CC BY 3.0 | Juan Linietsky, Ariel Manzur and the Godot community |
+| Mozilla | mozilla-firefox/firefox, docs/code-quality/coding-style/coding_style_cpp.md | MPL-2.0 (license of the repository) | Mozilla and contributors |
+| Django | django/django, docs/internals/contributing/writing-code/coding-style.txt | BSD-3-Clause | Django Software Foundation and individual contributors |
+
+The trial records and task lists of Study 3 hold paths, line numbers, identifiers and hashes, and no code of the
+repositories.
 
 ## Other components
 

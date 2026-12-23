@@ -1,0 +1,100 @@
+{
+  "mode": "target",
+  "pair": "dotnet-b5",
+  "pool_at_cap3": 511,
+  "pool_units": 1144,
+  "reduced": false,
+  "s_target": 100,
+  "s_used": 100,
+  "seed": "athena2-b1-v1",
+  "sides": {
+    "dev": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "instance_field": 45,
+        "local_function": 1,
+        "method": 340,
+        "public_field": 10,
+        "static_field": 27,
+        "threadstatic_field": 0
+      },
+      "pool_files": 91,
+      "pool_units": 423,
+      "quota": {
+        "instance_field": 8,
+        "local_function": 1,
+        "method": 7,
+        "public_field": 7,
+        "static_field": 7,
+        "threadstatic_field": 0
+      },
+      "selected": 30,
+      "selected_by_stratum": {
+        "instance_field": 8,
+        "local_function": 1,
+        "method": 7,
+        "public_field": 7,
+        "static_field": 7,
+        "threadstatic_field": 0
+      },
+      "selected_files": 23,
+      "supply": {
+        "instance_field": 35,
+        "local_function": 1,
+        "method": 80,
+        "public_field": 10,
+        "static_field": 25,
+        "threadstatic_field": 0
+      }
+    },
+    "test": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "instance_field": 113,
+        "local_function": 3,
+        "method": 531,
+        "public_field": 21,
+        "static_field": 52,
+        "threadstatic_field": 1
+      },
+      "pool_files": 247,
+      "pool_units": 721,
+      "quota": {
+        "instance_field": 17,
+        "local_function": 3,
+        "method": 17,
+        "public_field": 16,
+        "static_field": 16,
+        "threadstatic_field": 1
+      },
+      "selected": 70,
+      "selected_by_stratum": {
+        "instance_field": 17,
+        "local_function": 3,
+        "method": 17,
+        "public_field": 16,
+        "static_field": 16,
+        "threadstatic_field": 1
+      },
+      "selected_files": 62,
+      "supply": {
+        "instance_field": 89,
+        "local_function": 3,
+        "method": 200,
+        "public_field": 21,
+        "static_field": 51,
+        "threadstatic_field": 1
+      }
+    }
+  },
+  "strata": [
+    "instance_field",
+    "local_function",
+    "method",
+    "public_field",
+    "static_field",
+    "threadstatic_field"
+  ]
+}

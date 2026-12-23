@@ -1,0 +1,46 @@
+{
+  "by_stratum": {
+    "class": {
+      "kept": 26,
+      "rows": 34,
+      "several_violations": 8
+    },
+    "function": {
+      "exempt_by_rule": 5,
+      "kept": 10,
+      "rows": 17,
+      "several_violations": 2
+    },
+    "method": {
+      "exempt_by_rule": 9,
+      "kept": 174,
+      "rows": 186,
+      "several_violations": 3
+    },
+    "variable": {
+      "exempt_by_rule": 318,
+      "kept": 50,
+      "rows": 405,
+      "several_violations": 37
+    }
+  },
+  "expect_commit": "80c997fc23b08897d8611b5439c1877485a4676f",
+  "generated_header_files": [],
+  "keep_generated": false,
+  "multi": "one",
+  "pair": "django",
+  "python": "3.13.18",
+  "root_head": "80c997fc23b08897d8611b5439c1877485a4676f",
+  "scan_file": "django_nonconforming.tsv",
+  "tasks_at_cap3": {
+    "class": 22,
+    "function": 10,
+    "method": 88,
+    "pair": 154,
+    "variable": 45
+  },
+  "unit_kinds": {
+    "class": 27,
+    "function": 233
+  }
+}

@@ -1,0 +1,2 @@
+{"run_id": "s3test_deepseek41f_s3_django-b5_meta", "event": "start", "backend": "openai:deepseek/deepseek-v4.1-flash-1214", "rerun": false, "trials": 1071, "ts": "2026-12-22T11:58:53+00:00"}
+{"run_id": "s3test_deepseek41f_s3_django-b5_meta", "event": "end", "status": "complete", "trials_ok": 1071, "trials_error": 0, "ts": "2026-12-22T12:04:39+00:00"}

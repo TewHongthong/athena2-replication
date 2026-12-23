@@ -1,0 +1,323 @@
+{
+  "directed": true,
+  "multigraph": false,
+  "graph": {
+    "name": "Django ontology for Study 3 (human-authored)",
+    "version": "3.0",
+    "schemaRef": "ontology_schema.md"
+  },
+  "nodes": [
+    {
+      "id": "python",
+      "type": "Language",
+      "name": "Python",
+      "fileExtensions": [
+        ".py"
+      ],
+      "defaultStandardId": "django"
+    },
+    {
+      "id": "class",
+      "type": "IdentifierKind",
+      "name": "Class",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "function",
+      "type": "IdentifierKind",
+      "name": "Function",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "method",
+      "type": "IdentifierKind",
+      "name": "Method",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "variable",
+      "type": "IdentifierKind",
+      "name": "Variable",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "field",
+      "type": "IdentifierKind",
+      "name": "Field",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "parameter",
+      "type": "IdentifierKind",
+      "name": "Parameter",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "fstring_expr",
+      "type": "ConstructKind",
+      "name": "Fstring expr",
+      "definition": "An interpolated expression inside a Python formatted string literal (f\"...\"), excluding plain string literals and str.format() calls.",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "test_assert_call",
+      "type": "ConstructKind",
+      "name": "Test assert call",
+      "definition": "A method call to self.assertRaises, self.assertWarns, self.assertRaisesMessage, or self.assertWarnsMessage inside a test method, excluding non-test code and other assertion methods.",
+      "applicableLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "django",
+      "type": "Standard",
+      "name": "Coding style",
+      "publisher": "Django Software Foundation",
+      "url": "https://github.com/django/django/blob/80c997fc23b08897d8611b5439c1877485a4676f/docs/internals/contributing/writing-code/coding-style.txt",
+      "retrievedDate": "2026-12-21",
+      "scopeLanguages": [
+        "python"
+      ]
+    },
+    {
+      "id": "DJANGO-CLASS-CASE",
+      "type": "NamingRule",
+      "casing": "PascalCase",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Class names use InitialCaps (PascalCase).",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "django",
+      "sourceSection": "Python style"
+    },
+    {
+      "id": "DJANGO-FUNCTION-CASE",
+      "type": "NamingRule",
+      "casing": "snake_case",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Function names use lowercase with underscores.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "django",
+      "sourceSection": "Python style"
+    },
+    {
+      "id": "DJANGO-METHOD-CASE",
+      "type": "NamingRule",
+      "casing": "snake_case",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Method names use lowercase with underscores.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "django",
+      "sourceSection": "Python style"
+    },
+    {
+      "id": "DJANGO-VARIABLE-CASE",
+      "type": "NamingRule",
+      "casing": "snake_case",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Variable names use lowercase with underscores.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "django",
+      "sourceSection": "Python style"
+    },
+    {
+      "id": "DJANGO-FIELD-CASE",
+      "type": "NamingRule",
+      "casing": "snake_case",
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "Model field and class attribute names use lowercase with underscores.",
+      "rationale": null,
+      "severity": "MUST",
+      "sourceStandardId": "django",
+      "sourceSection": "Model style"
+    },
+    {
+      "id": "DJANGO-VIEW-REQUEST-PARAM",
+      "type": "NamingRule",
+      "casing": null,
+      "prefix": null,
+      "suffix": null,
+      "minLength": null,
+      "maxLength": null,
+      "forbiddenPatterns": [],
+      "description": "The first parameter of a Django view function should be named request.",
+      "rationale": null,
+      "severity": "SHOULD",
+      "sourceStandardId": "django",
+      "sourceSection": "View style"
+    },
+    {
+      "id": "J2",
+      "type": "CodeRule",
+      "description": "f-strings contain only plain variable or attribute access",
+      "constructKind": "fstring_expr",
+      "sourceStandardId": "django"
+    },
+    {
+      "id": "J3",
+      "type": "CodeRule",
+      "description": "Tests use assertRaisesMessage / assertWarnsMessage, not assertRaises / assertWarns",
+      "constructKind": "test_assert_call",
+      "sourceStandardId": "django"
+    }
+  ],
+  "links": [
+    {
+      "source": "DJANGO-CLASS-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-CLASS-CASE",
+      "target": "class",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-CLASS-CASE",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "DJANGO-FUNCTION-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-FUNCTION-CASE",
+      "target": "function",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-FUNCTION-CASE",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "DJANGO-METHOD-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-METHOD-CASE",
+      "target": "method",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-METHOD-CASE",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "DJANGO-VARIABLE-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-VARIABLE-CASE",
+      "target": "variable",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-VARIABLE-CASE",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "DJANGO-FIELD-CASE",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-FIELD-CASE",
+      "target": "field",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-FIELD-CASE",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "DJANGO-VIEW-REQUEST-PARAM",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-VIEW-REQUEST-PARAM",
+      "target": "parameter",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "DJANGO-VIEW-REQUEST-PARAM",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "J2",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "J2",
+      "target": "fstring_expr",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "J2",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    },
+    {
+      "source": "J3",
+      "target": "python",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "J3",
+      "target": "test_assert_call",
+      "relation": "APPLIES_TO"
+    },
+    {
+      "source": "J3",
+      "target": "django",
+      "relation": "DEFINED_IN"
+    }
+  ]
+}

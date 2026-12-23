@@ -1,0 +1,64 @@
+{
+  "mode": "target",
+  "pair": "mozilla-b5",
+  "pool_at_cap3": 643,
+  "pool_units": 1169,
+  "reduced": false,
+  "s_target": 100,
+  "s_used": 100,
+  "seed": "athena2-b1-v1",
+  "sides": {
+    "dev": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "field_nonpublic": 2,
+        "method": 281
+      },
+      "pool_files": 95,
+      "pool_units": 283,
+      "quota": {
+        "field_nonpublic": 2,
+        "method": 28
+      },
+      "selected": 30,
+      "selected_by_stratum": {
+        "field_nonpublic": 2,
+        "method": 28
+      },
+      "selected_files": 21,
+      "supply": {
+        "field_nonpublic": 2,
+        "method": 166
+      }
+    },
+    "test": {
+      "cap_used": 3,
+      "max_per_file": 3,
+      "pool_by_stratum": {
+        "field_nonpublic": 14,
+        "method": 872
+      },
+      "pool_files": 247,
+      "pool_units": 886,
+      "quota": {
+        "field_nonpublic": 14,
+        "method": 56
+      },
+      "selected": 70,
+      "selected_by_stratum": {
+        "field_nonpublic": 14,
+        "method": 56
+      },
+      "selected_files": 55,
+      "supply": {
+        "field_nonpublic": 14,
+        "method": 463
+      }
+    }
+  },
+  "strata": [
+    "field_nonpublic",
+    "method"
+  ]
+}

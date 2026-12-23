@@ -1,0 +1,13 @@
+stratum	path	line	name	reason	note
+parameter	addons/bus/tests/test_assetsbundle.py	23	notificationType	tests_scope	
+parameter	addons/html_editor/controllers/main.py	701	originalText	several_violations	2
+parameter	addons/html_editor/controllers/main.py	701	targetLang	several_violations	2
+parameter	addons/l10n_sa_edi/models/account_journal.py	448	OTP	several_violations	2
+parameter	addons/l10n_sa_edi/models/account_journal.py	448	PCSID_data	several_violations	2
+parameter	addons/l10n_sa_edi/tests/common.py	385	PCSID_data	tests_scope	
+parameter	addons/mrp/report/mrp_report_bom_structure.py	76	searchQty	several_violations	2
+parameter	addons/mrp/report/mrp_report_bom_structure.py	76	searchVariant	several_violations	2
+parameter	addons/sms_twilio/controllers/controllers.py	45	ErrorCode	several_violations	3
+parameter	addons/sms_twilio/controllers/controllers.py	45	ErrorMessage	several_violations	3
+parameter	addons/sms_twilio/controllers/controllers.py	45	SmsStatus	several_violations	3
+parameter	addons/website_crm_partner_assign/tests/test_partner_assign.py	371	GeoIpMock	tests_scope	

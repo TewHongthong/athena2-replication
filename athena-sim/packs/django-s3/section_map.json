@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "naming": {
+    "documents": [
+      "django_coding_style"
+    ]
+  },
+  "rules": {
+    "J2": {
+      "document": "django_coding_style",
+      "headings": [
+        "Coding style > Python style"
+      ]
+    },
+    "J3": {
+      "document": "django_coding_style",
+      "headings": [
+        "Coding style > Python style"
+      ]
+    }
+  },
+  "note": "The heading of each rule was checked by the author against the pinned document. J2 and J3 are stated in the section Python style, which also holds other rules."
+}

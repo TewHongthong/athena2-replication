@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "id": "mozilla_coding_style_cpp",
+      "title": "C++ Coding style (Mozilla)",
+      "path": "documents/mozilla_coding_style_cpp.md",
+      "format": "md",
+      "sha256": "07bc9dc8cd478b7f3b4b2b7cb6316b3f73e53e98359a2f189979e541a8c45bdd"
+    }
+  ]
+}

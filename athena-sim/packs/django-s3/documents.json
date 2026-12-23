@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "id": "django_coding_style",
+      "title": "Coding style (Django)",
+      "path": "documents/django_coding_style.txt",
+      "format": "rst",
+      "sha256": "b65903b157848a1584287a87765911e66b8b5e2a8fe178f7c99e5d5d15a30d7e"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+task_id	pair	side	rank	stratum	path	line	item	flags	decision	reason	note
+godot-b4-94ffc071a6-9c1c7b	godot-b4	dev	1	input_parameter	core/math/triangulate.cpp	51	include_edges	tool_origin	keep		
+godot-b4-88c9309a8f-00412d	godot-b4	dev	2	output_parameter	core/variant/variant_parser.cpp	1875	line	tool_origin	keep		
+godot-b4-ffa99cf324-fdc91f	godot-b4	dev	3	output_parameter	core/variant/variant_setget.cpp	699	base	tool_origin	keep		
+godot-b4-4fa05b9403-084f68	godot-b4	dev	4	input_parameter	core/variant/variant_setget.cpp	776	base	tool_origin	keep		
+godot-b4-fec6c36a52-924e22	godot-b4	dev	5	output_parameter	core/variant/variant_parser.cpp	522	strings	tool_origin	keep		
+godot-b4-157003cb64-859dc1	godot-b4	dev	6	input_parameter	core/variant/variant_construct.h	538	base	tool_origin	keep		
+godot-b4-16ab6ffd3d-63c2d3	godot-b4	dev	7	output_parameter	core/variant/variant_setget.cpp	785	base	tool_origin	keep		
+godot-b4-947b08d4b3-2b489f	godot-b4	dev	8	input_parameter	core/variant/variant.cpp	1590	recursion_count	tool_origin	keep		
+godot-b4-cbce87df43-9bfc52	godot-b4	dev	9	output_parameter	core/variant/variant_parser.cpp	1644	line	tool_origin	keep		
+godot-b4-21acc33a7b-36c8f2	godot-b4	dev	10	input_parameter	core/variant/variant_construct.h	257	base	tool_origin	keep		
+godot-b4-9d2ddc478e-150825	godot-b4	dev	11	output_parameter	core/object/class_db.cpp	1825	type	tool_origin	keep		
+godot-b4-7864ec3c69-9a2506	godot-b4	dev	12	input_parameter	core/debugger/debugger_marshalls.cpp	65	max_size	tool_origin	keep		
+godot-b4-b140e6abb1-bd352e	godot-b4	dev	13	output_parameter	core/math/color.cpp	112	string	tool_origin	keep		
+godot-b4-c06a0abb81-0ed4f9	godot-b4	dev	14	input_parameter	core/variant/variant.cpp	1612	vec	tool_origin	keep		
+godot-b4-99a2b69f64-08916d	godot-b4	dev	15	input_parameter	servers/rendering/renderer_rd/forward_clustered/scene_shader_forward_clustered.cpp	1051	is_multiview		keep		
+godot-b4-c1d0f46094-a55ead	godot-b4	dev	16	input_parameter	core/variant/variant_construct.h	610	base	tool_origin	keep		
+godot-b4-c70765a1a7-b13276	godot-b4	dev	17	input_parameter	core/templates/span.h	198	compare	tool_origin	keep		
+godot-b4-977d5cb45d-646f17	godot-b4	dev	18	input_parameter	core/variant/dictionary.cpp	263	recursion_count	tool_origin	keep		
+godot-b4-4aa6344a59-4a9a25	godot-b4	dev	19	input_parameter	core/variant/dictionary.cpp	369	recursion_count	tool_origin	keep		
+godot-b4-a771d3183e-129d48	godot-b4	dev	20	input_parameter	core/variant/dictionary.cpp	608	recursion_count	tool_origin	keep		
+godot-b4-1ce3237889-4398f3	godot-b4	dev	21	input_parameter	core/config/engine.cpp	185	info_list	tool_origin	keep		
+godot-b4-1e692d9ddf-02c57b	godot-b4	dev	22	input_parameter	core/math/dynamic_bvh.h	195	depth	tool_origin	keep		
+godot-b4-ac042f5e8a-b6b4f8	godot-b4	dev	23	output_parameter	core/io/json.cpp	466	array	tool_origin	keep		
+godot-b4-96e65539a6-d4f8e9	godot-b4	dev	24	input_parameter	core/debugger/local_debugger.cpp	333	names	tool_origin	keep		
+godot-b4-a4a91b9ba6-e0a22f	godot-b4	dev	25	input_parameter	core/config/engine.cpp	177	info_list	tool_origin	keep		
+godot-b4-e870970f6b-a1bf07	godot-b4	test	1	output_parameter	core/object/script_language_extension.h	709	p_annotations		keep		
+godot-b4-b1e34f0a4d-ef1296	godot-b4	test	2	input_parameter	core/io/stream_peer_gzip.cpp	76	buffer_size	tool_origin	keep		
+godot-b4-ed6c5b282c-93bc40	godot-b4	test	3	input_parameter	core/math/geometry_3d.cpp	866	stride	tool_origin	keep		
+godot-b4-09b42bc5e6-99998d	godot-b4	test	4	input_parameter	core/templates/rb_map.h	586	max_d	tool_origin	keep		Note: mutated ref int &max_d received p_ from tool
+godot-b4-3a726db284-2f4fe8	godot-b4	test	5	output_parameter	core/io/packed_data_container.cpp	102	err	tool_origin	keep		
+godot-b4-2dc4e3fa49-c9102f	godot-b4	test	6	input_parameter	core/io/marshalls.cpp	2136	vecs	tool_origin	keep		
+godot-b4-99d01ee44b-b09388	godot-b4	test	7	input_parameter	core/io/image.cpp	4519	scale	tool_origin	keep		
+godot-b4-b21da2c2f2-cd19ad	godot-b4	test	8	input_parameter	core/io/resource_saver.cpp	221	path	tool_origin	keep		
+godot-b4-adf8f633b8-5ba670	godot-b4	test	9	output_parameter	core/object/script_language_extension.h	210	p_members		keep		
+godot-b4-4e44ed638f-04cc1b	godot-b4	test	10	input_parameter	core/variant/variant_op.h	1234	left	tool_origin	keep		
+godot-b4-51b8ad8058-ac032b	godot-b4	test	11	input_parameter	core/extension/extension_api_dump.cpp	146	index	tool_origin	keep		
+godot-b4-1ff52fb2f9-7339b5	godot-b4	test	12	output_parameter	core/object/script_language_extension.h	864	state	tool_origin	keep		
+godot-b4-6755729956-ccf7eb	godot-b4	test	13	output_parameter	modules/gdscript/gdscript_editor.cpp	525	p_constants		keep		
+godot-b4-d1c723747a-022616	godot-b4	test	14	output_parameter	modules/gdscript/gdscript.cpp	911	p_constants		keep		
+godot-b4-72ac77bd37-dce7e6	godot-b4	test	15	output_parameter	modules/gdscript/gdscript.cpp	2371	p_info_arr		keep		
+godot-b4-e45c8afe7d-77b6ba	godot-b4	test	16	output_parameter	core/variant/variant_construct.cpp	264	p_base		keep		
+godot-b4-4b642c9773-45e1e2	godot-b4	test	17	input_parameter	core/io/file_access_zip.cpp	71	opaque	tool_origin	keep		
+godot-b4-50129f4714-08b026	godot-b4	test	18	input_parameter	core/templates/list.h	640	where	tool_origin	keep		
+godot-b4-4e16a531cf-154300	godot-b4	test	19	output_parameter	core/math/disjoint_set.h	134	out_members	tool_origin	keep		
+godot-b4-ecbdae6c0f-16a280	godot-b4	test	20	output_parameter	modules/mono/csharp_script.cpp	2804	p_members		keep		
+godot-b4-cd99d38d2f-c70841	godot-b4	test	21	input_parameter	core/math/dynamic_bvh.cpp	311	passes	tool_origin	keep		
+godot-b4-6f92c32ae8-e77f21	godot-b4	test	22	output_parameter	modules/gdscript/gdscript_editor.cpp	364	p_locals		keep		
+godot-b4-15150cbb91-c2e1b6	godot-b4	test	23	input_parameter	core/string/ustring.cpp	1319	parts	tool_origin	keep		
+godot-b4-ae46b87798-d95862	godot-b4	test	24	output_parameter	core/object/script_language.cpp	694	p_properties		keep		
+godot-b4-55bfa92d11-44ebdf	godot-b4	test	25	input_parameter	core/io/zip_io.cpp	108	opaque	tool_origin	keep		
+godot-b4-3d150a8839-f47d22	godot-b4	test	26	input_parameter	core/variant/binder_common.h	228	default_values	tool_origin	keep		
+godot-b4-4e624e326e-820aaa	godot-b4	test	27	input_parameter	core/string/ustring.cpp	5159	min_length	tool_origin	keep		
+godot-b4-df8af49cc4-21ffa2	godot-b4	test	28	input_parameter	core/variant/binder_common.h	634	default_values	tool_origin	keep		
+godot-b4-c3c872a46e-8b076a	godot-b4	test	29	input_parameter	core/variant/binder_common.h	713	default_values	tool_origin	keep		
+godot-b4-34162913e0-f276d1	godot-b4	test	30	input_parameter	core/io/resource_loader.cpp	1647	path	tool_origin	keep		
+godot-b4-e51442fe44-4427b4	godot-b4	test	31	input_parameter	core/variant/array.cpp	537	recursion_count	tool_origin	keep		
+godot-b4-67a7da92e6-6cf053	godot-b4	test	32	input_parameter	core/variant/variant_op.h	1271	left	tool_origin	keep		
+godot-b4-6029225fc3-d42e37	godot-b4	test	33	input_parameter	core/io/resource_saver.cpp	230	script_path	tool_origin	keep		
+godot-b4-4389b660c3-471164	godot-b4	test	34	output_parameter	modules/gdscript/gdscript.cpp	919	p_members		keep		
+godot-b4-4c0eff9f05-bfc5de	godot-b4	test	35	input_parameter	core/io/ip_address.cpp	267	is_v6	tool_origin	keep		
+godot-b4-513b8d4e8f-d49ed6	godot-b4	test	36	input_parameter	core/variant/variant_utility.cpp	815	obj	tool_origin	keep		
+godot-b4-edc24a091a-0168f8	godot-b4	test	37	input_parameter	core/string/ustring.cpp	4067	left	tool_origin	keep		
+godot-b4-63691779ca-046fc7	godot-b4	test	38	output_parameter	core/object/script_language.cpp	729	p_list		keep		
+godot-b4-a2fd49a2de-0db98a	godot-b4	test	39	input_parameter	core/io/zip_io.cpp	100	opaque	tool_origin	keep		
+godot-b4-88e6bd525d-411bde	godot-b4	test	40	output_parameter	core/io/marshalls.cpp	1325	header	tool_origin	keep		
+godot-b4-c6ec10bb5c-e3e117	godot-b4	test	41	input_parameter	core/variant/array.cpp	137	recursion_count	tool_origin	keep		
+godot-b4-dee0acb1bb-49ed28	godot-b4	test	42	input_parameter	servers/rendering/renderer_rd/forward_mobile/scene_shader_forward_mobile.cpp	991	is_multiview		keep		
+godot-b4-f506699c6f-11431f	godot-b4	test	43	input_parameter	core/templates/vector.h	178	args	tool_origin	keep		
+godot-b4-83e9235f25-0c9cff	godot-b4	test	44	input_parameter	core/io/xml_parser.cpp	43	start	tool_origin	keep		
+godot-b4-12504818fb-c7c73c	godot-b4	test	45	output_parameter	core/io/remote_filesystem_client.cpp	88	modified_time	tool_origin	keep		
+godot-b4-bf7d37e3de-c55888	godot-b4	test	46	input_parameter	core/io/file_access_zip.cpp	43	opaque	tool_origin	keep		
+godot-b4-76de94b08d-a573ea	godot-b4	test	47	input_parameter	core/input/input.cpp	2132	output	tool_origin	keep		
+godot-b4-311903b3fd-4cb038	godot-b4	test	48	output_parameter	core/io/resource_format_binary.cpp	113	dst	tool_origin	keep		
+godot-b4-f1232f59fa-c67c0b	godot-b4	test	49	input_parameter	core/io/zip_io.cpp	130	opaque	tool_origin	keep		
+godot-b4-e5cd23b232-763eee	godot-b4	test	50	input_parameter	core/variant/variant_op.h	824	left	tool_origin	keep		
+godot-b4-a890edea48-0bf33b	godot-b4	test	51	input_parameter	core/variant/array.cpp	195	recursion_count	tool_origin	keep		
+godot-b4-7b3028944e-7df2b7	godot-b4	test	52	output_parameter	core/math/basis.cpp	329	rotref	tool_origin	keep		
+godot-b4-1c634f9403-61a1c2	godot-b4	test	53	output_parameter	core/math/dynamic_bvh.cpp	99	leaf	tool_origin	keep		Note: non-const ptr Node *leaf received r_ from tool
+godot-b4-2c156a4608-df1ef6	godot-b4	test	54	input_parameter	core/variant/variant_utility.cpp	947	error	tool_origin	keep		
+godot-b4-3a3b013a23-c7bc7b	godot-b4	test	55	input_parameter	core/input/input.cpp	2141	output	tool_origin	keep		
+godot-b4-6b84c5f2a6-3e6203	godot-b4	test	56	output_parameter	core/object/script_instance.cpp	61	state	tool_origin	keep		
+godot-b4-2e3c73d1fb-c9f97b	godot-b4	test	57	input_parameter	core/math/bvh.h	577	expanded_abb_from	tool_origin	keep		
+godot-b4-92745fca43-0af920	godot-b4	test	58	input_parameter	core/io/ip.cpp	110	self	tool_origin	keep		
+godot-b4-e1320d2203-834c00	godot-b4	test	59	input_parameter	core/io/resource_loader.cpp	1656	script_path	tool_origin	keep		
+godot-b4-f79fa78e64-05274c	godot-b4	test	60	output_parameter	modules/gdscript/gdscript_editor.cpp	547	p_annotations		keep		
+godot-b4-bc94930c53-2216b4	godot-b4	test	61	output_parameter	core/math/disjoint_set.h	124	out_representatives	tool_origin	keep		
+godot-b4-a3cfd3af33-d082f6	godot-b4	test	62	output_parameter	modules/mono/csharp_script.cpp	1645	p_list		keep		
+godot-b4-40475d027c-7f27f8	godot-b4	test	63	input_parameter	core/io/config_file.cpp	191	file	tool_origin	keep		
+godot-b4-5e9a26548d-936f0d	godot-b4	test	64	input_parameter	core/debugger/remote_debugger_peer.cpp	173	tcp_client	tool_origin	keep		
+godot-b4-65aedd593e-a32beb	godot-b4	test	65	input_parameter	core/input/input.cpp	1976	mapping	tool_origin	keep		
+godot-b4-475668a734-5b37af	godot-b4	test	66	input_parameter	core/variant/variant_utility.cpp	730	min	tool_origin	keep		
+godot-b4-328353a77d-d6472c	godot-b4	test	67	input_parameter	core/math/a_star.cpp	127	bidirectional	tool_origin	keep		
+godot-b4-c8fa87310e-bf230c	godot-b4	test	68	input_parameter	core/input/input_event.cpp	236	event	tool_origin	keep		
+godot-b4-5baf504e9c-21672f	godot-b4	test	69	input_parameter	core/math/a_star.cpp	165	bidirectional	tool_origin	keep		
+godot-b4-780d794b57-eed76d	godot-b4	test	70	input_parameter	core/math/a_star.cpp	232	bidirectional	tool_origin	keep		
+godot-b4-553037c565-77c377	godot-b4	test	71	output_parameter	core/math/dynamic_bvh.cpp	347	leaf	tool_origin	keep		Note: non-const ptr Node *leaf received r_ from tool
+godot-b4-7d4a616ce2-ce2e32	godot-b4	test	72	input_parameter	core/input/input_event_codec.cpp	61	bools	tool_origin	keep		
+godot-b4-d43135f2a9-3837f7	godot-b4	test	73	input_parameter	core/templates/sort_array.h	57	a_index	tool_origin	keep		

@@ -1,0 +1,27 @@
+{
+  "by_rule": {
+    "J2": {
+      "kept": 18,
+      "not_a_function_unit": 1,
+      "several_hits": 4,
+      "units_in_scan": 23
+    },
+    "J3": {
+      "kept": 531,
+      "not_a_function_unit": 20,
+      "several_hits": 160,
+      "units_in_scan": 711
+    }
+  },
+  "expect_commit": "80c997fc23b08897d8611b5439c1877485a4676f",
+  "hits_file": "django_b6_hits.tsv",
+  "pair": "django",
+  "python": "3.13.18",
+  "root_head": "80c997fc23b08897d8611b5439c1877485a4676f",
+  "tasks_at_cap3": {
+    "J2": 17,
+    "J3": 333,
+    "pair": 350
+  },
+  "unit_window": 60
+}

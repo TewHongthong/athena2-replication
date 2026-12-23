@@ -1,0 +1,2 @@
+{"run_id": "s3test_gemma4_s3_dotnet-b5_infer", "event": "start", "backend": "openai:google/gemma-4-26b-a4b-it", "rerun": false, "trials": 159, "ts": "2026-12-22T14:30:40+00:00"}
+{"run_id": "s3test_gemma4_s3_dotnet-b5_infer", "event": "end", "status": "complete", "trials_ok": 159, "trials_error": 0, "ts": "2026-12-22T14:32:56+00:00"}

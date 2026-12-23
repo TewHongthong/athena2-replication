@@ -1,0 +1,2 @@
+{"run_id": "s3test_luna_godot-b4_meta", "event": "start", "backend": "openai:openai/gpt-6-luna", "rerun": false, "trials": 1533, "ts": "2026-12-22T11:42:51+00:00"}
+{"run_id": "s3test_luna_godot-b4_meta", "event": "end", "status": "complete", "trials_ok": 1533, "trials_error": 0, "ts": "2026-12-22T12:01:00+00:00"}

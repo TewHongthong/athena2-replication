@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "core": {
+    "python": {
+      "parameter": [
+        "ODOO-PARAMETER-CASE"
+      ]
+    }
+  },
+  "excluded": {
+    "ODOO-MODULE-CASE": "Outside the naming core of Study 3 (parameters). In the frozen pack the rule is a core rule for the kind(s) module.",
+    "ODOO-PACKAGE-CASE": "Outside the naming core of Study 3 (parameters). In the frozen pack the rule is a core rule for the kind(s) package.",
+    "ODOO-CONSTANT-CASE": "Outside the naming core of Study 3 (parameters). In the frozen pack the rule is a core rule for the kind(s) constant."
+  }
+}
